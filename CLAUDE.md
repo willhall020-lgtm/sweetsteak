@@ -14,6 +14,7 @@ Read these before starting work:
 ## Rules
 - Work on `masters-2027`. Don't push to `main` unless Will asks.
 - Existing World Cup games must keep working. Database changes must be additive.
+- Build the web version first, then iOS. Keep golf rules and scoring in the API so both can use them.
 - Mobile is the main way people use it. Check every screen at phone width.
 - Masters version: no entry fees, pots, cash prizes or payment links.
 - This repo is public. Never commit keys or personal data.

@@ -27,15 +27,32 @@ Build events, a past events section and the Onest font.
 
 Done when: an existing World Cup game opens and scores exactly as before, a new Masters game stores `event_id`, and both work at 390px wide.
 
-## Build order after that
+## Build order
+
+Web first, then iOS. Will decided this on 23 Dec 2026.
+
+**Web**
 
 2. Golf data feed and scoring
 3. Picks: 6 golfers on a budget
 4. Leaderboard, with points explanation
 5. Onboarding, plus the invite link
-6. Notifications
 
-Aim to submit the iOS app by late February and trial the game on a regular PGA Tour event in March.
+Aim to finish by the end of February and trial it on a regular PGA Tour event in March.
+
+**iOS, after the web version works**
+
+6. The full game on iOS
+7. Notifications
+
+Not decided: a native app, or the current shell around the website.
+
+### Build the web version so iOS can reuse it
+
+- Keep golf scoring, prices, pick checks and lock times on the server. World Cup scoring runs in the browser, so don't copy that approach.
+- The web page should only show what the API returns.
+- Enforce the pick deadline and budget on the server.
+- Don't change the existing World Cup API responses, apart from the step 0 fixes.
 
 ## Decided
 
