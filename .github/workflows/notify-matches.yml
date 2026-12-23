@@ -1,9 +1,9 @@
 name: Notify Matches
 
+# World Cup match alerts. The schedule was removed after the tournament, so this only
+# runs by hand. Add a schedule back when golf alerts exist.
+# Needs a NOTIFY_SECRET repository secret with the same value as in Vercel.
 on:
-  schedule:
-    # Every 3 minutes during likely match hours UTC (10:00–23:59)
-    - cron: '*/3 10-23 * * *'
   workflow_dispatch:
 
 jobs:
@@ -11,8 +11,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Call notify-matches
+        env:
+          NOTIFY_SECRET: ${{ secrets.NOTIFY_SECRET }}
         run: |
           STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
+            -H "x-notify-secret: $NOTIFY_SECRET" \
             -X POST "https://www.sweetsteak.co.uk/api/notify-matches")
           echo "HTTP status: $STATUS"
           if [ "$STATUS" != "200" ]; then

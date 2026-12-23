@@ -1,5 +1,6 @@
 import { neon } from '@neondatabase/serverless';
 import { sendPush } from '../lib/apns.js';
+import { requireNotifySecret } from '../lib/notify-auth.js';
 import { teamFlag } from '../lib/team-data.js';
 import { normalizeMatch, computeScores } from '../lib/scores.js';
 
@@ -52,6 +53,8 @@ function notifForType(type, playerTeam, opponentPlayer) {
 const ALL_TYPES = ['kickoff','halftime_win','halftime_lose','win','draw','loss','gk1','gk2'];
 
 export default async function handler(req, res) {
+  if (!requireNotifySecret(req, res)) return;
+
   try {
     const type = req.query.type;
 

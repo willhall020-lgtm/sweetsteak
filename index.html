@@ -1900,6 +1900,9 @@ document.getElementById('tipsDismissBtn').addEventListener('click', () => {
   }, 2000);
 })();
 
+// True while waiting for Apple to confirm who is deleting their account
+let _deletingAccount = false;
+
 // ─── iOS SIGN-IN ──────────────────────────────────────────────────────────────
 (function initSignIn() {
   if (!document.documentElement.classList.contains('ios-app')) return;
@@ -1915,23 +1918,38 @@ document.getElementById('tipsDismissBtn').addEventListener('click', () => {
     }
   });
   window.handleAppleSignInError = function() {
+    _deletingAccount = false; // cancelled at the Apple prompt: nothing is deleted
     appleBtn.disabled = false;
     appleBtn.innerHTML = appleBtnOriginalHTML;
   };
 })();
 
+// Ask the server whether this Apple ID created the current game. If so, give the
+// creator their admin role back.
+async function restoreAdminRole() {
+  const appleId = localStorage.getItem('sg_apple_id');
+  if (!GROUP_CODE || IS_ADMIN || !appleId) return;
+  try {
+    const r = await fetch('/api/account?g=' + GROUP_CODE, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ apple_id: appleId }),
+    });
+    if (!r.ok || !(await r.json()).is_admin) return;
+    setRole(GROUP_CODE, 'admin');
+    window.location.reload();
+  } catch (e) { console.warn('Admin check failed', e); }
+}
+
 window.handleAppleSignIn = function(payload) {
-  const { userId, name } = payload || {};
+  const { userId, name, identityToken } = payload || {};
   if (!userId) return;
+  if (_deletingAccount) { finishDeleteAccount(identityToken); return; }
   localStorage.setItem('sg_apple_id', userId);
   if (name) localStorage.setItem('sg_apple_name', name);
   document.getElementById('ios-signin').classList.remove('active');
   document.documentElement.classList.remove('ios-scroll-lock');
-  if (GROUP_CODE && !IS_ADMIN && drawData?.admin_apple_id === userId) {
-    setRole(GROUP_CODE, 'admin');
-    window.location.reload();
-    return;
-  }
+  restoreAdminRole();
   // Show notification pre-prompt if returning user hasn't enabled notifications
   if (GROUP_CODE && localStorage.getItem('sg_notif_enabled') === 'false') {
     const overlay = document.getElementById('ios-pick-player');
@@ -2159,15 +2177,8 @@ async function loadDraw() {
     if (r.status === 404) { showInvalidGroup(); return; }
     if (!r.ok) return;
     drawData = await r.json();
-    // iOS: auto-restore admin role if Apple ID matches the game creator
-    if (!IS_ADMIN && drawData.admin_apple_id) {
-      const storedAppleId = localStorage.getItem('sg_apple_id');
-      if (storedAppleId && storedAppleId === drawData.admin_apple_id) {
-        setRole(GROUP_CODE, 'admin');
-        window.location.reload();
-        return;
-      }
-    }
+    // iOS: auto-restore admin role if this Apple ID created the game
+    restoreAdminRole();
     // Update header and settings with group metadata
     if (drawData.group_name) {
       document.title = drawData.group_name + ' · Sweepstake';
@@ -3128,16 +3139,34 @@ const iosAdminLeaveBtn = document.getElementById('iosAdminLeaveBtn');
 if (iosAdminLeaveBtn) iosAdminLeaveBtn.addEventListener('click', iosLeaveGame);
 
 // ─── iOS DELETE ACCOUNT ───────────────────────────────────────────────────────
-async function iosDeleteAccount() {
-  if (!confirm('Delete your Sweetsteak account?\n\nYou\'ll be removed from all games on this device. The games still exist — you can rejoin with the code. This also removes your Apple ID from Sweetsteak.')) return;
-  const appleId = localStorage.getItem('sg_apple_id');
-  const token   = localStorage.getItem('sg_push_token');
+// Deleting needs fresh proof from Apple of who is asking, so sign in again first.
+// The native app answers through handleAppleSignIn or handleAppleSignInError.
+function iosDeleteAccount() {
+  if (!confirm('Delete your Sweetsteak account?\n\nYou\'ll be removed from all games on this device. The games still exist — you can rejoin with the code. This also removes your Apple ID from Sweetsteak.\n\nApple will ask you to sign in again to confirm.')) return;
+  if (!localStorage.getItem('sg_apple_id')) { finishDeleteAccount(null); return; }
+  _deletingAccount = true;
+  window.webkit?.messageHandlers?.sweetsteak?.postMessage({ action: 'signInWithApple' });
+}
+
+async function finishDeleteAccount(identityToken) {
+  _deletingAccount = false;
+  const hasAppleId = !!localStorage.getItem('sg_apple_id');
+  const token      = localStorage.getItem('sg_push_token');
+  if (hasAppleId && !identityToken) {
+    alert('Update the Sweetsteak app to delete your account, or get in touch using the details on the privacy page. Nothing has been deleted.');
+    return;
+  }
   try {
     const calls = [];
-    if (appleId) calls.push(fetch('/api/account', { method: 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ apple_id: appleId }) }));
-    if (token)   calls.push(fetch('/api/notifications', { method: 'DELETE', headers: { 'x-push-token': token } }));
-    await Promise.allSettled(calls);
-  } catch (_) {}
+    if (hasAppleId) calls.push(fetch('/api/account', { method: 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ identity_token: identityToken }) }));
+    if (token)      calls.push(fetch('/api/notifications', { method: 'DELETE', headers: { 'x-push-token': token } }));
+    const results = await Promise.all(calls);
+    if (results.some(r => !r.ok)) throw new Error('Delete refused');
+  } catch (e) {
+    console.warn('Delete account failed', e);
+    alert('Could not delete your account. Check your connection and try again.');
+    return;
+  }
   const keysToRemove = [];
   for (let i = 0; i < localStorage.length; i++) {
     const k = localStorage.key(i);

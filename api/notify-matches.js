@@ -1,5 +1,6 @@
 import { neon } from '@neondatabase/serverless';
 import { sendPush } from '../lib/apns.js';
+import { requireNotifySecret } from '../lib/notify-auth.js';
 import { normTeam, teamFlag, giantKillTiers } from '../lib/team-data.js';
 import { normalizeMatch, computeScores } from '../lib/scores.js';
 
@@ -124,10 +125,7 @@ async function checkLeaderChanges(sql, groups, tokens, rawMatches) {
 export default async function handler(req, res) {
   if (!['GET', 'POST'].includes(req.method)) return res.status(405).end();
 
-  const secret = process.env.NOTIFY_SECRET;
-  if (secret && req.headers['x-notify-secret'] !== secret) {
-    return res.status(401).json({ error: 'Unauthorized' });
-  }
+  if (!requireNotifySecret(req, res)) return;
 
   const footballKey = process.env.FOOTBALL_API_KEY;
   if (!footballKey) return res.status(500).json({ error: 'FOOTBALL_API_KEY not set' });

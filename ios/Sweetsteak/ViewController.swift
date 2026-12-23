@@ -314,7 +314,12 @@ extension ViewController: ASAuthorizationControllerDelegate {
             name = PersonNameComponentsFormatter().string(from: fullName)
         }
 
-        let payload: [String: Any] = ["userId": userId, "name": name]
+        var payload: [String: Any] = ["userId": userId, "name": name]
+        // Signed by Apple. The server needs it to prove who is deleting their account.
+        if let tokenData = credential.identityToken,
+           let token = String(data: tokenData, encoding: .utf8) {
+            payload["identityToken"] = token
+        }
         guard let data = try? JSONSerialization.data(withJSONObject: payload),
               let json = String(data: data, encoding: .utf8) else { return }
 

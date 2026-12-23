@@ -1,7 +1,10 @@
 import { neon } from '@neondatabase/serverless';
 import { sendPush } from '../lib/apns.js';
+import { requireNotifySecret } from '../lib/notify-auth.js';
 
 export default async function handler(req, res) {
+  if (!requireNotifySecret(req, res)) return;
+
   try {
     // Env var health check
     const env = {
