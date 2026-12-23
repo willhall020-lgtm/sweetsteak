@@ -1,0 +1,69 @@
+# Handover: Masters 2027
+
+Written 23 Dec 2026. Branch: `masters-2027`, created from `dev`. Only docs have been added. No app code has changed.
+
+## Start here
+
+Build step 1: events, a past events section and the Onest font.
+
+1. **Database:** add `event_id TEXT NOT NULL DEFAULT 'wc2026'` to `sweepstake_groups`. The table is created in both `api/draw.js` and `api/group.js`, so change both. Existing games then count as World Cup games.
+2. **API:** `POST /api/group` accepts and validates `event_id`. `GET /api/draw` returns it.
+3. **Event config:** one place for each event's id, name, sport, dates, status and wording. Header, landing page, strap and rules read from it.
+4. **Landing page:** choose an event first, then create or join. The Masters is the current event. World Cup 2026 goes under past events and its finished games still open.
+5. **Font:** replace Anton, Inter and IBM Plex Mono with Onest. Use weights 700-800 for headlines and `font-variant-numeric: tabular-nums` for scores. There are inline styles in the JS as well as the CSS.
+
+Done when: an existing World Cup game opens and scores exactly as before, a new Masters game stores `event_id`, and both work at 390px wide.
+
+## Build order after that
+
+2. Golf data feed and scoring
+3. Picks: 6 golfers on a budget
+4. Leaderboard, with points explanation
+5. Onboarding, plus the invite link
+6. Notifications
+
+Aim to submit the iOS app by late February and trial the game on a regular PGA Tour event in March.
+
+## Decided
+
+- Budget picks. Several people can pick the same golfer. No random draw for golf.
+- Points equal score to par plus bonuses. Best 4 of 6 count each round. Fixed penalty per weekend round after a missed cut.
+
+## Proposed, not confirmed by Will
+
+- Point values: eagle or better +2, top 10 for the day +1, making the cut +2, missed-cut weekend round -3
+- Prices of 5 to 15 per golfer and a budget of 50. Call them credits, not pounds.
+- Picks open on the Monday and lock at Thursday's first tee time
+- A free overall leaderboard across all leagues
+
+## Scoring test cases
+
+From the 2025 Masters, using the proposed values. Daily points include eagle and top 10 bonuses.
+
+| Golfer | Rounds | R1 | R2 | R3 | R4 | Cut | Total |
+|---|---|---|---|---|---|---|---|
+| Rory McIlroy | 72-66-66-73 | 0 | 9 | 11 | -1 | +2 | 21 |
+| Charl Schwartzel | 74-72-72-72 | -2 | 0 | 0 | 0 | +2 | 0 |
+| Russell Henley | 79-68, missed cut | -7 | 5 | -3 | -3 | 0 | -8 |
+| Nick Dunlap | 90-71, missed cut | -18 | 1 | -3 | -3 | 0 | -23 |
+
+Play-off holes don't count. The cut bonus applies to all 6 golfers, not just the best 4. Decide how to score a mid-round withdrawal.
+
+Past hole-by-hole data: `holes_<year>.rds` in the `holes` release of github.com/array-carpenter/golfastr.
+
+## Known gaps
+
+- `index.html` calls `/api/notifications` and `/api/account`, and links to `/privacy.html`. None are in the repo on `main` or `dev`. Ask Will whether the code is on his laptop before rebuilding it.
+- The iOS code reads `admin_apple_id` from `/api/draw`, but the API doesn't store or return it.
+- `api/matches.js` only fetches World Cup football. No golf feed has been chosen. It needs live hole-by-hole scores, the field, the cut and withdrawals. Check cost and licence terms.
+- The app copies a 6-character code. `/?g=CODE` already joins a game, so the invite link needs a share button and a link preview.
+- World Cup screens show an entry price, pot and cash prizes. They must be hidden in the iOS app, including in past events, before it is resubmitted.
+- Vercel previews may use the live database. Check `DATABASE_URL` before testing writes.
+
+## Environment variables
+
+`DATABASE_URL`, `FOOTBALL_API_KEY`, `POSTHOG_API_KEY`, `POSTHOG_HOST`
+
+## Parked
+
+Paid entry, gambling licence, payment links and sponsored prizes.
