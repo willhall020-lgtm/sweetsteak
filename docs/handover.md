@@ -1,10 +1,23 @@
 # Handover: Masters 2027
 
-Written 23 Dec 2026. Branch: `masters-2027`, created from `dev`. Only docs have been added. No app code has changed.
+Written 23 Dec 2026. Branch: `masters-2027`, created from `dev`. No Masters code has been written yet.
 
-## Start here
+## Step 0: finish the file restore
 
-Build step 1: events, a past events section and the Onest font.
+Commit `ca40ce5` (26 June 2026) was meant to change the leaderboard but also deleted the notifications, account and privacy code, plus the iOS icon and entitlements. Everything was restored on 23 Dec in `62e67b3` and `3d0b12b`, and matches the last good version, `c71d7db`. `index.html` was left alone because it has had later fixes.
+
+Nothing restored has been run yet. Fix these before merging to `main`:
+
+1. **Lock the test endpoints.** `api/notify-test.js` and `api/notify-test-match.js` have no access check, so anyone with the URL can send push notifications to users. Require `NOTIFY_SECRET` or remove them.
+2. **Hold the match alert workflow.** `.github/workflows/notify-matches.yml` runs every 3 minutes from 10:00 to 23:59 UTC once it is on `main`. It is for the World Cup, so remove the schedule until golf alerts exist. It also doesn't send `x-notify-secret`, so it will fail if `NOTIFY_SECRET` is set. `api/notify-matches.js` is open to anyone if it isn't set.
+3. **Stop exposing Apple IDs.** `GET /api/draw` returns `admin_apple_id` to anyone with a game code. `index.html` uses it to give creators back their admin role, so move that check to the server.
+4. **Secure account deletion.** `api/account.js` trusts whatever Apple ID it is sent. Combined with item 3, anyone could unlink a game's creator.
+
+Then test notifications, account deletion and `/privacy`.
+
+## Step 1: events
+
+Build events, a past events section and the Onest font.
 
 1. **Database:** add `event_id TEXT NOT NULL DEFAULT 'wc2026'` to `sweepstake_groups`. The table is created in both `api/draw.js` and `api/group.js`, so change both. Existing games then count as World Cup games.
 2. **API:** `POST /api/group` accepts and validates `event_id`. `GET /api/draw` returns it.
@@ -53,8 +66,8 @@ Past hole-by-hole data: `holes_<year>.rds` in the `holes` release of github.com/
 
 ## Known gaps
 
-- `index.html` calls `/api/notifications` and `/api/account`, and links to `/privacy.html`. None are in the repo on `main` or `dev`. Ask Will whether the code is on his laptop before rebuilding it.
-- The iOS code reads `admin_apple_id` from `/api/draw`, but the API doesn't store or return it.
+- Notifications are written for World Cup matches. Golf needs its own alerts, such as tee times, the cut and taking the lead. `notifications.md` has the original spec.
+- `lib/scores.js` gives the World Cup winner 5 points, but `index.html` gives 3. The file is only used for alerts.
 - `api/matches.js` only fetches World Cup football. No golf feed has been chosen. It needs live hole-by-hole scores, the field, the cut and withdrawals. Check cost and licence terms.
 - The app copies a 6-character code. `/?g=CODE` already joins a game, so the invite link needs a share button and a link preview.
 - World Cup screens show an entry price, pot and cash prizes. They must be hidden in the iOS app, including in past events, before it is resubmitted.
@@ -62,7 +75,8 @@ Past hole-by-hole data: `holes_<year>.rds` in the `holes` release of github.com/
 
 ## Environment variables
 
-`DATABASE_URL`, `FOOTBALL_API_KEY`, `POSTHOG_API_KEY`, `POSTHOG_HOST`
+- Core: `DATABASE_URL`, `FOOTBALL_API_KEY`, `POSTHOG_API_KEY`, `POSTHOG_HOST`
+- Notifications: `APNS_BUNDLE_ID`, `APNS_KEY_ID`, `APNS_PRIVATE_KEY`, `APNS_PRODUCTION`, `APNS_TEAM_ID`, `NOTIFY_SECRET`
 
 ## Parked
 

@@ -11,7 +11,7 @@ Tournament: 8-11 April 2027. Last updated 23 Dec 2026. Nothing is built yet.
 - **Events:** choose an event (e.g. the Masters). World Cup 2026 moves to a past events section.
 - **Notifications,** as built for iOS before.
 - **Onest font** throughout.
-- **Paid entry through Sweetsteak:** TBC, likely to need a gambling licence. Proposed: not for April.
+- **Paid entry through Sweetsteak:** parked. It is likely to need a gambling licence, so the Masters version has no money in it.
 
 ## Scoring
 
@@ -50,6 +50,6 @@ Limits: the teams were random, not picked by people. Full-field odds were only a
 
 ## Repo gaps
 
-- The app calls `/api/notifications` and `/api/account`, but neither is in the repo (`main` or `dev`).
+- The notifications, account and privacy files are restored but untested. See step 0 in `docs/handover.md`.
 - The database has no event field. Teams, scoring and rules are hardcoded in `index.html`.
 - The app shares a 6-character code, not a link.
