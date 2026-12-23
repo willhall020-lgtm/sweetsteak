@@ -13,7 +13,8 @@ Read these before starting work:
 
 ## Rules
 - Work on `masters-2027`. Don't push to `main` unless Will asks.
-- Existing World Cup games must keep working. Database changes must be additive.
+- World Cup 2026 is over. Its games and leaderboards don't need to keep working, and its code can be removed.
+- Don't delete database rows without asking Will.
 - Build the web version first, then iOS. Keep golf rules and scoring in the API so both can use them.
 - Mobile is the main way people use it. Check every screen at phone width.
 - Masters version: no entry fees, pots, cash prizes or payment links.

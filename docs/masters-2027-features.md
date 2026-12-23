@@ -8,7 +8,7 @@ Tournament: 8-11 April 2027. Last updated 23 Dec 2026. Nothing is built yet.
 - **Live leaderboard** with friends, like the World Cup version, with a points explanation.
 - **Invite link:** an easily shareable link to invite friends to a league.
 - **Onboarding:** the full journey, as in the app.
-- **Events:** choose an event (e.g. the Masters). World Cup 2026 moves to a past events section.
+- **Events:** choose an event (e.g. the Masters). World Cup 2026 is listed under past events as finished, without its old leaderboards.
 - **Notifications,** as built for iOS before.
 - **Onest font** throughout.
 - **Paid entry through Sweetsteak:** parked. It is likely to need a gambling licence, so the Masters version has no money in it.

@@ -8,8 +8,8 @@ Commit `ca40ce5` (26 June 2026) was meant to change the leaderboard but also del
 
 Nothing restored has been run yet. Fix these before merging to `main`:
 
-1. **Lock the test endpoints.** `api/notify-test.js` and `api/notify-test-match.js` have no access check, so anyone with the URL can send push notifications to users. Require `NOTIFY_SECRET` or remove them.
-2. **Hold the match alert workflow.** `.github/workflows/notify-matches.yml` runs every 3 minutes from 10:00 to 23:59 UTC once it is on `main`. It is for the World Cup, so remove the schedule until golf alerts exist. It also doesn't send `x-notify-secret`, so it will fail if `NOTIFY_SECRET` is set. `api/notify-matches.js` is open to anyone if it isn't set.
+1. **Lock the test endpoint.** `api/notify-test.js` has no access check, so anyone with the URL can send push notifications to users. Require `NOTIFY_SECRET` or remove it.
+2. **Remove the World Cup alerts.** Delete `.github/workflows/notify-matches.yml`, `api/notify-matches.js`, `api/notify-test-match.js` and `lib/scores.js`. The workflow would otherwise run every 3 minutes once it is on `main`. Keep `lib/apns.js` and `api/notifications.js` for golf.
 3. **Stop exposing Apple IDs.** `GET /api/draw` returns `admin_apple_id` to anyone with a game code. `index.html` uses it to give creators back their admin role, so move that check to the server.
 4. **Secure account deletion.** `api/account.js` trusts whatever Apple ID it is sent. Combined with item 3, anyone could unlink a game's creator.
 
@@ -22,10 +22,11 @@ Build events, a past events section and the Onest font.
 1. **Database:** add `event_id TEXT NOT NULL DEFAULT 'wc2026'` to `sweepstake_groups`. The table is created in both `api/draw.js` and `api/group.js`, so change both. Existing games then count as World Cup games.
 2. **API:** `POST /api/group` accepts and validates `event_id`. `GET /api/draw` returns it.
 3. **Event config:** one place for each event's id, name, sport, dates, status and wording. Header, landing page, strap and rules read from it.
-4. **Landing page:** choose an event first, then create or join. The Masters is the current event. World Cup 2026 goes under past events and its finished games still open.
+4. **Landing page:** choose an event first, then create or join. The Masters is the current event. World Cup 2026 is a simple entry under past events, marked as finished. It doesn't open old games.
+   - An old World Cup link (`/?g=CODE`) should show "This game has finished" with a link to the Masters, not a broken page.
 5. **Font:** replace Anton, Inter and IBM Plex Mono with Onest. Use weights 700-800 for headlines and `font-variant-numeric: tabular-nums` for scores. There are inline styles in the JS as well as the CSS.
 
-Done when: an existing World Cup game opens and scores exactly as before, a new Masters game stores `event_id`, and both work at 390px wide.
+Done when: a new Masters game stores `event_id`, an old World Cup link shows the finished message, and both work at 390px wide.
 
 ## Build order
 
@@ -47,12 +48,19 @@ Aim to finish by the end of February and trial it on a regular PGA Tour event in
 
 Not decided: a native app, or the current shell around the website.
 
+### World Cup code
+
+Old World Cup leaderboards don't need to stay live (Will, 23 Dec 2026). The football draw, fixtures, scoring and prize code can go, along with `api/matches.js` and `FOOTBALL_API_KEY`. Git history keeps the old version.
+
+- Reuse what still fits: game codes, admin PINs, layout and leaderboard design.
+- `index.html` can be split up or replaced.
+- Keep the old database rows. Don't delete data without asking Will.
+
 ### Build the web version so iOS can reuse it
 
 - Keep golf scoring, prices, pick checks and lock times on the server. World Cup scoring runs in the browser, so don't copy that approach.
 - The web page should only show what the API returns.
 - Enforce the pick deadline and budget on the server.
-- Don't change the existing World Cup API responses, apart from the step 0 fixes.
 
 ## Decided
 
@@ -84,10 +92,8 @@ Past hole-by-hole data: `holes_<year>.rds` in the `holes` release of github.com/
 ## Known gaps
 
 - Notifications are written for World Cup matches. Golf needs its own alerts, such as tee times, the cut and taking the lead. `notifications.md` has the original spec.
-- `lib/scores.js` gives the World Cup winner 5 points, but `index.html` gives 3. The file is only used for alerts.
 - `api/matches.js` only fetches World Cup football. No golf feed has been chosen. It needs live hole-by-hole scores, the field, the cut and withdrawals. Check cost and licence terms.
 - The app copies a 6-character code. `/?g=CODE` already joins a game, so the invite link needs a share button and a link preview.
-- World Cup screens show an entry price, pot and cash prizes. They must be hidden in the iOS app, including in past events, before it is resubmitted.
 - Vercel previews may use the live database. Check `DATABASE_URL` before testing writes.
 
 ## Environment variables
