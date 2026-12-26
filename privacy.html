@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy — Sweetsteak</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.svg">
 <style>
   :root{
@@ -11,7 +14,7 @@
     --gold:#C9A227;--gold-dark:#9A7B1A;--rule:#D8D4C8;
   }
   *{box-sizing:border-box;}
-  body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;}
+  body{margin:0;font-family:'Onest',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;}
   header{background:var(--pitch);color:#fff;padding:2.5rem 1.25rem 1.75rem;text-align:center;border-bottom:3px solid var(--gold);}
   header h1{margin:0;font-size:1.6rem;letter-spacing:.01em;}
   header p{margin:.5rem 0 0;color:rgba(255,255,255,.75);font-size:.85rem;}
@@ -30,35 +33,37 @@
 
 <header>
   <h1>Privacy Policy</h1>
-  <p>Sweetsteak — World Cup 2026 Sweepstake</p>
+  <p>Sweetsteak</p>
 </header>
 
 <main>
-  <p class="muted">Last updated: 23 June 2026</p>
+  <p class="muted">Last updated: 26 December 2026</p>
 
   <h2>What this is</h2>
-  <p>Sweetsteak is a sweepstake game for friends and colleagues following the World Cup. This
+  <p>Sweetsteak is a game for friends and colleagues to play along with big sporting events. This
   policy explains what information the app collects, why, and how it's handled.</p>
 
   <h2>What we collect</h2>
   <ul>
-    <li><strong>Apple ID identifier</strong> — when you sign in with Apple, we store the unique
-    identifier Apple gives us for your account on this app, plus your name if Apple shares it
-    (only provided the first time you authorise the app).</li>
-    <li><strong>Game data</strong> — the games you create or join (by their game code), the
-    player name you pick within a game, and whether you're the game's admin.</li>
-    <li><strong>Draw &amp; score data</strong> — the teams assigned to each player, and match
-    results used to calculate the leaderboard.</li>
+    <li><strong>Apple ID identifier</strong> — if you sign in with Apple, we save the unique
+    identifier Apple gives us on your device. If you create a game, we also store it with that
+    game, so you can get your admin access back. If Apple shares your name, it stays on your
+    device.</li>
+    <li><strong>Game data</strong> — each game's name, code and event, and its admin PIN, stored in
+    hashed form.</li>
+    <li><strong>Notification token</strong> — if you allow notifications in the iOS app, the
+    token Apple gives your device, linked to the games you've joined.</li>
+    <li><strong>Past game data</strong> — World Cup 2026 games can no longer be opened, but we
+    still store them. That includes the player names entered, the teams drawn and the entry
+    price set by the organiser.</li>
   </ul>
-  <p>We don't collect payment information. The prize pot is organised directly between players
-  — Sweetsteak doesn't process, hold, or move money.</p>
+  <p>We don't take payments or collect payment information.</p>
 
   <h2>Why we collect it</h2>
   <ul>
-    <li>To run the sweepstake: assigning teams, keeping score, and showing the leaderboard.</li>
-    <li>To send you notifications about your drawn teams (kick-offs, goals, results) — this is
-    the only thing your sign-in is used for.</li>
-    <li>To let you (or a game's admin) manage a game — viewing its code, resetting a draw, etc.</li>
+    <li>To run your games and let friends join them.</li>
+    <li>To let a game's creator manage it.</li>
+    <li>To send notifications about your games, if you allow them.</li>
   </ul>
   <p>We don't use your data for advertising, and we don't sell or share it with third parties
   for marketing.</p>
@@ -67,25 +72,27 @@
   <ul>
     <li><strong>Apple</strong> — handles the sign-in itself; see Apple's own privacy policy for
     what Apple retains.</li>
-    <li><strong>football-data.org</strong> — the source of live match scores and fixtures shown
-    in the app. We send them no personal data; we only read public match data from them.</li>
-    <li><strong>PostHog</strong> — we use PostHog for anonymous usage analytics (page views,
-    feature interactions). Data is stored on PostHog's EU servers. No personally identifiable
-    information is sent. See <a href="https://posthog.com/privacy">posthog.com/privacy</a>.</li>
+    <li><strong>PostHog</strong> — usage analytics, such as page views, feature use, and the
+    names and codes of games. Data is stored on PostHog's EU servers. We don't send your name
+    or Apple ID. See <a href="https://posthog.com/privacy">posthog.com/privacy</a>.</li>
+    <li><strong>Google Fonts</strong> — supplies the font, so Google receives your IP address
+    when a page loads.</li>
     <li><strong>Vercel / Neon (Postgres)</strong> — our hosting and database providers, who
     store game data on our behalf. They don't use it for their own purposes.</li>
   </ul>
 
   <h2>How long we keep it</h2>
-  <p>Game data is kept for as long as the game exists (typically for the duration of the
-  tournament and a short period after, so you can still see final results). Your sign-in
-  identifier is kept on your device and removed if you log out.</p>
+  <p>We keep games after their event ends, until you ask us to delete them. The Apple identifier
+  on your device is removed when you log out. The one stored with games you created is removed
+  when you delete your account.</p>
 
   <h2>Your choices</h2>
   <ul>
     <li><strong>Log out</strong> (More tab) signs you out of Apple on that device — your game
     stays saved so you can sign back in.</li>
     <li><strong>Leave game</strong> removes a specific game from your device entirely.</li>
+    <li><strong>Delete account</strong> (in the iOS app) removes your Apple identifier from our
+    database and your games from that device.</li>
     <li>To ask us to delete your data outright, get in touch (below) with your game code and
     we'll remove it.</li>
   </ul>

@@ -1,6 +1,6 @@
 # Masters 2027: feature ideas
 
-Tournament: 8-11 April 2027. Last updated 23 Dec 2026. Nothing is built yet.
+Tournament: 8-11 April 2027. Last updated 26 Dec 2026. Events and the Onest font are built. See `docs/handover.md`.
 
 ## Features
 
@@ -50,6 +50,4 @@ Limits: the teams were random, not picked by people. Full-field odds were only a
 
 ## Repo gaps
 
-- The notifications, account and privacy files are restored but untested. See step 0 in `docs/handover.md`.
-- The database has no event field. Teams, scoring and rules are hardcoded in `index.html`.
 - The app shares a 6-character code, not a link.

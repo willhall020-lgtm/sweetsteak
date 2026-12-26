@@ -3,8 +3,8 @@ import { verifyAppleToken } from '../lib/apple-auth.js';
 
 export default async function handler(req, res) {
   // POST ?g=CODE — did this Apple ID create this game? Answers yes or no only, so the
-  // stored ID never leaves the server. This only restores the admin screens: saving or
-  // resetting a draw still needs the PIN.
+  // stored ID never leaves the server. This only restores the admin screens. It isn't
+  // proof of identity, so anything that changes a game must still ask for the PIN.
   if (req.method === 'POST') {
     const code = req.query.g;
     const { apple_id } = req.body || {};

@@ -5,6 +5,10 @@ import { requireNotifySecret } from '../lib/notify-auth.js';
 export default async function handler(req, res) {
   if (!requireNotifySecret(req, res)) return;
 
+  // Only ever messages one game, so a test can't reach everyone.
+  const code = req.query.g;
+  if (!code) return res.status(400).json({ error: 'Missing group code (?g=)' });
+
   try {
     // Env var health check
     const env = {
@@ -20,33 +24,23 @@ export default async function handler(req, res) {
     const sql = neon(process.env.DATABASE_URL);
 
     const tokens = await sql`
-      SELECT pt.token, pt.group_code, pt.player_name, pt.prefs,
-             sg.plan, sg.group_name, pt.updated_at
+      SELECT pt.token, pt.group_code, pt.player_name, sg.group_name, pt.updated_at
       FROM push_tokens pt
       LEFT JOIN sweepstake_groups sg ON sg.group_code = pt.group_code
+      WHERE pt.group_code = ${code}
       ORDER BY pt.updated_at DESC
       LIMIT 30
     `;
 
     if (!tokens.length) return res.json({ sent: 0, message: 'No tokens registered' });
 
-    // Build per-token diagnostics: what teams does this player have?
-    const diagnostics = tokens.map(t => {
-      const playerTeams = [];
-      if (t.plan) {
-        for (const entry of t.plan) {
-          if (entry.p === t.player_name) playerTeams.push(entry.team);
-        }
-      }
-      return {
-        group: t.group_name || t.group_code,
-        group_code: t.group_code,
-        player: t.player_name,
-        teams: playerTeams,
-        token_tail: t.token.slice(-8),
-        updated_at: t.updated_at,
-      };
-    });
+    const diagnostics = tokens.map(t => ({
+      group: t.group_name || t.group_code,
+      group_code: t.group_code,
+      player: t.player_name,
+      token_tail: t.token.slice(-8),
+      updated_at: t.updated_at,
+    }));
 
     // Send test push to each token
     const results = await Promise.allSettled(

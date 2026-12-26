@@ -7,18 +7,18 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --pitch:#0E5A33;--pitch-dark:#0A4226;--paper:#FAF8F2;--ink:#16211A;--muted:#5C6A60;
   --gold:#C9A227;--gold-dark:#9A7B1A;--card:#FFFFFF;--rule:#D8D4C8;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
-body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;font-size:16px;padding-top:44px;}
-.display{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.02em;text-transform:uppercase;}
+body{font-family:'Onest',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;font-size:16px;padding-top:44px;}
+.display{font-weight:800;letter-spacing:-.01em;text-transform:uppercase;}
 
 header{background:var(--pitch);color:#fff;padding:2.5rem 1.25rem 0;text-align:center;border-bottom:3px solid var(--gold);}
-header h1{font-size:clamp(2.4rem,8vw,4.5rem);line-height:1;}
+header h1{font-size:clamp(1.9rem,7vw,3.4rem);line-height:1.05;}
 header h1 .yr{color:var(--gold);}
 header .strap{margin:.75rem auto 1.75rem;font-size:.95rem;opacity:.92;max-width:34rem;}
 header .strap b{color:var(--gold);font-weight:600;}
@@ -28,7 +28,7 @@ header .strap b{color:var(--gold);font-weight:600;}
 @media(prefers-reduced-motion:reduce){.ticker,.reveal-team{animation:none!important}}
 
 .tab-bar{background:var(--pitch-dark);display:flex;justify-content:center;border-bottom:3px solid var(--gold);}
-.tab-bar button{background:none;border:none;color:rgba(255,255,255,.7);font-family:'Inter',sans-serif;font-weight:600;font-size:.88rem;letter-spacing:.08em;text-transform:uppercase;padding:.8rem 1.4rem;cursor:pointer;transition:color .15s,background .15s;}
+.tab-bar button{background:none;border:none;color:rgba(255,255,255,.7);font-family:'Onest',sans-serif;font-weight:600;font-size:.88rem;letter-spacing:.08em;text-transform:uppercase;padding:.8rem 1.4rem;cursor:pointer;transition:color .15s,background .15s;}
 .tab-bar button:hover{color:#fff;background:rgba(255,255,255,.08);}
 .tab-bar button.active{color:var(--gold);border-bottom:3px solid var(--gold);margin-bottom:-3px;}
 
@@ -36,7 +36,7 @@ main{max-width:900px;margin:0 auto;padding:0 1.25rem 4rem;}
 .view{display:none;}
 .view.active{display:block;}
 section{margin-top:2.5rem;}
-.kicker{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:.35rem;}
+.kicker{font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:.35rem;}
 h2.display{font-size:clamp(1.6rem,4.5vw,2.2rem);margin-bottom:1rem;}
 .h2-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;}
 .h2-row h2.display{margin-bottom:0;}
@@ -55,38 +55,31 @@ h2.display{font-size:clamp(1.6rem,4.5vw,2.2rem);margin-bottom:1rem;}
 .lb-wrap{overflow-x:auto;}
 table.lb{width:100%;border-collapse:collapse;font-size:.88rem;min-width:560px;}
 table.lb thead tr{border-bottom:2px solid var(--pitch);}
-table.lb th{text-align:left;padding:.45rem .7rem;font-family:'IBM Plex Mono',monospace;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500;}
+table.lb th{text-align:left;padding:.45rem .7rem;font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500;}
 table.lb th.r{text-align:right;}
 table.lb td{padding:.6rem .7rem;border-bottom:1px solid var(--rule);vertical-align:middle;}
-table.lb td.r{text-align:right;font-family:'IBM Plex Mono',monospace;}
+table.lb td.r{text-align:right;font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;}
 table.lb tr:hover td{background:#F5F2EB;}
 table.lb tr.row-1 td{background:#FEFBF0;}
 table.lb tr.row-last td{background:#FFF8F8;}
-.lb-rank{font-family:'Anton',sans-serif;font-size:1.3rem;color:var(--muted);line-height:1;}
+.lb-rank{font-family:'Onest',sans-serif;font-weight:800;font-variant-numeric:tabular-nums;font-size:1.3rem;color:var(--muted);line-height:1;}
 .lb-rank.r1{color:var(--gold);}
 .lb-rank.r2{color:#7A8080;}
 .lb-rank.r3{color:#A05A18;}
 .lb-name{font-weight:600;font-size:.93rem;text-transform:capitalize;}
-.lb-pts{font-family:'Anton',sans-serif;font-size:1.4rem;color:var(--pitch);}
+.lb-pts{font-family:'Onest',sans-serif;font-weight:800;font-variant-numeric:tabular-nums;font-size:1.4rem;color:var(--pitch);}
 .lb-pts.top{color:var(--gold-dark);font-size:1.6rem;}
 .lb-pts.bot{color:#C0392B;}
 .teams-cell{display:flex;gap:3px;flex-wrap:wrap;}
-.badge{font-family:'IBM Plex Mono',monospace;font-size:.6rem;padding:2px 6px;border-radius:4px;font-weight:500;white-space:nowrap;}
-.bA{background:#E3EFE7;color:var(--pitch);}
-.bB{background:#E1EEF3;color:#1A6E8A;}
-.bC{background:#F6EADB;color:#A05A18;}
-.bD{background:#EDE8F5;color:#6B3FA0;}
+.badge{font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;font-size:.6rem;padding:2px 6px;border-radius:4px;font-weight:500;white-space:nowrap;}
 .badge.out{opacity:0.35;text-decoration:line-through;}
-.prize-tag{font-size:.7rem;font-weight:600;color:var(--pitch);}
-.prize-tag.gold{color:var(--gold-dark);}
-.prize-tag.spoon{color:#C0392B;}
 .lb-move{font-size:.6rem;font-weight:700;margin-left:.3rem;vertical-align:middle;}
 .lb-move.up{color:#2E9E5B;}
 .lb-move.dn{color:#C0392B;}
 
 /* COLUMN TOOLTIPS */
 table.lb th[data-tip]{cursor:help;position:relative;}
-table.lb th[data-tip]::after{content:attr(data-tip);position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:.72rem;padding:.3rem .6rem;border-radius:6px;white-space:nowrap;z-index:100;font-family:'Inter',sans-serif;letter-spacing:0;text-transform:none;font-weight:500;pointer-events:none;opacity:0;transition:opacity .12s;}
+table.lb th[data-tip]::after{content:attr(data-tip);position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:.72rem;padding:.3rem .6rem;border-radius:6px;white-space:nowrap;z-index:100;font-family:'Onest',sans-serif;letter-spacing:0;text-transform:none;font-weight:500;pointer-events:none;opacity:0;transition:opacity .12s;}
 table.lb th[data-tip]::before{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:5px solid transparent;border-bottom-color:var(--ink);z-index:100;pointer-events:none;opacity:0;transition:opacity .12s;}
 table.lb th[data-tip]:hover::after,table.lb th[data-tip]:hover::before{opacity:1;}
 
@@ -101,124 +94,60 @@ table.detail-tbl td{padding:.35rem .7rem;border-bottom:1px solid var(--rule);}
 table.detail-tbl tr:last-child td{border-bottom:none;}
 .d-team{width:1%;white-space:nowrap;padding-right:.5rem!important;}
 .d-event{color:var(--muted);}
-.d-pts{text-align:right;font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--pitch);white-space:nowrap;padding-left:.5rem!important;}
+.d-pts{text-align:right;font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;font-weight:600;color:var(--pitch);white-space:nowrap;padding-left:.5rem!important;}
 .detail-empty{padding:.65rem .7rem;font-size:.82rem;color:var(--muted);font-style:italic;}
 
 /* RULES */
-.rules-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;}
-@media(max-width:620px){.rules-grid{grid-template-columns:1fr;}}
 .panel{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:1.25rem 1.4rem;}
 .panel h3{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:.75rem;font-weight:600;}
 .panel ol,.panel ul{padding-left:1.2rem;}
 .panel li{margin-bottom:.55rem;font-size:.92rem;}
 .panel p{font-size:.92rem;}
-table.prizes{width:100%;border-collapse:collapse;font-size:.93rem;}
-table.prizes td{padding:.55rem .25rem;border-bottom:1px dashed var(--rule);}
-table.prizes tr:last-child td{border-bottom:none;}
-table.prizes .amt{text-align:right;font-family:'IBM Plex Mono',monospace;font-weight:500;}
-table.prizes .amt.big{color:var(--pitch);font-size:1.25rem;}
-.sub{font-size:.78rem;color:var(--muted);}
-details.tiers{background:var(--card);border:1px solid var(--rule);border-radius:10px;margin-top:1.25rem;}
-details.tiers summary{cursor:pointer;padding:1rem 1.4rem;font-weight:600;font-size:.92rem;}
-.tier-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;padding:.5rem 1rem 1.25rem;}
-@media(max-width:600px){.tier-cols{grid-template-columns:repeat(2,1fr);}}
-.tier-col-head{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 .4rem;padding:.15rem .5rem;border-radius:3px;}
-.tier-team-list{list-style:none;padding:0;margin:0;}
-.tier-team-list li{font-size:.78rem;padding:2px 0;border-bottom:1px dotted var(--rule);display:flex;align-items:center;gap:.35rem;}
-.rank-num{font-family:'IBM Plex Mono',monospace;font-size:.62rem;color:var(--muted);min-width:1.5rem;}
-.maths-detail{display:none;}
-.show-maths .maths-detail{display:revert;}
-.pot-avg{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);text-align:right;margin-bottom:.75rem;grid-column:1/-1;}
-.player-total{font-family:'IBM Plex Mono',monospace;font-size:.72rem;background:var(--paper);border-radius:4px;padding:.15rem .5rem;margin-bottom:.4rem;color:var(--pitch);font-weight:500;}
-.slot-meta{font-family:'IBM Plex Mono',monospace;font-size:.62rem;color:var(--muted);}
-.score-tbl{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:.5rem;}
-.score-tbl td{padding:.38rem .5rem;border-bottom:1px dashed var(--rule);}
-.score-tbl td:last-child{text-align:right;font-family:'IBM Plex Mono',monospace;font-weight:500;}
-.score-tbl tr:last-child td{border-bottom:none;}
 
-/* DRAW */
-.draw-stage{background:var(--pitch);color:#fff;border-radius:14px;padding:2rem 1.5rem;text-align:center;position:relative;overflow:hidden;}
-.draw-stage::before{content:"";position:absolute;left:50%;top:-60px;width:240px;height:240px;border:2px solid rgba(255,255,255,.15);border-radius:50%;transform:translateX(-50%);pointer-events:none;}
-.names-list{display:flex;flex-direction:column;gap:6px;margin:1rem 0;max-height:320px;overflow-y:auto;}
-.name-row{display:flex;gap:6px;align-items:center;}
-.name-row input{flex:1;padding:.5rem .7rem;border-radius:8px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font-family:'Inter',sans-serif;font-size:.9rem;}
-.name-row input::placeholder{color:rgba(255,255,255,.4);}
-.name-row input:focus{outline:2px solid var(--gold);outline-offset:1px;background:rgba(255,255,255,.15);}
-.name-row .rm{background:none;border:none;color:rgba(255,255,255,.4);font-size:1.1rem;padding:0 .3rem;cursor:pointer;line-height:1;border-radius:4px;flex-shrink:0;}
-.name-row .rm:hover{color:#fff;background:rgba(255,255,255,.1);}
-.setup-controls{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;justify-content:center;margin-bottom:.5rem;}
-.setup-controls select{padding:.45rem .7rem;border-radius:8px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font-family:'Inter',sans-serif;font-size:.85rem;cursor:pointer;}
-.setup-controls select option{background:#1a3a2a;color:#fff;}
-.player-count{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:rgba(255,255,255,.5);}
-button{font-family:'Inter',sans-serif;font-weight:600;font-size:.95rem;border:none;border-radius:999px;padding:.75rem 1.8rem;cursor:pointer;transition:transform .08s;}
+button{font-family:'Onest',sans-serif;font-weight:600;font-size:.95rem;border:none;border-radius:999px;padding:.75rem 1.8rem;cursor:pointer;transition:transform .08s;}
 button:active{transform:scale(.97);}
 button:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
 .btn-gold{background:var(--gold);color:var(--pitch-dark);}
 .btn-ghost{background:transparent;color:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.4);}
 .btn-ink{background:var(--ink);color:#fff;}
 .btn-row{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;}
-.pick-label{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);}
-.up-next{font-size:1.4rem;font-weight:600;margin:.4rem 0 1rem;}
-.reveal-zone{min-height:84px;display:flex;align-items:center;justify-content:center;}
-.reveal-team{font-family:'Anton',sans-serif;font-size:clamp(2rem,7vw,3.2rem);text-transform:uppercase;letter-spacing:.03em;animation:pop .45s cubic-bezier(.2,1.4,.4,1);}
 @keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
 .dots-anim{font-size:2.2rem;letter-spacing:.4rem;color:rgba(255,255,255,.65);}
-.draw-prog{font-size:.78rem;color:rgba(255,255,255,.65);margin-top:.75rem;}
-.done-banner .display{font-size:clamp(1.8rem,6vw,2.6rem);color:var(--gold);}
-.toast{font-size:.8rem;color:var(--gold);margin-top:.5rem;}
-.toast.green{color:#8FE08F;}
-.wallchart{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:.8rem;margin-top:1.5rem;}
-.player-card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:.8rem .9rem;}
-.player-card h4{font-size:.92rem;margin-bottom:.5rem;text-transform:capitalize;}
-.slot{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;padding:.3rem .5rem;border-radius:6px;margin-bottom:.3rem;}
-.slot.empty{border:1.5px dashed var(--rule);color:#B9B4A6;justify-content:center;}
-.slot.filled{background:var(--paper);border:1px solid var(--rule);}
-
-/* DRAW LOCKED */
-.draw-locked{background:var(--pitch);color:#fff;border-radius:14px;padding:2rem;text-align:center;}
-.draw-locked .display{font-size:clamp(1.6rem,5vw,2.2rem);color:var(--gold);}
 
 /* ADMIN */
 .admin-tabs{display:flex;border-bottom:2px solid var(--rule);margin-bottom:1.5rem;}
-.admin-tabs button{background:none;border:none;font-family:'Inter',sans-serif;font-weight:600;font-size:.85rem;padding:.6rem 1.1rem;cursor:pointer;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-2px;}
+.admin-tabs button{background:none;border:none;font-family:'Onest',sans-serif;font-weight:600;font-size:.85rem;padding:.6rem 1.1rem;cursor:pointer;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-2px;}
 .admin-tabs button.active{color:var(--pitch);border-bottom-color:var(--pitch);}
 .asec{display:none;}
 .asec.active{display:block;}
-.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.8rem;margin-bottom:1.5rem;}
-.stat-card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:1rem 1.2rem;}
-.stat-card .label{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:.25rem;}
-.stat-card .value{font-family:'Anton',sans-serif;font-size:1.8rem;color:var(--pitch);line-height:1;}
-.stat-card .value.live{color:#C0392B;}
-.danger-zone{background:var(--card);border:1px solid #EECCCC;border-radius:10px;padding:1.25rem 1.4rem;margin-top:1.5rem;}
-.danger-zone h3{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#C0392B;margin-bottom:.75rem;font-weight:600;}
-.danger-zone p{font-size:.88rem;color:var(--muted);margin-bottom:.75rem;}
 .btn-danger{background:none;border:1px solid #C0392B;color:#C0392B;padding:.5rem 1.2rem;font-size:.85rem;border-radius:999px;cursor:pointer;}
 .btn-danger:hover{background:#C0392B;color:#fff;}
 
 .empty{text-align:center;padding:2rem;color:var(--muted);font-size:.88rem;}
 .loading{text-align:center;padding:3rem;color:var(--muted);}
 .hidden{display:none!important;}
+.panel .code-lg{font-size:1.6rem;font-weight:700;letter-spacing:.12em;margin-bottom:.5rem;}
 
 footer{text-align:center;font-size:.78rem;color:var(--muted);padding:2rem 1rem 3rem;border-top:1px solid var(--rule);margin-top:3rem;}
 
 /* LANDING */
 #landing{position:fixed;inset:0;background:var(--pitch);z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.25rem;}
 #landing.hidden{display:none!important;}
-.landing-logo{font-family:'Anton',sans-serif;font-size:clamp(2rem,7vw,3rem);text-transform:uppercase;color:#fff;text-align:center;margin-bottom:2rem;line-height:1.1;}
+.landing-logo{font-size:clamp(2rem,7vw,2.8rem);font-weight:800;letter-spacing:-.02em;color:#fff;text-align:center;margin:auto 0 .5rem;line-height:1.1;}
 .landing-logo span{color:var(--gold);}
-.landing-sub{font-size:.85rem;color:rgba(255,255,255,.65);text-align:center;margin-bottom:2rem;}
+.landing-sub{font-size:.85rem;color:rgba(255,255,255,.65);text-align:center;margin-bottom:1.5rem;}
 .landing-options{display:grid;grid-template-columns:1fr 1fr;gap:1rem;width:100%;max-width:480px;}
 @media(max-width:440px){.landing-options{grid-template-columns:1fr;}}
 .landing-opt{background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.18);border-radius:14px;padding:1.5rem 1.25rem;cursor:pointer;transition:background .15s,border-color .15s;text-align:center;}
 .landing-opt:hover,.landing-opt.active{background:rgba(255,255,255,.13);border-color:var(--gold);}
 .landing-opt .opt-icon{font-size:1.8rem;margin-bottom:.5rem;}
-.landing-opt .opt-title{font-family:'Anton',sans-serif;font-size:1.1rem;text-transform:uppercase;color:#fff;letter-spacing:.04em;}
+.landing-opt .opt-title{font-family:'Onest',sans-serif;font-weight:800;font-variant-numeric:tabular-nums;font-size:1.1rem;text-transform:uppercase;color:#fff;letter-spacing:.04em;}
 .landing-opt .opt-desc{font-size:.75rem;color:rgba(255,255,255,.55);margin-top:.25rem;}
 .landing-panel{width:100%;max-width:480px;margin-top:1.25rem;}
 .landing-form-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:1.5rem 1.5rem 1.25rem;}
 .field{margin-bottom:1rem;}
 .field label{display:block;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:.35rem;}
-.field input{width:100%;padding:.6rem .8rem;border:1px solid rgba(255,255,255,.2);border-radius:8px;font-family:'Inter',sans-serif;font-size:.95rem;background:rgba(255,255,255,.08);color:#fff;}
+.field input{width:100%;padding:.6rem .8rem;border:1px solid rgba(255,255,255,.2);border-radius:8px;font-family:'Onest',sans-serif;font-size:.95rem;background:rgba(255,255,255,.08);color:#fff;}
 .field input::placeholder{color:rgba(255,255,255,.3);}
 .field input:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:transparent;background:rgba(255,255,255,.12);}
 .field .hint{font-size:.73rem;color:rgba(255,255,255,.4);margin-top:.3rem;}
@@ -226,33 +155,38 @@ footer{text-align:center;font-size:.78rem;color:var(--muted);padding:2rem 1rem 3
 .landing-err.show{display:block;}
 .share-box{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:1rem 1.1rem;margin-top:1rem;}
 .share-box .label{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:.4rem;}
-.share-url{font-family:'IBM Plex Mono',monospace;font-size:.82rem;word-break:break-all;color:rgba(255,255,255,.85);margin-bottom:.7rem;}
+.share-url{font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;font-size:.82rem;word-break:break-all;color:rgba(255,255,255,.85);margin-bottom:.7rem;}
 
-/* ─── FIXTURES ───────────────────────────────────────────────────────────── */
-.fix-section-head{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:1.5rem 0 .6rem;display:flex;align-items:center;gap:.5rem;}
-.fix-section-head:first-child{margin-top:.25rem;}
-.fix-card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:.75rem .9rem;margin-bottom:.5rem;display:grid;grid-template-columns:1fr auto 1fr;gap:.4rem;align-items:center;}
-.fix-card.is-live{border-color:#4CAF50;box-shadow:0 0 0 1px #4CAF5033;}
-.fix-team{display:flex;flex-direction:column;gap:2px;}
-.fix-team.away{align-items:flex-end;text-align:right;}
-.fix-team-name{font-weight:600;font-size:.9rem;line-height:1.2;}
-.fix-player{font-size:.72rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100px;}
-.fix-tier-label{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;}
-.fix-mid{display:flex;flex-direction:column;align-items:center;gap:3px;}
-.fix-score{font-family:'Anton',sans-serif;font-size:1.5rem;letter-spacing:.06em;color:var(--pitch);line-height:1;}
-.fix-score.is-live{color:#2a7a45;}
-.fix-time{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--muted);}
-.fix-stage{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:1px;}
-.fix-ht{font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#888;background:#f0ede5;border-radius:3px;padding:1px 5px;}
-.fix-min{font-size:.65rem;font-weight:700;letter-spacing:.05em;color:#2a7a45;background:#e8f5e9;border-radius:3px;padding:1px 5px;}
-.fix-empty{padding:2rem 1rem;text-align:center;color:var(--muted);font-size:.9rem;}
-.fix-results-toggle{width:100%;cursor:pointer;list-style:none;margin-top:1.5rem;}
-.fix-results-toggle::-webkit-details-marker{display:none;}
-details.fix-results summary{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:.5rem;padding:.25rem 0;cursor:pointer;user-select:none;}
-details.fix-results summary::after{content:'▸';margin-left:auto;transition:transform .15s;}
-details.fix-results[open] summary::after{transform:rotate(90deg);}
-.fix-score.is-done{color:var(--ink);}
-.fix-pens{font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+/* Events on the landing page */
+.event-list{width:100%;max-width:480px;margin-bottom:1rem;}
+.event-msg{text-align:center;font-size:.85rem;color:rgba(255,255,255,.65);}
+.event-card{display:block;width:100%;text-align:left;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.18);border-radius:14px;padding:1.1rem 1.25rem;color:#fff;}
+.event-card+.event-card{margin-top:.75rem;}
+.event-card[aria-pressed="true"]{background:rgba(201,162,39,.14);border-color:var(--gold);}
+.event-dates{display:block;font-size:.75rem;color:var(--gold);}
+.event-name{display:block;font-size:1.4rem;font-weight:800;line-height:1.2;margin:.15rem 0 .25rem;}
+.event-tag{display:block;font-size:.82rem;font-weight:400;color:rgba(255,255,255,.7);}
+.past-events{width:100%;max-width:480px;margin-top:1.25rem;color:#fff;}
+.past-events summary{cursor:pointer;padding:.75rem 0;font-size:.9rem;font-weight:600;color:rgba(255,255,255,.75);}
+.past-event{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:1.1rem 1.25rem;}
+.past-event+.past-event{margin-top:.75rem;}
+
+#game-message{position:fixed;inset:0;z-index:200;background:var(--pitch);color:#fff;display:flex;flex-direction:column;align-items:center;padding:64px 1.25rem 2rem;text-align:center;overflow-y:auto;}
+#game-message h1{font-size:1.6rem;font-weight:800;line-height:1.2;margin-top:1.5rem;}
+#game-message p{color:rgba(255,255,255,.75);margin:.5rem 0 1.5rem;max-width:22rem;overflow-wrap:anywhere;}
+#game-message button{margin-bottom:auto;}
+
+/* Nothing in a game shows until we know which event it belongs to */
+#game-loading{display:none;text-align:center;padding:4rem 1rem;color:var(--muted);}
+.game-loading #game-loading{display:block;}
+.game-loading main,.game-loading .tab-bar,.game-loading footer{display:none!important;}
+/* Golf has no alerts yet, so the switch stays hidden until they are built */
+.ios-app .ios-injected-notif{display:none!important;}
+#event-rules{list-style:none;padding:0;margin:0;}
+.event-rules li{padding:.7rem 0;border-bottom:1px solid var(--rule);}
+.event-rules li:last-child{border-bottom:none;}
+.event-rules strong{display:block;}
+.event-rules span{font-size:.9rem;color:var(--muted);}
 
 /* ─── MOBILE ─────────────────────────────────────────────────────────────── */
 #landing{overflow-y:auto;}
@@ -270,21 +204,6 @@ details.fix-results[open] summary::after{transform:rotate(90deg);}
   .lb-pts{font-size:1.2rem;}
   .lb-pts.top{font-size:1.35rem;}
 
-  /* Wallchart 2-col grid */
-  .wallchart{grid-template-columns:1fr 1fr;gap:.6rem;}
-  .player-card{padding:.6rem .65rem;}
-  .player-card h4{font-size:.85rem;}
-  .slot{font-size:.75rem;padding:.22rem .4rem;}
-
-  /* Draw stage */
-  .draw-stage{padding:1.5rem 1rem;}
-  .names-list{max-height:240px;}
-  /* Bigger touch targets for remove buttons */
-  .name-row .rm{min-width:38px;min-height:38px;display:flex;align-items:center;justify-content:center;}
-  /* Long team names won't overflow reveal zone */
-  .reveal-team{font-size:clamp(1.5rem,5.5vw,2.4rem);word-break:break-word;}
-  .up-next{font-size:1.1rem;word-break:break-word;}
-
   /* Buttons */
   button{padding:.7rem 1.3rem;}
   .btn-row{gap:.5rem;}
@@ -293,7 +212,6 @@ details.fix-results[open] summary::after{transform:rotate(90deg);}
   input,select,textarea{font-size:16px!important;}
 
   /* Admin */
-  .stat-grid{grid-template-columns:1fr 1fr;}
   .admin-tabs button{padding:.5rem .8rem;font-size:.8rem;}
 
   /* Rules */
@@ -302,29 +220,26 @@ details.fix-results[open] summary::after{transform:rotate(90deg);}
 
 @media(max-width:390px){
   .tab-bar button{padding:.65rem .4rem;font-size:.68rem;letter-spacing:.01em;}
-  .wallchart{grid-template-columns:1fr;}
 }
 
 /* TIPS MODAL */
 #tips-modal{position:fixed;inset:0;background:rgba(10,66,38,.97);z-index:300;display:flex;align-items:center;justify-content:center;padding:1.25rem;overflow-y:auto;}
 #tips-modal.hidden{display:none!important;}
 .tips-card{background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.2);border-radius:16px;padding:1.75rem 1.75rem 1.5rem;max-width:440px;width:100%;color:#fff;}
-.tips-heading{font-family:'Anton',sans-serif;font-size:1.8rem;text-transform:uppercase;letter-spacing:.03em;color:var(--gold);margin-bottom:.25rem;}
+.tips-heading{font-family:'Onest',sans-serif;font-weight:800;font-variant-numeric:tabular-nums;font-size:1.8rem;text-transform:uppercase;letter-spacing:.03em;color:var(--gold);margin-bottom:.25rem;}
 .tips-sub{font-size:.88rem;color:rgba(255,255,255,.6);margin-bottom:1.25rem;}
 .tips-steps{padding-left:1.25rem;margin-bottom:1.5rem;}
 .tips-steps li{font-size:.92rem;margin-bottom:.8rem;color:rgba(255,255,255,.85);line-height:1.5;}
 .tips-steps li:last-child{margin-bottom:0;}
 .tips-steps strong{color:#fff;}
 .tips-steps em{color:var(--gold);font-style:normal;font-weight:600;}
-.draw-hint{font-size:.82rem;color:rgba(255,255,255,.6);margin:.4rem 0 .25rem;text-align:center;}
-.draw-hint strong{color:rgba(255,255,255,.9);}
-.tips-help-btn{font-size:.72rem;font-family:'IBM Plex Mono',monospace;font-weight:500;background:rgba(0,0,0,.07);border:1px solid var(--rule);border-radius:50%;width:22px;height:22px;padding:0;color:var(--muted);vertical-align:middle;margin-left:.5rem;cursor:pointer;line-height:1;display:inline-flex;align-items:center;justify-content:center;}
+.tips-help-btn{font-size:.72rem;font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;font-weight:500;background:rgba(0,0,0,.07);border:1px solid var(--rule);border-radius:50%;width:22px;height:22px;padding:0;color:var(--muted);vertical-align:middle;margin-left:.5rem;cursor:pointer;line-height:1;display:inline-flex;align-items:center;justify-content:center;}
 .tips-help-btn:hover{background:var(--rule);color:var(--ink);}
 
 /* APP BAR */
 #app-bar{position:fixed;top:0;left:0;width:100%;height:44px;background:var(--pitch-dark);border-bottom:3px solid var(--gold);display:flex;align-items:center;gap:.5rem;padding:0 1.25rem 0 0.75rem;z-index:500;}
 .app-bar-logo{width:26px;height:26px;flex-shrink:0;}
-.app-bar-name{font-family:'Anton',sans-serif;font-size:1.15rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);line-height:1;}
+.app-bar-name{font-family:'Onest',sans-serif;font-weight:800;font-variant-numeric:tabular-nums;font-size:1.15rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);line-height:1;}
 #landing{padding-top:44px;}
 
 /* ── iOS Pine design ────────────────────────────────────────────── */
@@ -376,7 +291,7 @@ html.ios-app > body > header { display: none !important; }
   margin-bottom: 0 !important;
   padding: 0;
   color: rgba(92,106,96,0.85);
-  font-family: 'Inter', sans-serif;
+  font-family: 'Onest', sans-serif;
   font-size: 9.5px;
   font-weight: 500;
   letter-spacing: 0.01em;
@@ -432,14 +347,14 @@ html.ios-app > body > header { display: none !important; }
   position: relative;
 }
 .ios-app .ios-view-header-top .ios-app-name {
-  font-family: 'Anton', sans-serif;
+  font-family:'Onest',sans-serif;font-weight:800;font-variant-numeric:tabular-nums;
   font-size: 18px;
   letter-spacing: .06em;
   text-transform: uppercase;
   color: #fff;
 }
 .ios-app .ios-view-header-top .ios-group-code {
-  font-family: 'IBM Plex Mono', monospace;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;
   font-size: 10px;
   letter-spacing: .08em;
   color: #fff;
@@ -454,7 +369,7 @@ html.ios-app > body > header { display: none !important; }
   border-color: rgba(255,255,255,0.25);
 }
 .ios-app .ios-view-header .ios-kicker {
-  font-family: 'IBM Plex Mono', monospace;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;
   font-size: 11px;
   letter-spacing: .2em;
   text-transform: uppercase;
@@ -462,7 +377,7 @@ html.ios-app > body > header { display: none !important; }
   position: relative;
 }
 .ios-app .ios-view-header .ios-title {
-  font-family: 'Anton', sans-serif;
+  font-family:'Onest',sans-serif;font-weight:800;font-variant-numeric:tabular-nums;
   font-size: 32px;
   letter-spacing: .01em;
   text-transform: uppercase;
@@ -521,7 +436,7 @@ html.ios-app > body > header { display: none !important; }
   display: inline-block;
   white-space: nowrap;
   animation: ss-tick 90s linear infinite;
-  font-family: 'IBM Plex Mono', monospace;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;
   font-size: 10px;
   letter-spacing: .16em;
   text-transform: uppercase;
@@ -563,7 +478,7 @@ html.ios-app > body > header { display: none !important; }
   display: flex; align-items: center; justify-content: center;
   background: var(--paper);
   color: var(--muted);
-  font-family: 'Anton', sans-serif;
+  font-family:'Onest',sans-serif;font-weight:800;font-variant-numeric:tabular-nums;
   font-size: 15px;
 }
 .ios-lb-card-rank.medal { background: transparent; font-size: 20px; }
@@ -573,19 +488,11 @@ html.ios-app > body > header { display: none !important; }
   font-weight: 700; font-size: 15px;
 }
 .ios-lb-card-you-tag {
-  font-family: 'IBM Plex Mono', monospace;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;
   font-size: 8px; font-weight: 700;
   color: var(--gold-dark);
   background: rgba(234,179,8,0.15);
   padding: 1px 5px; border-radius: 4px;
-}
-.ios-lb-card-spoon-tag {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 8px; font-weight: 700;
-  color: #c0392b;
-  background: rgba(192,57,43,0.1);
-  padding: 1px 5px; border-radius: 4px;
-  letter-spacing: .04em;
 }
 .ios-lb-card-teams {
   display: flex; gap: 3px; flex-wrap: wrap;
@@ -596,7 +503,7 @@ html.ios-app > body > header { display: none !important; }
   flex-shrink: 0;
 }
 .ios-lb-card-move {
-  font-family: 'IBM Plex Mono', monospace;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;
   font-size: 11px; font-weight: 700;
   min-width: 26px; text-align: right;
 }
@@ -605,72 +512,18 @@ html.ios-app > body > header { display: none !important; }
 .ios-lb-card-move.flat { color: var(--muted); font-weight: 600; }
 .ios-lb-card-pts-wrap { text-align: right; min-width: 40px; }
 .ios-lb-card-pts {
-  font-family: 'Anton', sans-serif;
+  font-family:'Onest',sans-serif;font-weight:800;font-variant-numeric:tabular-nums;
   font-size: 24px; line-height: 1;
   color: #0E5A33;
 }
 .ios-lb-card.is-first .ios-lb-card-pts { color: var(--gold-dark); }
 .ios-lb-card.is-last .ios-lb-card-pts { color: #c0392b; }
-.ios-lb-card-prize {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px; font-weight: 700;
-  color: var(--gold-dark);
-  margin-top: 2px;
-}
-.ios-lb-card.is-last .ios-lb-card-prize { color: #c0392b; }
-
-/* ── Fixtures segmented control (iOS) ── */
-.ios-app #ios-fix-seg {
-  display: flex;
-  gap: 6px;
-  background: rgba(255,255,255,0.18);
-  border-radius: 999px;
-  padding: 4px;
-  margin-top: 16px;
-  position: relative;
-}
-#ios-fix-seg { display: none; }
-.ios-app #ios-fix-seg button {
-  flex: 1;
-  text-align: center;
-  font-size: 12.5px;
-  font-weight: 600;
-  padding: 7px 0;
-  border-radius: 999px;
-  border: none;
-  background: transparent;
-  color: rgba(255,255,255,0.8);
-  cursor: pointer;
-  font-family: 'Inter', sans-serif;
-  letter-spacing: 0;
-  text-transform: none;
-}
-.ios-app #ios-fix-seg button.active {
-  background: var(--gold);
-  color: #0A4226;
-}
-
-/* ── Fixture card iOS upgrades ── */
-.ios-app .fix-card {
-  border-radius: 14px;
-  box-shadow: 0 2px 10px rgba(14,90,51,0.07);
-  border: 1px solid #D8D4C8;
-}
-.ios-app .fix-card.is-live {
-  border: 1.5px solid #4CAF50;
-  box-shadow: 0 4px 16px rgba(14,90,51,0.10);
-  border-radius: 18px;
-}
 
 /* ── main container padding ── */
 .ios-app main { padding: 0 0 1rem; }
 
 /* ── Hide statusBar in iOS (header pill takes its place) ── */
 .ios-app #statusBar { display: none !important; }
-
-/* ── Fix fixtures content spacing ── */
-.ios-app #view-fixtures section { margin-top: 0 !important; }
-.ios-app #fixtures-list { margin-top: 0 !important; }
 
 /* ── Leaderboard card expandable ── */
 .ios-lb-card { cursor: pointer; flex-wrap: wrap; }
@@ -691,14 +544,14 @@ html.ios-app > body > header { display: none !important; }
 }
 .ios-lb-detail-row:last-child { border-bottom: none; }
 .ios-lb-detail-team {
-  font-family: 'IBM Plex Mono', monospace;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;
   font-size: 9px; font-weight: 600;
   border-radius: 4px; padding: 2px 5px;
   white-space: nowrap; flex-shrink: 0;
 }
 .ios-lb-detail-event { color: #5C6A60; flex: 1; font-size: 11.5px; }
 .ios-lb-detail-pts {
-  font-family: 'IBM Plex Mono', monospace;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;
   font-weight: 700; color: #166534;
   font-size: 12px; white-space: nowrap;
 }
@@ -707,89 +560,21 @@ html.ios-app > body > header { display: none !important; }
 .ios-detail-group-section summary { display: flex; align-items: center; justify-content: space-between; padding: 6px 0 5px; cursor: pointer; list-style: none; }
 .ios-detail-group-section summary::-webkit-details-marker { display: none; }
 .ios-detail-group-section[open] > summary { border-bottom: 1px solid #f0ede5; margin-bottom: 3px; }
-.ios-detail-section-label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #5C6A60; font-weight: 600; }
+.ios-detail-section-label { font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #5C6A60; font-weight: 600; }
 .ios-detail-section-label::before { content: '▸ '; font-size: 9px; }
 .ios-detail-group-section[open] .ios-detail-section-label::before { content: '▾ '; }
-.ios-detail-section-pts { font-family: 'IBM Plex Mono', monospace; font-weight: 700; color: #166534; font-size: 11px; }
+.ios-detail-section-pts { font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums; font-weight: 700; color: #166534; font-size: 11px; }
 details.detail-group-section { margin-bottom: .4rem; }
 details.detail-group-section summary { cursor: pointer; font-size: .82rem; padding: .3rem .7rem; display: flex; align-items: center; justify-content: space-between; color: #5C6A60; font-weight: 600; list-style: none; }
 details.detail-group-section summary::-webkit-details-marker { display: none; }
 .detail-group-label::before { content: '▸ '; font-size: .75rem; }
 details.detail-group-section[open] .detail-group-label::before { content: '▾ '; }
-.detail-section-pts { font-family: 'IBM Plex Mono', monospace; font-weight: 700; color: #166534; font-size: .82rem; }
+.detail-section-pts { font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums; font-weight: 700; color: #166534; font-size: .82rem; }
 .ios-lb-chevron-icon {
   font-size: 14px; color: #5C6A60;
   transition: transform 0.15s; flex-shrink: 0; align-self: center;
 }
 .ios-lb-card.expanded .ios-lb-chevron-icon { transform: rotate(90deg); }
-
-/* ── iOS Rules page ── */
-.ios-app #view-rules .rules-grid { display: none !important; }
-.ios-app #view-rules > section > .panel { display: none !important; }
-.ios-app #view-rules details.tiers { display: none !important; }
-#ios-rules-content { display: none; }
-.ios-app #ios-rules-content { display: block; }
-.ios-rules-label {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 10.5px; letter-spacing: .18em;
-  text-transform: uppercase; color: #5C6A60;
-  margin: 0 2px 10px;
-}
-.ios-rules-card {
-  background: #fff; border-radius: 18px;
-  box-shadow: 0 2px 10px rgba(22,101,52,0.08);
-  border: 1px solid #D8D4C8; overflow: hidden; margin-bottom: 18px;
-}
-.ios-rules-row {
-  display: flex; align-items: center; gap: 12px;
-  padding: 13px 14px; border-bottom: 1px solid #D8D4C8;
-}
-.ios-rules-row:last-child { border-bottom: none; }
-.ios-rules-row-body { flex: 1; min-width: 0; }
-.ios-rules-row-title { font-weight: 700; font-size: 14px; color: #16211A; }
-.ios-rules-row-sub { font-size: 11.5px; color: #5C6A60; margin-top: 2px; line-height: 1.35; }
-.ios-rules-pts {
-  flex-shrink: 0; font-family: 'IBM Plex Mono', monospace;
-  font-size: 12px; font-weight: 600;
-  padding: 5px 10px; border-radius: 999px; white-space: nowrap;
-}
-.ios-rules-pts.normal {
-  background: rgba(234,179,8,0.15);
-  color: var(--gold-dark);
-  border: 1px solid rgba(234,179,8,0.4);
-}
-.ios-rules-pts.accent { background: #166534; color: #fff; }
-.ios-rules-stakes { display: flex; gap: 10px; margin-bottom: 18px; }
-.ios-rules-stake-card { flex: 1; border-radius: 16px; padding: 15px 14px; }
-.ios-rules-stake-gold { background: rgba(234,179,8,0.12); border: 1.5px solid #EAB308; }
-.ios-rules-stake-spoon { background: rgba(192,57,43,0.06); border: 1.5px solid rgba(192,57,43,0.35); }
-.ios-rules-stake-rank { font-family: 'Anton', sans-serif; font-size: 30px; line-height: 1; }
-.ios-rules-stake-rank.gold { color: var(--gold-dark); }
-.ios-rules-stake-rank.spoon { color: #C0392B; }
-.ios-rules-stake-title { font-weight: 700; font-size: 13px; color: #16211A; margin-top: 8px; }
-.ios-rules-stake-desc { font-size: 11.5px; color: #5C6A60; margin-top: 3px; line-height: 1.4; }
-.ios-rules-pot-row {
-  display: flex; align-items: center; gap: 10px;
-  padding: 11px 14px; border-bottom: 1px solid #D8D4C8;
-}
-.ios-rules-pot-row:last-child { border-bottom: none; }
-.ios-rules-pot-emoji { font-size: 17px; }
-.ios-rules-pot-label { font-weight: 700; font-size: 14px; color: #16211A; flex: 1; }
-.ios-rules-pot-amt { font-family: 'Anton', sans-serif; font-size: 22px; }
-.ios-rules-pot-amt.gold { color: var(--gold-dark); }
-.ios-rules-pot-amt.spoon { color: #C0392B; }
-.ios-rules-tier-row {
-  display: flex; align-items: center; gap: 10px;
-  padding: 10px 14px; border-top: 1px solid #D8D4C8;
-}
-.ios-rules-tier-row:first-child { border-top: none; }
-.ios-rules-tier-badge {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px; font-weight: 600;
-  border-radius: 6px; padding: 3px 8px; flex-shrink: 0;
-}
-.ios-rules-tier-name { font-weight: 700; font-size: 13px; color: #16211A; }
-.ios-rules-tier-desc { margin-left: auto; font-size: 11px; color: #5C6A60; }
 
 /* ── iOS Onboarding / Landing ── */
 .ios-app #landing {
@@ -832,7 +617,7 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
 .ios-app .landing-opt .opt-desc { display: none; }
 .ios-app .landing-opt .opt-icon { font-size: 1.1rem; margin: 0; }
 .ios-app .landing-opt .opt-title {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Onest', sans-serif;
   font-weight: 700; font-size: 1rem;
   letter-spacing: 0; text-transform: none;
 }
@@ -853,7 +638,7 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
 }
 /* ── Game switcher (iOS only) ── */
 .ios-switcher-pill {
-  font-family: 'IBM Plex Mono', monospace;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;
   font-size: 10px; letter-spacing: .06em; text-transform: uppercase;
   background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.55);
   border: 1px solid rgba(255,255,255,0.18); border-radius: 6px;
@@ -865,7 +650,7 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
   border-color: rgba(234,179,8,0.45); font-weight: 700; pointer-events: none; cursor: default;
 }
 .ios-switcher-more {
-  font-family: 'IBM Plex Mono', monospace; font-size: 10px;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums; font-size: 10px;
   background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.4);
   border: 1px solid rgba(255,255,255,0.14); border-radius: 6px;
   padding: 3px 8px; cursor: pointer;
@@ -879,7 +664,7 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
 .ios-switcher-dropdown.open { display: block; }
 .ios-switcher-dropdown-item {
   display: block; width: 100%; text-align: left; background: none; border: none;
-  color: #fff; font-family: 'Inter', sans-serif; font-size: 13px;
+  color: #fff; font-family: 'Onest', sans-serif; font-size: 13px;
   padding: 9px 12px; cursor: pointer; border-radius: 7px; white-space: nowrap;
 }
 .ios-switcher-dropdown-item:active { background: rgba(255,255,255,0.08); }
@@ -945,11 +730,11 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
   animation: lx3-crestIn .56s cubic-bezier(.34,1.6,.45,1) .35s forwards;
 }
 .lx3-word {
-  font-family: 'Anton', sans-serif; font-size: 38px; letter-spacing: .04em; text-transform: uppercase; color: #fff;
+  font-family:'Onest',sans-serif;font-weight:800;font-variant-numeric:tabular-nums; font-size: 32px; letter-spacing: 0; text-transform: uppercase; color: #fff;
   opacity: 0; transform: translateY(12px); animation: lx3-up .5s cubic-bezier(.2,.7,.2,1) .7s forwards;
 }
 .lx3-kick {
-  font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: #DCFCE7;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums; font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: #DCFCE7;
   opacity: 0; animation: lx3-fade .5s ease-out .98s forwards;
 }
 @keyframes lx3-crestIn { 0% { opacity: 0; transform: scale(.5) translateY(8px); } 100% { opacity: 1; transform: scale(1) translateY(0); } }
@@ -966,7 +751,7 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
   display: none;
   position: fixed; inset: 0; z-index: 550;
   background: linear-gradient(180deg,#0E5A33 0%,#0B3D1F 100%);
-  overflow: hidden; color: #fff; font-family: 'Inter', sans-serif;
+  overflow: hidden; color: #fff; font-family: 'Onest', sans-serif;
   touch-action: none;
 }
 .ios-app #ios-signin.active { display: flex; flex-direction: column; }
@@ -990,18 +775,13 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
   padding: 64px 26px 0; min-height: 0;
 }
 .ios-signin-brand { display: flex; align-items: center; gap: 9px; justify-content: center; }
-.ios-signin-mark {
-  width: 26px; height: 26px; border-radius: 7px; background: rgba(255,255,255,0.12);
-  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-}
-.ios-signin-mark-s { font-family: 'Anton', sans-serif; font-size: 21px; color: #EAB308; line-height: 1; }
-.ios-signin-brand-name { font-family: 'Anton', sans-serif; font-size: 19px; letter-spacing: .06em; text-transform: uppercase; color: #EAB308; }
+.ios-signin-brand-name { font-family:'Onest',sans-serif;font-weight:800;font-variant-numeric:tabular-nums; font-size: 19px; letter-spacing: .06em; text-transform: uppercase; color: #EAB308; }
 .ios-signin-kicker {
-  font-family: 'IBM Plex Mono', monospace; font-size: 0.68rem; letter-spacing: 0.22em;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums; font-size: 0.68rem; letter-spacing: 0.22em;
   text-transform: uppercase; color: #EAB308; text-align: center; margin-bottom: 14px;
 }
 .ios-signin-title {
-  font-family: 'Anton', sans-serif; font-size: 42px; line-height: 1.04;
+  font-family:'Onest',sans-serif;font-weight:800;font-variant-numeric:tabular-nums; font-size: 36px; line-height: 1.08;
   text-transform: uppercase; text-align: center; margin: 0; letter-spacing: .01em; color: #fff;
 }
 .ios-signin-title .yr { color: #EAB308; }
@@ -1009,60 +789,19 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
   width: 100%; height: 52px; display: flex; align-items: center; justify-content: center;
   gap: 8px; background: #000; color: #fff;
   border: 1px solid rgba(255,255,255,0.16); border-radius: 12px;
-  font-family: -apple-system, 'SF Pro Text', 'Inter', sans-serif;
+  font-family: -apple-system, 'SF Pro Text', 'Onest', sans-serif;
   font-size: 17px; font-weight: 500; cursor: pointer; box-sizing: border-box;
 }
 .ios-signin-apple-icon { width: 18px; height: 22px; flex-shrink: 0; display: block; }
 
-/* ── iOS Pick Player Screen ─────────────────────────────────────── */
-#ios-pick-player {
-  display: none;
-  position: fixed; inset: 0; z-index: 550;
-  background: linear-gradient(180deg,#0E5A33 0%,#0B3D1F 100%);
-  overflow: hidden; color: #fff; font-family: 'Inter', sans-serif;
-}
-.ios-app #ios-pick-player.active { display: flex; flex-direction: column; }
-.ios-pick-header { padding: 60px 22px 14px; flex-shrink: 0; }
 .ios-pick-kicker {
-  font-family: 'IBM Plex Mono', monospace; font-size: 0.68rem; letter-spacing: 0.22em;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums; font-size: 0.68rem; letter-spacing: 0.22em;
   text-transform: uppercase; color: #EAB308; margin-bottom: 10px;
 }
-.ios-pick-title {
-  font-family: 'Anton', sans-serif; font-size: 34px; line-height: 1.02;
-  text-transform: uppercase; margin: 0; letter-spacing: .01em; color: #fff;
-}
-.ios-pick-sub { font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.6); margin: 12px 0 0; max-width: 300px; }
-.ios-pick-list { flex: 1; overflow-y: auto; padding: 6px 18px 8px; min-height: 0; }
-.ios-pick-row {
-  display: flex; align-items: center; gap: 12px; padding: 15px 16px; border-radius: 14px;
-  background: rgba(255,255,255,0.07); border: 1.5px solid rgba(255,255,255,0.18);
-  margin-bottom: 10px; cursor: pointer; transition: background .12s, border-color .12s;
-}
-.ios-pick-row.selected { background: rgba(234,179,8,0.12) !important; border-color: #EAB308 !important; }
-.ios-pick-avatar {
-  width: 34px; height: 34px; border-radius: 50%; flex-shrink: 0;
-  display: flex; align-items: center; justify-content: center;
-  background: rgba(255,255,255,0.1); color: #fff; font-family: 'Anton', sans-serif; font-size: 16px;
-}
-.ios-pick-row.selected .ios-pick-avatar { background: #EAB308; color: #0B3D1F; }
-.ios-pick-name { flex: 1; min-width: 0; font-size: 16px; font-weight: 600; color: #fff; }
-.ios-pick-chevron { color: rgba(255,255,255,0.4); font-size: 18px; line-height: 1; }
 .ios-pick-selected-badge {
-  font-family: 'IBM Plex Mono', monospace; font-size: 8.5px; font-weight: 700;
+  font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums; font-size: 8.5px; font-weight: 700;
   color: #0B3D1F; background: #EAB308; padding: 3px 7px; border-radius: 5px; letter-spacing: .06em;
 }
-.ios-pick-cta {
-  flex-shrink: 0;
-  padding: 14px 18px calc(18px + env(safe-area-inset-bottom));
-  background: linear-gradient(180deg, rgba(11,61,31,0) 0%, #0B3D1F 32%);
-}
-.ios-pick-cta-btn {
-  width: 100%; height: 54px; border: none; border-radius: 999px;
-  background: #EAB308; color: #0B3D1F; font-family: 'Inter', sans-serif;
-  font-weight: 700; font-size: 17px; cursor: pointer;
-  box-shadow: 0 8px 22px rgba(234,179,8,0.34); box-sizing: border-box;
-}
-.ios-pick-cta-btn:disabled { opacity: 0.4; cursor: default; box-shadow: none; }
 </style>
 <script>
   !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]);t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+" (stub)"},o="init capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys getNextSurveyStep onSessionId setPersonPropertiesForFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
@@ -1130,7 +869,7 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
       </svg>
     </div>
     <div class="lx3-word">SWEETSTEAK</div>
-    <div class="lx3-kick">World Cup 2026 · Sweepstake</div>
+    <div class="lx3-kick">Play along with friends</div>
   </div>
 </div>
 
@@ -1144,8 +883,8 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
       <span class="ios-signin-brand-name">Sweetsteak</span>
     </div>
     <div style="flex:1"></div>
-    <div class="ios-signin-kicker">11 June – 19 July 2026</div>
-    <h1 class="ios-signin-title">World Cup <span class="yr">2026</span><br>Sweepstake</h1>
+    <div class="ios-signin-kicker">Big events, small leagues</div>
+    <h1 class="ios-signin-title">Play along<br>with <span class="yr">friends</span></h1>
     <div style="flex:1.1"></div>
     <button class="ios-signin-apple-btn" id="ios-signin-apple-btn">
       <svg class="ios-signin-apple-icon" viewBox="0 0 384 512" aria-hidden="true">
@@ -1160,50 +899,19 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
   </div>
 </div>
 
-<!-- iOS PICK PLAYER SCREEN (hidden on web, shown on iOS after joining a game) -->
-<div id="ios-pick-player">
-  <div class="ios-ob-glow"></div>
-  <div class="ios-ob-ring1"></div>
-  <div class="ios-ob-ring2"></div>
-
-  <!-- Page 1: who are you? -->
-  <div id="ios-pick-page-player" style="display:flex;flex-direction:column;flex:1;min-height:0;">
-    <div class="ios-pick-header">
-      <div class="ios-pick-kicker" id="ios-pick-kicker">WELCOME TO THE GAME</div>
-      <h1 class="ios-pick-title">Which player<br>are you?</h1>
-      <p class="ios-pick-sub">Pick your name so we can track your teams.</p>
-    </div>
-    <div class="ios-pick-list" id="ios-pick-list"></div>
-    <div class="ios-pick-cta">
-      <button class="ios-pick-cta-btn" id="ios-pick-cta" disabled>That's me →</button>
-    </div>
-  </div>
-
-  <!-- Page 2: notification pre-prompt -->
-  <div id="ios-pick-page-notif" style="display:none;flex-direction:column;flex:1;">
-    <div class="ios-pick-header" style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:80px;">
-      <div class="ios-pick-kicker">STAY IN THE GAME</div>
-      <h1 class="ios-pick-title">Know when<br>your team plays</h1>
-      <p class="ios-pick-sub" style="margin-top:14px;">Kick-off alerts, half-time scores, and giant killings — only for your teams. No general match spam.</p>
-    </div>
-    <div class="ios-pick-cta" style="flex-direction:column;gap:10px;margin-bottom:48px;">
-      <button class="ios-pick-cta-btn" id="ios-notif-enable-btn">Turn on notifications</button>
-      <button id="ios-notif-skip-btn" style="background:none;border:none;color:rgba(255,255,255,0.4);font-size:14px;font-family:'Inter',sans-serif;cursor:pointer;padding:10px 0;">Maybe later</button>
-    </div>
-  </div>
-</div>
-
 <!-- LANDING (shown when no ?g= group code in URL) -->
 <div id="landing">
-  <button id="landing-back-btn" class="hidden" style="position:absolute;top:max(env(safe-area-inset-top,0px),1rem);left:1rem;background:none;border:none;color:rgba(255,255,255,.7);font-size:.9rem;font-family:'Inter',sans-serif;cursor:pointer;padding:.25rem .5rem;z-index:1;">← Back</button>
-  <div class="landing-logo">World Cup <span>2026</span><br>Sweepstake</div>
-  <p class="landing-sub">Draw your teams. Climb the board.<br>Win the pot — or the wooden spoon.</p>
+  <button id="landing-back-btn" class="hidden" style="position:absolute;top:max(env(safe-area-inset-top,0px),1rem);left:1rem;background:none;border:none;color:rgba(255,255,255,.7);font-size:.9rem;font-family:'Onest',sans-serif;cursor:pointer;padding:.25rem .5rem;z-index:1;">← Back</button>
+  <div class="landing-logo">Sweet<span>steak</span></div>
+  <p class="landing-sub">Choose an event, then create or join a game with friends.</p>
 
-  <div class="landing-options">
+  <div id="event-list" class="event-list"><p class="event-msg">Loading events…</p></div>
+
+  <div class="landing-options hidden" id="landing-options">
     <div class="landing-opt" id="opt-create" tabindex="0">
       <div class="opt-icon">🏆</div>
       <div class="opt-title">Create a game</div>
-      <div class="opt-desc">Set up a new sweepstake for your group</div>
+      <div class="opt-desc">Set up a new game for your group</div>
     </div>
     <div class="landing-opt" id="opt-join" tabindex="0">
       <div class="opt-icon">🎟️</div>
@@ -1219,22 +927,12 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
       <div id="create-form">
         <div class="field">
           <label for="lg-name">Group name</label>
-          <input type="text" id="lg-name" placeholder="e.g. Office Sweepstake 2026" maxlength="60">
-        </div>
-        <div class="field">
-          <label for="lg-price">Entry price</label>
-          <input type="text" id="lg-price" placeholder="e.g. £5" maxlength="20" value="£5">
-        </div>
-        <div class="field">
-          <label for="lg-players">Number of players</label>
-          <select id="lg-players" style="width:100%;padding:.6rem .8rem;border:1px solid rgba(255,255,255,.2);border-radius:8px;font-family:'Inter',sans-serif;font-size:.95rem;background:rgba(255,255,255,.08);color:#fff;">
-            <option value="" style="background:#1a3a2a">— select —</option>
-          </select>
+          <input type="text" id="lg-name" placeholder="e.g. Office Masters" maxlength="60">
         </div>
         <div class="field">
           <label for="lg-pin">Admin PIN <span style="font-weight:400;text-transform:none;letter-spacing:0;opacity:.7">(min 4 chars)</span></label>
           <input type="password" id="lg-pin" placeholder="Choose a PIN" maxlength="30">
-          <p class="hint">Keep this safe — you'll need it to save the draw and reset the board.</p>
+          <p class="hint">Keep this safe — you'll need it to manage the game from another device.</p>
         </div>
         <p class="landing-err" id="lg-err"></p>
         <div class="btn-row" style="justify-content:flex-start;margin-top:1.25rem;">
@@ -1258,7 +956,7 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
     <div id="panel-join" class="landing-form-card hidden">
       <div class="field">
         <label for="lg-code">Game code</label>
-        <input type="text" id="lg-code" placeholder="e.g. x7m3qk" maxlength="6" autocomplete="off" style="text-transform:lowercase;font-family:'IBM Plex Mono',monospace;font-size:1.1rem;letter-spacing:.1em;">
+        <input type="text" id="lg-code" placeholder="e.g. x7m3qk" maxlength="6" autocomplete="off" style="text-transform:lowercase;font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;font-size:1.1rem;letter-spacing:.1em;">
       </div>
       <p class="landing-err" id="lg-join-err"></p>
       <div class="btn-row" style="justify-content:flex-start;margin-top:.25rem;">
@@ -1267,70 +965,60 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
     </div>
 
   </div>
+
+  <details class="past-events hidden" id="past-events" style="margin-bottom:auto;">
+    <summary>Past events</summary>
+    <div id="past-list"></div>
+  </details>
+</div>
+
+<!-- Shown instead of a game that has finished, doesn't exist or won't load -->
+<div id="game-message" class="hidden">
+  <div class="landing-logo">Sweet<span>steak</span></div>
+  <h1 id="game-message-title"></h1>
+  <p id="game-message-text"></p>
+  <button class="btn-gold" id="game-message-btn"></button>
 </div>
 
 <!-- QUICK START TIPS MODAL -->
 <div id="tips-modal" class="hidden">
   <div class="tips-card">
     <p class="tips-heading">You're all set!</p>
-    <p class="tips-sub">Here's how to run your sweepstake:</p>
-    <ol class="tips-steps">
-      <li><strong>Share your code</strong> — send the 6-character code below to your players so they can join.</li>
-      <li><strong>Set up the draw</strong> — once you're in, go to the <em>Draw</em> tab, enter player names, then tap <em>Start the draw</em>. Teams are revealed one by one.</li>
-      <li><strong>Save &amp; go live</strong> — after the draw completes, tap <em>Save &amp; go live</em> and enter your PIN. All players instantly see the results.</li>
-      <li><strong>Reclaim admin anywhere</strong> — if you join on a different device, tap <em>Settings</em> → enter your PIN under <em>Admin access</em> to restore full control.</li>
-    </ol>
+    <p class="tips-sub">Here's how to run your game:</p>
+    <ol class="tips-steps" id="tips-steps"></ol>
     <button class="btn-gold" id="tipsDismissBtn">Got it</button>
   </div>
 </div>
 
 <header>
-  <h1 class="display">World Cup <span class="yr">2026</span><br>Sweepstake</h1>
-  <p class="strap" id="headerStrap">48 teams</p>
+  <h1 class="display" id="headerTitle">Sweetsteak</h1>
+  <p class="strap" id="headerStrap"></p>
   <div class="ticker-wrap"><div class="ticker" id="ticker" aria-hidden="true"></div></div>
 </header>
 
 <nav class="tab-bar">
-  <button data-view="fixtures">Fixtures</button>
-  <button class="active" data-view="leaderboard">Leaderboard</button>
+  <button data-view="picks">Picks</button>
   <button data-view="rules">Rules</button>
-  <button data-view="draw">Draw</button>
   <button data-view="admin" id="tab-admin">More</button>
 </nav>
 
+<p id="game-loading">Loading…</p>
+
 <main>
 
-<!-- LEADERBOARD -->
-<div id="view-leaderboard" class="view active">
+<!-- PICKS -->
+<div id="view-picks" class="view">
   <section>
-    <p class="kicker">Live standings</p>
-    <div class="h2-row">
-      <h2 class="display">Leaderboard</h2>
-      <button class="refresh-btn" id="lbRefreshBtn" title="Refresh" aria-label="Refresh leaderboard"><span>↻</span></button>
+    <h2 class="display">Picks</h2>
+    <div class="panel">
+      <h3 id="picks-event"></h3>
+      <p style="font-size:1.2rem;font-weight:700;">Picks open soon</p>
+      <p style="font-size:.92rem;color:var(--muted);margin-top:.35rem;">You'll choose your golfers here before the first tee time. For now, invite your friends.</p>
     </div>
-    <div class="status-bar" id="statusBar">
-      <span class="dot off" id="statusDot"></span>
-      <span id="statusText">Loading…</span>
-    </div>
-    <div id="lb-loading" class="loading">Loading…</div>
-    <div id="lb-nodraw" class="empty hidden">Draw hasn't happened yet — check back soon.</div>
-    <div id="ios-lb-cards"></div>
-    <div class="lb-wrap">
-      <table class="lb hidden" id="lb-table">
-        <thead>
-          <tr>
-            <th style="width:34px">#</th>
-            <th>Player</th>
-            <th>Teams</th>
-            <th class="r" title="Goals scored (excl. penalties)" data-tip="Goals scored (excl. penalties)">⚽</th>
-            <th class="r" title="Points from wins & draws" data-tip="Points from wins & draws">Win</th>
-            <th class="r" title="Progression bonus — reaching R32, R16, QF, SF, Final, Winner" data-tip="Progression bonus — R32/R16/QF/SF/Final/Winner">Prog</th>
-            <th class="r" title="Giant-killing bonus — beating a higher-tier team" data-tip="Giant-killing bonus — beating a higher-tier team">GK</th>
-            <th class="r">Pts</th>
-          </tr>
-        </thead>
-        <tbody id="lb-body"></tbody>
-      </table>
+    <div class="panel" style="margin-top:1.25rem;">
+      <h3>Game code</h3>
+      <p class="code-lg" id="picks-code">—</p>
+      <button class="btn-ink" id="picksCopyBtn" style="padding:.5rem 1.2rem;font-size:.85rem;">Copy code</button>
     </div>
   </section>
 </div>
@@ -1338,121 +1026,11 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
 <!-- RULES -->
 <div id="view-rules" class="view">
   <section>
-    <h2 class="display">The small print</h2>
-    <div class="rules-grid">
-<div class="panel">
-        <h3 id="prizes-heading">Prizes — £70 pot</h3>
-        <table class="prizes">
-          <tr><td>Most points<br><span class="sub"></span></td><td class="amt big" id="prize-1st">£40</td></tr>
-          <tr><td>Second place<br><span class="sub"></span></td><td class="amt" id="prize-2nd">£15</td></tr>
-          <tr><td>Third place<br><span class="sub"></span></td><td class="amt" id="prize-3rd">£10</td></tr>
-          <tr><td>Wooden Spoon<br><span class="sub"></span></td><td class="amt" id="prize-spoon">£5</td></tr>
-        </table>
-      </div>
+    <h2 class="display">How it works</h2>
+    <div class="panel">
+      <ul class="event-rules" id="event-rules"></ul>
+      <p style="font-size:.85rem;color:var(--muted);margin-top:.75rem;">Full points will be here before picks open.</p>
     </div>
-    <div class="panel" style="margin-top:1.25rem;">
-      <h3>Scoring</h3>
-      <table class="score-tbl">
-        <tr><td>Win (any stage except 3rd place play-off)</td><td>+3 pts</td></tr>
-        <tr><td>Group stage draw</td><td>+1 pt (per team)</td></tr>
-        <tr><td>Every goal scored (excl. penalties)</td><td>+1 pt per goal</td></tr>
-        <tr><td>Giant-killing (beat a team from 1 / 2 / 3 tiers above)</td><td>+3 / +6 / +10 pts bonus</td></tr>
-        <tr><td>Reach Round of 32</td><td>+1 pt</td></tr>
-        <tr><td>Reach Round of 16</td><td>+2 pts</td></tr>
-        <tr><td>Reach Quarter-finals</td><td>+3 pts</td></tr>
-        <tr><td>Reach Semi-finals</td><td>+4 pts</td></tr>
-        <tr><td>Reach Final</td><td>+5 pts</td></tr>
-        <tr><td>Win the tournament</td><td>+3 pts</td></tr>
-        <tr><td>Win the 3rd place play-off</td><td>+1 pt (not +3)</td></tr>
-      </table>
-    </div>
-    <details class="tiers">
-      <summary>View all 48 teams — ranked &amp; tiered</summary>
-      <div class="tier-cols">
-        <div><h5 class="tier-col-head bA">Tier 1 · Contenders</h5><ul id="tier-list-A" class="tier-team-list"></ul></div>
-        <div><h5 class="tier-col-head bB">Tier 2 · Challengers</h5><ul id="tier-list-B" class="tier-team-list"></ul></div>
-        <div><h5 class="tier-col-head bC">Tier 3 · Outsiders</h5><ul id="tier-list-C" class="tier-team-list"></ul></div>
-        <div><h5 class="tier-col-head bD">Tier 4 · Wildcards</h5><ul id="tier-list-D" class="tier-team-list"></ul></div>
-      </div>
-    </details>
-  </section>
-</div>
-
-<!-- DRAW -->
-<div id="view-draw" class="view">
-  <section>
-    <h2 class="display">The draw</h2>
-
-    <div id="draw-locked" class="draw-locked hidden">
-      <p class="display">Draw Complete</p>
-      <p style="opacity:.85;margin:.4rem 0 1.25rem;font-size:.9rem;">All picks are locked.</p>
-      <div class="btn-row">
-        <button class="btn-ghost" id="copyLockedBtn">Copy results</button>
-      </div>
-    </div>
-
-    <div id="draw-pending" class="draw-locked hidden">
-      <p class="display">Draw Pending</p>
-      <p style="opacity:.85;margin:.4rem 0;font-size:.9rem;">The draw hasn't happened yet. Check back soon.</p>
-    </div>
-
-    <div id="draw-live">
-      <div class="draw-stage">
-        <div id="setup" class="hidden">
-          <p class="pick-label">Who's playing?</p>
-          <div class="setup-controls">
-            <span class="player-count" id="playerCountDisplay">0 players</span>
-          </div>
-          <div class="names-list" id="namesGrid"></div>
-          <p class="draw-hint" id="setup-hint">Enter player names above, then tap <strong>Start the draw</strong> to assign teams.</p>
-          <div class="btn-row">
-            <button class="btn-ghost" id="addPlayerBtn">+ Add player</button>
-            <button class="btn-ghost" id="removePlayerBtn">− Remove player</button>
-            <button class="btn-gold" id="startBtn">Start the draw</button>
-          </div>
-        </div>
-        <div id="drawing" class="hidden">
-          <p class="pick-label" id="tierLabel"></p>
-          <p class="up-next" id="upNext"></p>
-          <div class="reveal-zone" id="revealZone"></div>
-          <div class="btn-row">
-            <button class="btn-gold" id="drawBtn">Draw team</button>
-            <button class="btn-ghost" id="allBtn">Reveal all remaining</button>
-          </div>
-          <p class="draw-prog" id="drawProg"></p>
-        </div>
-        <div id="done" class="hidden">
-          <div class="done-banner" style="margin-top:.5rem;">
-            <p class="display">Draw complete</p>
-            <p style="opacity:.85;font-size:.9rem;margin-top:.4rem;">All 48 teams assigned.</p>
-          </div>
-          <div class="btn-row">
-            <button class="btn-gold" id="copyBtn">Copy results</button>
-            <button class="btn-ghost" id="saveDrawBtn">Save &amp; go live</button>
-            <button class="btn-ghost" id="redoBtn">Redraw</button>
-          </div>
-          <p class="toast hidden" id="copyToast">Copied to clipboard.</p>
-          <p class="toast hidden" id="saveErrToast" style="color:#F8A;"></p>
-        </div>
-      </div>
-      <div style="margin-top:1.25rem;text-align:right;">
-        <button class="btn-ghost hidden" id="toggleMathsBtn" style="font-size:.8rem;padding:.3rem .8rem;color:var(--ink);border-color:var(--rule);">Show how teams were assigned</button>
-      </div>
-      <div class="wallchart" id="wallchart"></div>
-    </div>
-  </section>
-</div>
-
-<!-- FIXTURES -->
-<div id="view-fixtures" class="view">
-  <section>
-    <p class="kicker">Schedule</p>
-    <div class="h2-row">
-      <h2 class="display">Fixtures</h2>
-      <button class="refresh-btn" id="fixRefreshBtn" title="Refresh" aria-label="Refresh fixtures"><span>↻</span></button>
-    </div>
-    <div id="ios-fix-seg" style="display:none"></div>
-    <div id="fixtures-list" style="margin-top:1.25rem;"></div>
   </section>
 </div>
 
@@ -1465,7 +1043,7 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
     <h2 class="display">More</h2>
     <div class="panel" style="margin-top:1.5rem;">
       <h3>Other games</h3>
-      <p style="font-size:.88rem;color:var(--muted);margin-bottom:.75rem;">Create a new sweepstake or join one that's already running.</p>
+      <p style="font-size:.88rem;color:var(--muted);margin-bottom:.75rem;">Create a new game or join one that's already running.</p>
       <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.5rem;">
         <button class="btn-ink" id="createNewGameBtn" style="padding:.55rem 1.3rem;font-size:.85rem;">Create new game</button>
         <button class="btn-ink" id="joinOtherGameBtn" style="padding:.55rem 1.3rem;font-size:.85rem;">Join a game</button>
@@ -1473,7 +1051,7 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
       <div id="joinOtherGameForm" class="hidden" style="margin-top:.75rem;">
         <div style="display:flex;gap:.5rem;flex-wrap:wrap;">
           <input type="text" id="joinOtherCodeInput" placeholder="Game code" maxlength="6"
-            style="flex:1;min-width:0;padding:.55rem .75rem;border:1.5px solid var(--rule);border-radius:8px;font-size:.95rem;font-family:'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:lowercase;background:var(--surface);color:var(--ink);">
+            style="flex:1;min-width:0;padding:.55rem .75rem;border:1.5px solid var(--rule);border-radius:8px;font-size:.95rem;font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.1em;text-transform:lowercase;background:var(--surface);color:var(--ink);">
           <button class="btn-ink" id="joinOtherCodeBtn" style="padding:.55rem 1.2rem;font-size:.85rem;white-space:nowrap;">Join</button>
         </div>
         <p class="landing-err" id="joinOtherErr" style="margin-top:.5rem;"></p>
@@ -1481,7 +1059,7 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
     </div>
     <div class="panel" style="margin-top:1.25rem;">
       <h3>Game code</h3>
-      <p style="font-family:'IBM Plex Mono',monospace;font-size:1.6rem;letter-spacing:.12em;margin-bottom:.5rem;" id="member-share-url">—</p>
+      <p class="code-lg" id="member-share-url">—</p>
       <p style="font-size:.78rem;color:var(--muted);margin-bottom:.75rem;">Share this code with friends to invite them.</p>
       <button class="btn-ink" id="memberCopyCodeBtn" style="padding:.5rem 1.2rem;font-size:.85rem;">Copy code</button>
     </div>
@@ -1493,13 +1071,13 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
       <button class="btn-danger" id="iosLogoutBtn" style="display:none;">Log out</button>
       <p style="font-size:.75rem;color:var(--muted);margin-top:.6rem;display:none;" id="iosLogoutHint">Signs you out of Apple ID. Your games stay saved on this device — sign back in any time.</p>
       <button class="btn-danger" id="iosLeaveGameBtn" style="display:none;margin-top:.75rem;">Leave game</button>
-      <p style="font-size:.75rem;color:var(--muted);margin-top:.6rem;display:none;" id="iosLeaveGameHint">Removes this game from your device. Your player slot stays in the game — rejoin with the code any time.</p>
+      <p style="font-size:.75rem;color:var(--muted);margin-top:.6rem;display:none;" id="iosLeaveGameHint">Removes this game from your device. You can rejoin with the code any time.</p>
       <button class="btn-danger" id="iosDeleteAccountBtn" style="display:none;margin-top:1.25rem;">Delete account</button>
       <p style="font-size:.75rem;color:var(--muted);margin-top:.6rem;display:none;" id="iosDeleteAccountHint">Removes your Apple ID and signs you out of all games. The games still exist — you can rejoin with the code.</p>
     </div>
     <div class="panel" style="margin-top:1.25rem;">
       <h3>Admin access</h3>
-      <p style="font-size:.88rem;color:var(--muted);margin-bottom:.75rem;">If you created this game on another device, enter your admin PIN to restore access. Admin access lets you reset the draw, view live match stats, and manage the game.</p>
+      <p style="font-size:.88rem;color:var(--muted);margin-bottom:.75rem;">If you created this game on another device, enter your admin PIN to restore access. Admin access lets you manage the game.</p>
       <div style="display:flex;gap:.5rem;flex-wrap:wrap;">
         <input type="password" id="claimPinInput" placeholder="Admin PIN" maxlength="20"
           style="flex:1;min-width:0;padding:.55rem .75rem;border:1.5px solid var(--rule);border-radius:8px;font-size:.95rem;font-family:inherit;background:var(--surface);color:var(--ink);">
@@ -1515,21 +1093,19 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
     <h2 class="display">Admin <button class="tips-help-btn" id="tipsHelpBtn" aria-label="Getting started guide">?</button></h2>
     <div class="admin-tabs">
       <button class="active" data-atab="code">Game</button>
-      <button data-atab="status">Live Data</button>
-      <button data-atab="danger">Reset Draw</button>
       <button data-atab="leave">Leave Game</button>
     </div>
 
     <div class="asec active" id="atab-code">
       <div class="panel" style="margin-top:1.25rem;">
         <h3>Game code</h3>
-        <p style="font-family:'IBM Plex Mono',monospace;font-size:1.6rem;letter-spacing:.12em;margin-bottom:.5rem;" id="admin-share-url">—</p>
+        <p class="code-lg" id="admin-share-url">—</p>
         <p style="font-size:.78rem;color:var(--muted);margin-bottom:.75rem;">Share this code with your players — they enter it on the home screen to join.</p>
         <button class="btn-ink" id="adminCopyLinkBtn" style="padding:.5rem 1.2rem;font-size:.85rem;">Copy code</button>
       </div>
       <div class="panel" style="margin-top:1.25rem;">
         <h3>Other games</h3>
-        <p style="font-size:.88rem;color:var(--muted);margin-bottom:.75rem;">Create a new sweepstake or join one that's already running.</p>
+        <p style="font-size:.88rem;color:var(--muted);margin-bottom:.75rem;">Create a new game or join one that's already running.</p>
         <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.5rem;">
           <button class="btn-ink" id="adminCreateNewGameBtn" style="padding:.55rem 1.3rem;font-size:.85rem;">Create new game</button>
           <button class="btn-ink" id="adminJoinOtherGameBtn" style="padding:.55rem 1.3rem;font-size:.85rem;">Join a game</button>
@@ -1537,31 +1113,11 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
         <div id="adminJoinOtherGameForm" class="hidden" style="margin-top:.75rem;">
           <div style="display:flex;gap:.5rem;flex-wrap:wrap;">
             <input type="text" id="adminJoinOtherCodeInput" placeholder="Game code" maxlength="6"
-              style="flex:1;min-width:0;padding:.55rem .75rem;border:1.5px solid var(--rule);border-radius:8px;font-size:.95rem;font-family:'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:lowercase;background:var(--surface);color:var(--ink);">
+              style="flex:1;min-width:0;padding:.55rem .75rem;border:1.5px solid var(--rule);border-radius:8px;font-size:.95rem;font-family:'Onest',sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.1em;text-transform:lowercase;background:var(--surface);color:var(--ink);">
             <button class="btn-ink" id="adminJoinOtherCodeBtn" style="padding:.55rem 1.2rem;font-size:.85rem;white-space:nowrap;">Join</button>
           </div>
           <p class="landing-err" id="adminJoinOtherErr" style="margin-top:.5rem;"></p>
         </div>
-      </div>
-    </div>
-
-    <div class="asec" id="atab-status">
-      <div class="stat-grid" id="statGrid" style="margin-top:1.25rem;">
-        <div class="stat-card"><div class="label">Matches played</div><div class="value" id="statPlayed">—</div></div>
-        <div class="stat-card"><div class="label">Matches live now</div><div class="value live" id="statLive">—</div></div>
-        <div class="stat-card"><div class="label">Goals scored</div><div class="value" id="statGoals">—</div></div>
-        <div class="stat-card"><div class="label">Last updated</div><div class="value" id="statUpdated" style="font-size:1rem;padding-top:.2rem;">—</div></div>
-      </div>
-      <div class="btn-row" style="justify-content:flex-start;">
-        <button class="btn-ink" id="refreshBtn" style="padding:.55rem 1.3rem;font-size:.85rem;">Force refresh</button>
-      </div>
-    </div>
-
-    <div class="asec" id="atab-danger">
-      <div class="danger-zone" style="margin-top:1.25rem;">
-        <h3>Reset draw</h3>
-        <p>Deletes the saved draw from the database. The draw can then be re-run. This cannot be undone — use with extreme caution.</p>
-        <button class="btn-danger" id="resetDrawBtn">Reset draw…</button>
       </div>
     </div>
 
@@ -1584,19 +1140,46 @@ details.detail-group-section[open] .detail-group-label::before { content: '▾ '
 
 </main>
 
-<footer>
-  Tournament runs 11 June – 19 July 2026 · Tiers based on FIFA world rankings at the time of the draw.<br>
-  Scores via <a href="https://www.football-data.org" style="color:inherit">football-data.org</a>
-</footer>
+<footer id="footer"></footer>
 
 <script>
 // ─── GROUP CODE ───────────────────────────────────────────────────────────────
 const GROUP_CODE = new URLSearchParams(window.location.search).get('g');
+if (GROUP_CODE) document.documentElement.classList.add('game-loading'); // until applyEvent()
 
 // ─── ROLE HELPERS ─────────────────────────────────────────────────────────────
 function getRole(code) { return localStorage.getItem('sg_role_' + code) || 'member'; }
 function setRole(code, role) { localStorage.setItem('sg_role_' + code, role); }
-function clearRole(code) { localStorage.removeItem('sg_role_' + code); }
+function clearGame(code) { ['role', 'event', 'name', 'player', 'tips_seen'].forEach(k => localStorage.removeItem(`sg_${k}_${code}`)); }
+
+// ─── EVENTS ───────────────────────────────────────────────────────────────────
+// The list and all event wording come from the server (lib/events.js).
+let currentEvent = null; // the open game's event, once loaded
+
+async function fetchEvents() {
+  const r = await fetch('/api/events');
+  if (!r.ok) throw new Error('Events request failed: ' + r.status);
+  return (await r.json()).events;
+}
+
+// Games saved on this device: [{ code, name, eventId }]. Games saved without an event
+// are from the 2026 World Cup, which has closed, so they are left out.
+function savedGames() {
+  const games = [];
+  for (let i = 0; i < localStorage.length; i++) {
+    const key = localStorage.key(i);
+    if (!key || !key.startsWith('sg_role_')) continue;
+    const code = key.slice(8);
+    const eventId = localStorage.getItem('sg_event_' + code);
+    if (eventId) games.push({ code, eventId, name: localStorage.getItem('sg_name_' + code) || code.toUpperCase() });
+  }
+  return games;
+}
+
+function rememberGame(code, data) {
+  if (data.group_name) localStorage.setItem('sg_name_' + code, data.group_name);
+  if (data.event_id)   localStorage.setItem('sg_event_' + code, data.event_id);
+}
 
 // ─── NOTIFICATION HELPERS ─────────────────────────────────────────────────────
 function renderNotifPanel() {
@@ -1612,8 +1195,8 @@ function renderNotifPanel() {
   } else {
     html = `<div class="notif-toggle-row">
       <div>
-        <div class="notif-toggle-title">Match notifications</div>
-        <div class="notif-toggle-desc">Kick-off, results &amp; draws for your team</div>
+        <div class="notif-toggle-title">Game notifications</div>
+        <div class="notif-toggle-desc">Updates about your golfers</div>
       </div>
       <label class="ios-toggle">
         <input type="checkbox" ${enabled ? 'checked' : ''} onchange="toggleNotifications(this.checked)">
@@ -1641,18 +1224,13 @@ window.handlePushToken = function(data) {
   if (!data || !data.token) return;
   const token = data.token;
   localStorage.setItem('sg_push_token', token);
-  for (let i = 0; i < localStorage.length; i++) {
-    const key = localStorage.key(i);
-    if (key && key.startsWith('sg_role_')) {
-      const gCode = key.slice(8);
-      const playerName = localStorage.getItem('sg_player_' + gCode) || null;
-      fetch('/api/notifications?g=' + gCode, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ token, player_name: playerName }),
-      }).catch(() => {});
-    }
-  }
+  savedGames().forEach(({ code }) => {
+    fetch('/api/notifications?g=' + code, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ token, player_name: localStorage.getItem('sg_player_' + code) || null }),
+    }).catch(() => {});
+  });
 };
 window.handleNotificationPermission = function(data) {
   if (!data) return;
@@ -1687,6 +1265,28 @@ window.handleNotificationTap = function() {
 
 const IS_ADMIN = GROUP_CODE ? getRole(GROUP_CODE) === 'admin' : false;
 
+// ─── JOIN A GAME ──────────────────────────────────────────────────────────────
+async function joinGame(rawCode, btn, err) {
+  const code = rawCode.trim().toLowerCase();
+  const label = btn.textContent;
+  const fail = msg => {
+    err.textContent = msg; err.classList.add('show');
+    btn.disabled = false; btn.textContent = label;
+  };
+  err.classList.remove('show');
+  if (code.length < 4) { fail('Enter a valid game code.'); return; }
+  if (code === GROUP_CODE) { fail("You're already in this game."); return; }
+  btn.disabled = true; btn.textContent = 'Checking…';
+  try {
+    const r = await fetch('/api/group?g=' + encodeURIComponent(code));
+    if (r.status === 404) { fail('Game not found. Check the code and try again.'); return; }
+    if (!r.ok) { fail('Something went wrong — try again.'); return; }
+    window.location.href = '/?g=' + encodeURIComponent(code); // loadGame() saves it on this device
+  } catch (e) {
+    fail('Network error — try again.');
+  }
+}
+
 // ─── TIPS MODAL ───────────────────────────────────────────────────────────────
 let _tipsCode = null;
 function showTipsModal(code) {
@@ -1706,6 +1306,62 @@ document.getElementById('tipsDismissBtn').addEventListener('click', () => {
   const panelCreate = document.getElementById('panel-create');
   const panelJoin   = document.getElementById('panel-join');
 
+  let selectedEvent = null;
+
+  function renderEvents(events) {
+    const list = document.getElementById('event-list');
+    const current = events.filter(e => e.status === 'current');
+    const past = events.filter(e => e.status === 'past');
+
+    list.innerHTML = '';
+    current.forEach(ev => {
+      const card = document.createElement('button');
+      card.className = 'event-card';
+      card.innerHTML = `<span class="event-dates">${esc(ev.dates)}</span><span class="event-name">${esc(ev.name)}</span><span class="event-tag">${esc(ev.tagline)}</span>`;
+      card.addEventListener('click', () => select(ev.id));
+      card.dataset.event = ev.id;
+      list.appendChild(card);
+    });
+    function select(id) {
+      selectedEvent = id;
+      list.querySelectorAll('.event-card').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.event === id)));
+    }
+    if (current.length) select(current[0].id);
+    else {
+      list.innerHTML = '<p class="event-msg">No events are open right now. You can still join a game with its code.</p>';
+      optCreate.classList.add('hidden');
+    }
+
+    const pastList = document.getElementById('past-list');
+    pastList.innerHTML = '';
+    past.forEach(ev => {
+      const box = document.createElement('div');
+      box.className = 'past-event';
+      box.innerHTML = `<span class="event-dates">${esc(ev.dates)}</span><span class="event-name">${esc(ev.name)}</span><span class="event-tag">Finished</span>`;
+      pastList.appendChild(box);
+    });
+    document.getElementById('past-events').classList.toggle('hidden', !past.length);
+  }
+
+  async function loadEvents() {
+    let events;
+    try {
+      events = await fetchEvents();
+    } catch (e) {
+      console.warn('Events fetch failed', e);
+      const list = document.getElementById('event-list');
+      list.innerHTML = '<p class="event-msg">Could not load events. You can still join a game with its code.<br><button class="btn-ghost" style="margin-top:.75rem;padding:.5rem 1.2rem;font-size:.85rem;">Try again</button></p>';
+      list.querySelector('button').addEventListener('click', loadEvents);
+      optCreate.classList.add('hidden');
+      document.getElementById('landing-options').classList.remove('hidden');
+      return null;
+    }
+    optCreate.classList.remove('hidden');
+    renderEvents(events);
+    document.getElementById('landing-options').classList.remove('hidden');
+    return events;
+  }
+
   function showPanel(which) {
     optCreate.classList.toggle('active', which === 'create');
     optJoin.classList.toggle('active', which === 'join');
@@ -1713,21 +1369,14 @@ document.getElementById('tipsDismissBtn').addEventListener('click', () => {
     panelJoin.classList.toggle('hidden', which !== 'join');
   }
 
-  // Populate player count dropdown
-  const lgPlayers = document.getElementById('lg-players');
-  for (let i=2;i<=48;i++) { const o=document.createElement('option'); o.value=i; o.textContent=i+' players'; o.style.background='#1a3a2a'; lgPlayers.appendChild(o); }
-
   // ── CREATE ──
   document.getElementById('lg-create-btn').addEventListener('click', async () => {
     const name        = document.getElementById('lg-name').value.trim();
-    const price       = document.getElementById('lg-price').value.trim();
     const pin         = document.getElementById('lg-pin').value;
-    const playerCount = parseInt(document.getElementById('lg-players').value) || null;
     const err         = document.getElementById('lg-err');
     err.classList.remove('show');
 
     if (!name) { err.textContent = 'Enter a group name.'; err.classList.add('show'); return; }
-    if (!playerCount) { err.textContent = 'Select number of players.'; err.classList.add('show'); return; }
     if (pin.length < 4) { err.textContent = 'PIN must be at least 4 characters.'; err.classList.add('show'); return; }
 
     const btn = document.getElementById('lg-create-btn');
@@ -1737,7 +1386,7 @@ document.getElementById('tipsDismissBtn').addEventListener('click', () => {
       const r = await fetch('/api/group', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ group_name: name, entry_price: price || '£5', admin_pin: pin, player_count: playerCount, apple_id: localStorage.getItem('sg_apple_id') || undefined })
+        body: JSON.stringify({ group_name: name, event_id: selectedEvent, admin_pin: pin, apple_id: localStorage.getItem('sg_apple_id') || undefined })
       });
       const data = await r.json();
       if (!r.ok) {
@@ -1748,7 +1397,7 @@ document.getElementById('tipsDismissBtn').addEventListener('click', () => {
       }
 
       setRole(data.code, 'admin');
-      localStorage.setItem('sg_name_' + data.code, name);
+      rememberGame(data.code, { group_name: name, event_id: selectedEvent });
       const url = window.location.origin + '/?g=' + data.code;
       document.getElementById('lg-url').textContent = data.code;
       document.getElementById('create-form').classList.add('hidden');
@@ -1767,46 +1416,8 @@ document.getElementById('tipsDismissBtn').addEventListener('click', () => {
   });
 
   // ── JOIN ──
-  document.getElementById('lg-join-btn').addEventListener('click', async () => {
-    const code = document.getElementById('lg-code').value.trim().toLowerCase();
-    const err  = document.getElementById('lg-join-err');
-    err.classList.remove('show');
-
-    if (code.length < 4) { err.textContent = 'Enter a valid game code.'; err.classList.add('show'); return; }
-
-    const btn = document.getElementById('lg-join-btn');
-    btn.disabled = true; btn.textContent = 'Checking…';
-
-    try {
-      const r = await fetch('/api/draw?g=' + code);
-      if (r.status === 404) {
-        err.textContent = 'Game not found. Check the code and try again.';
-        err.classList.add('show');
-        btn.disabled = false; btn.textContent = 'Join game';
-        return;
-      }
-      if (!r.ok) {
-        err.textContent = 'Something went wrong — try again.';
-        err.classList.add('show');
-        btn.disabled = false; btn.textContent = 'Join game';
-        return;
-      }
-      const joinData = await r.json();
-      // Valid — store as member
-      if (getRole(code) !== 'admin') setRole(code, 'member');
-      if (joinData.group_name) localStorage.setItem('sg_name_' + code, joinData.group_name);
-      // iOS: show player picker before navigating (skip if already linked)
-      const isIOS = document.documentElement.classList.contains('ios-app');
-      if (isIOS && !localStorage.getItem('sg_player_' + code)) {
-        iosShowPickPlayer(code, joinData.names || [], joinData.group_name || '');
-      } else {
-        window.location.href = '/?g=' + code;
-      }
-    } catch (e) {
-      err.textContent = 'Network error — try again.';
-      err.classList.add('show');
-      btn.disabled = false; btn.textContent = 'Join game';
-    }
+  document.getElementById('lg-join-btn').addEventListener('click', () => {
+    joinGame(document.getElementById('lg-code').value, document.getElementById('lg-join-btn'), document.getElementById('lg-join-err'));
   });
 
   // Allow Enter key in join input
@@ -1829,12 +1440,11 @@ document.getElementById('tipsDismissBtn').addEventListener('click', () => {
     window.location.href = '/';
   };
 
-  // In-game: hide landing and return early (skip full landing init)
-  if (GROUP_CODE && localStorage.getItem('sg_role_' + GROUP_CODE)) {
-    landing.classList.add('hidden'); return;
-  }
+  // A game code in the URL: loadGame() takes over from here
+  if (GROUP_CODE) { landing.classList.add('hidden'); return; }
 
   // Returning from in-game "Create new game" — skip auto-redirect, open create panel
+  let eventsReady = null;
   const createBackCode = sessionStorage.getItem('sg_create_back');
   if (createBackCode) {
     sessionStorage.removeItem('sg_create_back');
@@ -1843,45 +1453,31 @@ document.getElementById('tipsDismissBtn').addEventListener('click', () => {
     backBtn.classList.remove('hidden');
     showPanel('create');
     // fall through to normal landing init so tab-bar/main are hidden etc.
-  } else if (!GROUP_CODE) {
-    // No group code in URL — check if this device has a previously joined game
-    for (let i = 0; i < localStorage.length; i++) {
-      const key = localStorage.key(i);
-      if (key && key.startsWith('sg_role_')) {
-        const savedCode = key.slice(8);
-        window.location.replace('/?g=' + savedCode);
-        return;
-      }
-    }
+  } else if (savedGames().length) {
+    // Reopen the last game if its event is on. Between events, reopen a finished one so
+    // people can still see how it ended.
+    landing.style.visibility = 'hidden';
+    eventsReady = loadEvents().then(events => {
+      const current = (events || []).filter(e => e.status === 'current');
+      const pool = current.length ? current : (events || []).filter(e => !e.closed);
+      const game = savedGames().find(g => pool.some(e => e.id === g.eventId));
+      if (game) window.location.replace('/?g=' + game.code);
+      else landing.style.visibility = '';
+    });
   }
+  if (!eventsReady) loadEvents();
 
-  // No group code (or unrecognised code on new device) — show landing only
+  // No game open: show the landing page only
   document.querySelector('.tab-bar').style.display = 'none';
   document.querySelector('main').style.display = 'none';
   document.querySelector('footer').style.display = 'none';
+  document.querySelector('header').style.display = 'none';
 
   optCreate.addEventListener('click', () => showPanel('create'));
   optJoin.addEventListener('click', () => showPanel('join'));
   optCreate.addEventListener('keydown', e => e.key === 'Enter' && showPanel('create'));
   optJoin.addEventListener('keydown', e => e.key === 'Enter' && showPanel('join'));
 
-  // Game code in URL — auto-restore session (handles cleared localStorage / Safari ITP)
-  if (GROUP_CODE) {
-    (async () => {
-      try {
-        const r = await fetch('/api/draw?g=' + GROUP_CODE);
-        if (r.ok) {
-          if (getRole(GROUP_CODE) !== 'admin') setRole(GROUP_CODE, 'member');
-          window.location.reload();
-          return;
-        }
-      } catch (e) {}
-      // Game not found or network error — fall back to join panel
-      document.getElementById('lg-code').value = GROUP_CODE;
-      showPanel('join');
-      history.replaceState(null, '', '/');
-    })();
-  }
 })();
 
 // ─── iOS LAUNCH ANIMATION ────────────────────────────────────────────────────
@@ -1950,202 +1546,35 @@ window.handleAppleSignIn = function(payload) {
   document.getElementById('ios-signin').classList.remove('active');
   document.documentElement.classList.remove('ios-scroll-lock');
   restoreAdminRole();
-  // Show notification pre-prompt if returning user hasn't enabled notifications
-  if (GROUP_CODE && localStorage.getItem('sg_notif_enabled') === 'false') {
-    const overlay = document.getElementById('ios-pick-player');
-    if (overlay) {
-      document.getElementById('ios-pick-page-player').style.display = 'none';
-      document.getElementById('ios-pick-page-notif').style.display = 'flex';
-      overlay.classList.add('active');
-      document.getElementById('ios-notif-enable-btn').onclick = function() {
-        localStorage.setItem('sg_notif_enabled', 'true');
-        window.webkit?.messageHandlers?.sweetsteak?.postMessage({ action: 'requestNotificationPermission' });
-        overlay.classList.remove('active');
-        document.getElementById('ios-pick-page-player').style.display = 'flex';
-        document.getElementById('ios-pick-page-notif').style.display = 'none';
-      };
-      document.getElementById('ios-notif-skip-btn').onclick = function() {
-        overlay.classList.remove('active');
-        document.getElementById('ios-pick-page-player').style.display = 'flex';
-        document.getElementById('ios-pick-page-notif').style.display = 'none';
-      };
-    }
-  }
 };
-
-// ─── iOS PICK PLAYER ──────────────────────────────────────────────────────────
-function iosShowPickPlayer(code, names, groupName) {
-  if (!names || !names.length) {
-    window.location.href = window.location.pathname + '?g=' + code;
-    return;
-  }
-  const el = document.getElementById('ios-pick-player');
-  const list = document.getElementById('ios-pick-list');
-  const cta = document.getElementById('ios-pick-cta');
-  document.getElementById('ios-pick-kicker').textContent =
-    'WELCOME TO ' + (groupName || 'THE GAME').toUpperCase();
-  list.innerHTML = '';
-  let selected = null;
-  (names || []).forEach(function(name) {
-    const row = document.createElement('div');
-    row.className = 'ios-pick-row';
-    row.innerHTML =
-      `<div class="ios-pick-avatar">${(name[0]||'?').toUpperCase()}</div>` +
-      `<span class="ios-pick-name">${name}</span>` +
-      `<span class="ios-pick-chevron">›</span>`;
-    row.addEventListener('click', function() {
-      list.querySelectorAll('.ios-pick-row').forEach(function(r) {
-        r.classList.remove('selected');
-        const ch = r.querySelector('.ios-pick-chevron');
-        const ba = r.querySelector('.ios-pick-selected-badge');
-        if (ch) ch.style.display = '';
-        if (ba) ba.remove();
-      });
-      row.classList.add('selected');
-      const ch = row.querySelector('.ios-pick-chevron');
-      if (ch) ch.style.display = 'none';
-      const badge = document.createElement('span');
-      badge.className = 'ios-pick-selected-badge';
-      badge.textContent = 'SELECTED';
-      row.appendChild(badge);
-      selected = name;
-      cta.disabled = false;
-    });
-    list.appendChild(row);
-  });
-  cta.disabled = true;
-  cta.onclick = function() {
-    if (!selected) return;
-    localStorage.setItem('sg_player_' + code, selected);
-    const notifStatus = localStorage.getItem('sg_notif_status');
-    const showPrompt = !notifStatus || notifStatus === 'notDetermined' || notifStatus === 'skipped' || localStorage.getItem('sg_notif_enabled') === 'false';
-    if (showPrompt) {
-      document.getElementById('ios-pick-page-player').style.display = 'none';
-      document.getElementById('ios-pick-page-notif').style.display = 'flex';
-      document.getElementById('ios-notif-enable-btn').onclick = function() {
-        localStorage.setItem('sg_notif_enabled', 'true');
-        window.webkit?.messageHandlers?.sweetsteak?.postMessage({ action: 'requestNotificationPermission' });
-        el.classList.remove('active');
-        document.getElementById('ios-pick-page-player').style.display = 'flex';
-        document.getElementById('ios-pick-page-notif').style.display = 'none';
-        window.location.href = window.location.pathname + '?g=' + code;
-      };
-      document.getElementById('ios-notif-skip-btn').onclick = function() {
-        el.classList.remove('active');
-        document.getElementById('ios-pick-page-player').style.display = 'flex';
-        document.getElementById('ios-pick-page-notif').style.display = 'none';
-        window.location.href = window.location.pathname + '?g=' + code;
-      };
-    } else {
-      el.classList.remove('active');
-      window.location.href = window.location.pathname + '?g=' + code;
-    }
-  };
-  el.classList.add('active');
-}
-
-// ─── DATA ─────────────────────────────────────────────────────────────────────
-// Teams ranked 1–48 by FIFA ranking. Rank derived from array index.
-const RANKED_TEAMS = [
-  'Spain','Argentina','France','England','Brazil','Portugal',
-  'Netherlands','Belgium','Germany','Croatia','Morocco','Colombia',
-  'Mexico','Uruguay','United States','Switzerland','Senegal','Japan',
-  'Iran','South Korea','Ecuador','Austria','Türkiye','Australia',
-  'Canada','Norway','Sweden','Panama','Egypt','Algeria','Paraguay',
-  'Tunisia','Scotland','Ivory Coast','Czechia','Qatar','Uzbekistan',
-  'Saudi Arabia','Iraq','DR Congo','South Africa','Bosnia & Herzegovina',
-  'Jordan','Cape Verde','Ghana','Haiti','Curaçao','New Zealand'
-];
-const VALUE_EXPONENT = 1;
-const ALL_TEAMS  = RANKED_TEAMS;
-const teamRank   = t => RANKED_TEAMS.indexOf(t) + 1;
-const teamValue  = t => Math.pow(49 - teamRank(t), VALUE_EXPONENT);
-const TOTAL_VALUE = RANKED_TEAMS.reduce((s,t) => s + teamValue(t), 0); // 1176
-
-// Derive tiers from rank (for leaderboard giant-kill scoring)
-const TIER_MAP  = {};
-const TIER_RANK = {A:1,B:2,C:3,D:4};
-const TIER_LABELS = {A:'Tier 1 · Contenders',B:'Tier 2 · Challengers',C:'Tier 3 · Outsiders',D:'Tier 4 · Wildcards'};
-RANKED_TEAMS.forEach((t,i) => { TIER_MAP[t] = i<12?'A':i<24?'B':i<36?'C':'D'; });
-
-// football-data.org → internal stage codes
-const API_STAGE = {
-  GROUP_STAGE:'group', ROUND_OF_32:'r32', LAST_32:'r32',
-  ROUND_OF_16:'r16',  LAST_16:'r16',
-  QUARTER_FINALS:'qf', SEMI_FINALS:'sf',
-  THIRD_PLACE:'3rd', THIRD_PLACE_MATCH:'3rd', FINAL:'final'
-};
-
-// Team name normalisations (API name → our name)
-const TEAM_ALIAS = {
-  'Turkey':'Türkiye', 'Türkiye':'Türkiye',
-  "Côte d'Ivoire":'Ivory Coast', "Cote d'Ivoire":'Ivory Coast',
-  'Congo DR':'DR Congo', 'Democratic Republic of Congo':'DR Congo',
-  'Bosnia-Herzegovina':'Bosnia & Herzegovina',
-  'Bosnia And Herzegovina':'Bosnia & Herzegovina',
-  'Korea Republic':'South Korea',
-  'Czech Republic':'Czechia',
-  'USA':'United States',
-  'IR Iran':'Iran',
-  'Curaçao':'Curaçao',
-  'Cabo Verde':'Cape Verde',
-  'Cape Verde Islands':'Cape Verde',
-};
-const TLA_ALIAS = {
-  KOR:'South Korea', CIV:'Ivory Coast', CZE:'Czechia',
-  COD:'DR Congo',    BIH:'Bosnia & Herzegovina',
-  TUR:'Türkiye',     USA:'United States', IRN:'Iran',
-};
-
-function norm(name, tla) {
-  return TEAM_ALIAS[name] || TLA_ALIAS[tla] || name;
-}
 
 // ─── TICKER ───────────────────────────────────────────────────────────────────
-const tickerBase = '🇪🇸 🇦🇷     ';
+let tickerBase = '';
 const tickerEl = document.getElementById('ticker');
-// Repeat enough copies so the element always spans > 3× viewport width on any screen.
-// The @keyframes tick animates translateX(0 → -50%), scrolling exactly half the element.
-// With evenCopies repeats, -50% = evenCopies/2 copies, which is always > viewport width.
-const _minPx = (window.innerWidth || 1280) * 3;
-const _copies = Math.max(4, Math.ceil(_minPx / (tickerBase.length * 9)));
-const _evenCopies = _copies % 2 === 0 ? _copies : _copies + 1;
-tickerEl.textContent = tickerBase.repeat(_evenCopies);
-tickerEl.style.animation = 'none';
-tickerEl.offsetHeight; // force reflow
-// Measure actual rendered width for accurate constant-speed duration (35 px/s calibrated to original anthem)
-tickerEl.style.animation = `tick ${(tickerEl.offsetWidth / 2 / 35).toFixed(1)}s linear infinite`;
-
-// Ranked team list (rules page)
-['A','B','C','D'].forEach(tier => {
-  const ul = document.getElementById('tier-list-' + tier);
-  if (!ul) return;
-  RANKED_TEAMS.forEach((team, i) => {
-    if (TIER_MAP[team] !== tier) return;
-    const li = document.createElement('li');
-    li.innerHTML = `<span class="rank-num">${i+1}</span>${esc(team)}`;
-    ul.appendChild(li);
-  });
-});
+function setTicker(base) {
+  tickerBase = base;
+  // Repeat enough copies so the element always spans > 3× viewport width on any screen.
+  // The @keyframes tick animates translateX(0 → -50%), scrolling exactly half the element,
+  // so the number of copies must be even.
+  const minPx = (window.innerWidth || 1280) * 3;
+  const copies = Math.max(4, Math.ceil(minPx / (base.length * 9)));
+  tickerEl.textContent = base.repeat(copies % 2 === 0 ? copies : copies + 1);
+  tickerEl.style.animation = 'none';
+  tickerEl.offsetHeight; // force reflow
+  // Measure actual rendered width for constant speed (35 px/s)
+  tickerEl.style.animation = `tick ${(tickerEl.offsetWidth / 2 / 35).toFixed(1)}s linear infinite`;
+  document.querySelectorAll('[id^="ios-ticker-"]').forEach(el => { el.textContent = tickerEl.textContent; });
+}
 
 // ─── TAB NAV ──────────────────────────────────────────────────────────────────
-function flushLBSnapshot() {
-  if (_pendingLBSnapshot && GROUP_CODE) {
-    try { localStorage.setItem('lb_snapshot_v2_' + GROUP_CODE, JSON.stringify(_pendingLBSnapshot)); } catch(e) {}
-  }
-}
-document.addEventListener('visibilitychange', () => { if (document.hidden) flushLBSnapshot(); });
-window.addEventListener('pagehide', flushLBSnapshot);
-
 document.querySelectorAll('.tab-bar button').forEach(btn =>
   btn.addEventListener('click', () => {
-    flushLBSnapshot();
     document.querySelectorAll('.tab-bar button').forEach(b => b.classList.remove('active'));
     document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
     btn.classList.add('active');
     document.getElementById('view-'+btn.dataset.view).classList.add('active');
     sessionStorage.setItem('sg_tab', btn.dataset.view);
-    history.pushState(null, '', '/' + btn.dataset.view);
+    history.pushState(null, '', '/' + btn.dataset.view + (GROUP_CODE ? '?g=' + GROUP_CODE : ''));
     if (window.posthog) posthog.capture('$pageview', { $current_url: window.location.origin + '/' + btn.dataset.view });
   })
 );
@@ -2158,948 +1587,77 @@ document.querySelectorAll('.admin-tabs button').forEach(btn =>
   })
 );
 
-// ─── STATE ────────────────────────────────────────────────────────────────────
-let drawData      = null;   // from /api/draw
-let rawApiMatches = [];     // all raw matches from API (for group standings)
-let apiMatches    = [];     // finished + live matches (for leaderboard)
-let apiFixtures   = [];     // upcoming + live matches (for fixtures tab)
-let lastUpdated   = null;
-let _lbBaselineRanks = null;  // set by renderLeaderboard, shared with renderLBCards
-let _pendingLBSnapshot = null; // saved to localStorage only when user navigates away
-let localDraw   = { names:[], plan:[], idx:0 };
-let revealing   = false;
+// ─── OPEN GAME ────────────────────────────────────────────────────────────────
+function esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
 
-// ─── API FETCHING ─────────────────────────────────────────────────────────────
-async function loadDraw() {
-  if (!GROUP_CODE) return;
-  try {
-    const r = await fetch('/api/draw?g=' + GROUP_CODE);
-    if (r.status === 404) { showInvalidGroup(); return; }
-    if (!r.ok) return;
-    drawData = await r.json();
-    // iOS: auto-restore admin role if this Apple ID created the game
-    restoreAdminRole();
-    // Update header and settings with group metadata
-    if (drawData.group_name) {
-      document.title = drawData.group_name + ' · Sweepstake';
-      const sn = document.getElementById('settings-group-name');
-      if (sn) sn.textContent = drawData.group_name;
-      if (GROUP_CODE) localStorage.setItem('sg_name_' + GROUP_CODE, drawData.group_name);
-    }
-    if (drawData.group_name || drawData.entry_price) {
-      const strap = document.getElementById('headerStrap');
-      if (strap) strap.innerHTML = `${esc(drawData.group_name || 'Sweepstake')} · 48 teams · <b>${esc(drawData.entry_price || '£5')} each</b>`;
-    }
-    // Pre-fill name slots from stored player_count (admin only)
-    if (IS_ADMIN && !drawData.completed && drawData.player_count && ng.children.length === 0) {
-      for (let i = 0; i < drawData.player_count; i++) addNameRow();
-    }
-    applyDrawState();
-    updatePrizesDisplay();
-    renderLeaderboard();
-    renderFixtures();
-    // iOS: show pick-player if draw is complete and identity not yet set.
-    // Covers admin who just saved the draw, and players who joined before the draw ran.
-    const isIOS = document.documentElement.classList.contains('ios-app');
-    if (isIOS && drawData.completed && drawData.names?.length && !localStorage.getItem('sg_player_' + GROUP_CODE)) {
-      iosShowPickPlayer(GROUP_CODE, drawData.names, drawData.group_name || '');
-    }
-  } catch (e) { console.warn('Draw fetch failed', e); }
+function applyEvent(event) {
+  currentEvent = event;
+  document.getElementById('headerTitle').innerHTML = `${esc(event.title)} <span class="yr">${esc(event.year)}</span>`;
+  document.getElementById('footer').textContent = event.footer;
+  document.getElementById('picks-event').textContent = `${event.name} · ${event.dates}`;
+  setTicker(event.ticker);
+  document.getElementById('event-rules').innerHTML =
+    event.rules.map(x => `<li><strong>${esc(x.title)}</strong><span>${esc(x.text)}</span></li>`).join('');
+  document.getElementById('tips-steps').innerHTML =
+    event.tips.map(x => `<li><strong>${esc(x.title)}</strong> — ${esc(x.text)}</li>`).join('');
+
+  const tabs = [...document.querySelectorAll('.tab-bar button[data-view]')].map(b => b.dataset.view);
+  const saved = sessionStorage.getItem('sg_tab');
+  const view = tabs.includes(saved) ? saved : tabs[0];
+  document.querySelectorAll('.tab-bar button').forEach(b => b.classList.toggle('active', b.dataset.view === view));
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === 'view-' + view));
+  document.documentElement.classList.remove('game-loading');
 }
 
-function showInvalidGroup() {
-  const main = document.querySelector('main');
-  main.innerHTML = '<div class="empty" style="padding:4rem 1rem"><p style="font-size:1.1rem;font-weight:600;margin-bottom:.5rem">Group not found</p><p>Check the link and try again, or <a id="invalidGroupBack" href="/">create a new sweepstake</a>.</p></div>';
-  document.getElementById('invalidGroupBack').addEventListener('click', e => {
-    e.preventDefault();
-    clearRole(GROUP_CODE);
-    location.href = '/';
-  });
+function showGameMessage(title, text, label, onClick) {
+  document.getElementById('game-message-title').textContent = title;
+  document.getElementById('game-message-text').textContent = text;
+  const btn = document.getElementById('game-message-btn');
+  btn.textContent = label;
+  btn.onclick = onClick;
+  document.getElementById('game-message').classList.remove('hidden');
 }
+const goHome = () => { window.location.href = '/'; };
 
-async function loadMatches(bust = false) {
+async function loadGame() {
   try {
-    const url = bust ? '/api/matches?_=' + Date.now() : '/api/matches';
-    const r = await fetch(url);
-    if (!r.ok) return;
-    const { matches, lastUpdated: ts } = await r.json();
-    rawApiMatches = matches;
-    apiMatches  = matches.map(transformMatch).filter(Boolean);
-    apiFixtures = matches.map(transformFixture).filter(Boolean);
-    lastUpdated = ts;
-    renderLeaderboard();
-    renderFixtures();
-    updateAdminStats();
-    updateStatusBar();
+    const [r, events] = await Promise.all([fetch('/api/group?g=' + encodeURIComponent(GROUP_CODE)), fetchEvents()]);
+    if (r.status === 404) {
+      showGameMessage('Game not found', 'Check the link or code and try again.', 'Go to the home page', () => { clearGame(GROUP_CODE); goHome(); });
+      return;
+    }
+    if (!r.ok) throw new Error('Game request failed: ' + r.status);
+    const game = await r.json();
+    const event = events.find(e => e.id === game.event_id);
+    if (!event) throw new Error('Unknown event: ' + game.event_id);
+    if (game.closed) {
+      const next = events.find(e => e.status === 'current');
+      showGameMessage('This game has finished', `${game.group_name} was a ${event.name} game.`, next ? `Play ${next.name}` : 'Go to the home page', goHome);
+      return;
+    }
+
+    setRole(GROUP_CODE, getRole(GROUP_CODE)); // first visit from a link: save the game here
+    rememberGame(GROUP_CODE, game);
+    applyEvent(event);
+    document.title = `${game.group_name} · ${event.name}`;
+    document.getElementById('settings-group-name').textContent = game.group_name;
+    document.getElementById('headerStrap').textContent = `${game.group_name} · ${event.strap}`;
+    document.querySelectorAll('.ios-group-code, .ios-current-game').forEach(el => { el.textContent = game.group_name; });
+    // Show quick-start tips once for new admins on first entry to the game
+    if (IS_ADMIN && !localStorage.getItem('sg_tips_seen_' + GROUP_CODE)) {
+      setTimeout(() => showTipsModal(GROUP_CODE), 1000);
+    }
+    restoreAdminRole(); // iOS: this Apple ID may have created the game
   } catch (e) {
-    setStatus(false);
-    console.warn('Matches fetch failed', e);
+    console.warn('Game failed to load', e);
+    showGameMessage('Could not load this game', 'Check your connection and try again.', 'Try again', () => window.location.reload());
   }
 }
-
-function transformMatch(m) {
-  const active = ['FINISHED','IN_PLAY','PAUSED'];
-  if (!active.includes(m.status)) return null;
-
-  const homeTeam = norm(m.homeTeam?.name, m.homeTeam?.tla);
-  const awayTeam = norm(m.awayTeam?.name, m.awayTeam?.tla);
-  const stage    = API_STAGE[m.stage] || 'group';
-
-  let penaltyWinner = null;
-  const ph = m.score?.penalties?.home, pa = m.score?.penalties?.away;
-  if (ph != null && pa != null) penaltyWinner = ph > pa ? homeTeam : awayTeam;
-
-  const hasPens = penaltyWinner != null;
-  const homeGoals = hasPens
-    ? (m.score?.regularTime?.home ?? 0) + (m.score?.extraTime?.home ?? 0)
-    : (m.score?.fullTime?.home ?? m.score?.regularTime?.home ?? m.score?.halfTime?.home ?? 0);
-  const awayGoals = hasPens
-    ? (m.score?.regularTime?.away ?? 0) + (m.score?.extraTime?.away ?? 0)
-    : (m.score?.fullTime?.away ?? m.score?.regularTime?.away ?? m.score?.halfTime?.away ?? 0);
-
-  return { homeTeam, awayTeam, homeGoals, awayGoals, stage, penaltyWinner,
-           penScore: hasPens ? { home: ph, away: pa } : null,
-           utcDate: m.utcDate || null,
-           isLive: m.status !== 'FINISHED', status: m.status };
-}
-
-function setStatus(live) {
-  document.getElementById('statusDot').className = 'dot ' + (live ? 'live' : 'off');
-}
-
-function updateStatusBar() {
-  setStatus(true);
-  const liveCount = apiMatches.filter(m => m.isLive).length;
-  const ts = lastUpdated ? new Date(lastUpdated).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}) : '—';
-  const liveBadge = liveCount > 0 ? ` <span class="live-badge">LIVE ${liveCount}</span>` : '';
-  document.getElementById('statusText').innerHTML = `Updated ${ts}${liveBadge}`;
-}
-
-function updateAdminStats() {
-  const all = apiMatches;
-  document.getElementById('statPlayed').textContent  = all.filter(m => m.status==='FINISHED').length;
-  document.getElementById('statLive').textContent    = all.filter(m => m.isLive).length;
-  document.getElementById('statGoals').textContent   = all.reduce((s,m) => s + m.homeGoals + m.awayGoals, 0);
-  document.getElementById('statUpdated').textContent = lastUpdated
-    ? new Date(lastUpdated).toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'})
-    : '—';
-}
-
-// ─── FIXTURES ─────────────────────────────────────────────────────────────────
-function transformFixture(m) {
-  const liveStatuses     = ['IN_PLAY','PAUSED'];
-  const upcomingStatuses = ['SCHEDULED','TIMED'];
-  const doneStatuses     = ['FINISHED'];
-  const all = [...liveStatuses, ...upcomingStatuses, ...doneStatuses];
-  if (!all.includes(m.status)) return null;
-
-  const homeTeam = norm(m.homeTeam?.name, m.homeTeam?.tla);
-  const awayTeam = norm(m.awayTeam?.name, m.awayTeam?.tla);
-  const stage    = API_STAGE[m.stage] || 'group';
-  const utcDate  = m.utcDate || null;
-
-  let penaltyWinner = null;
-  const ph = m.score?.penalties?.home, pa = m.score?.penalties?.away;
-  if (ph != null && pa != null) penaltyWinner = ph > pa ? homeTeam : awayTeam;
-
-  const hasPens = penaltyWinner != null;
-  const homeGoals = hasPens
-    ? (m.score?.regularTime?.home ?? 0) + (m.score?.extraTime?.home ?? 0)
-    : (m.score?.fullTime?.home ?? m.score?.regularTime?.home ?? m.score?.halfTime?.home ?? null);
-  const awayGoals = hasPens
-    ? (m.score?.regularTime?.away ?? 0) + (m.score?.extraTime?.away ?? 0)
-    : (m.score?.fullTime?.away ?? m.score?.regularTime?.away ?? m.score?.halfTime?.away ?? null);
-
-  return { homeTeam, awayTeam, homeGoals, awayGoals, stage, utcDate, penaltyWinner,
-           penScore: hasPens ? { home: ph, away: pa } : null,
-           status: m.status, isLive: liveStatuses.includes(m.status),
-           isHalfTime: m.status === 'PAUSED' };
-}
-
-function buildTeamPlayerMap(draw) {
-  if (!draw?.completed || !draw.plan?.length) return {};
-  const map = {};
-  draw.plan.forEach(p => { map[p.team] = p.p; });
-  return map;
-}
-
-function renderFixtures() {
-  const el = document.getElementById('fixtures-list');
-  if (!el) return;
-
-  const teamPlayer = buildTeamPlayerMap(drawData);
-
-  const FLAG = {
-    'Spain':'🇪🇸','Argentina':'🇦🇷','France':'🇫🇷','England':'🏴󠁧󠁢󠁥󠁮󠁧󠁿','Brazil':'🇧🇷','Portugal':'🇵🇹',
-    'Netherlands':'🇳🇱','Belgium':'🇧🇪','Germany':'🇩🇪','Croatia':'🇭🇷','Morocco':'🇲🇦','Colombia':'🇨🇴',
-    'Mexico':'🇲🇽','Uruguay':'🇺🇾','United States':'🇺🇸','Switzerland':'🇨🇭','Senegal':'🇸🇳','Japan':'🇯🇵',
-    'Iran':'🇮🇷','South Korea':'🇰🇷','Ecuador':'🇪🇨','Austria':'🇦🇹','Türkiye':'🇹🇷','Australia':'🇦🇺',
-    'Canada':'🇨🇦','Norway':'🇳🇴','Sweden':'🇸🇪','Panama':'🇵🇦','Egypt':'🇪🇬','Algeria':'🇩🇿',
-    'Paraguay':'🇵🇾','Tunisia':'🇹🇳','Scotland':'🏴󠁧󠁢󠁳󠁣󠁴󠁿','Ivory Coast':'🇨🇮','Czechia':'🇨🇿','Qatar':'🇶🇦',
-    'Uzbekistan':'🇺🇿','Saudi Arabia':'🇸🇦','Iraq':'🇮🇶','DR Congo':'🇨🇩','South Africa':'🇿🇦',
-    'Bosnia & Herzegovina':'🇧🇦','Jordan':'🇯🇴','Cape Verde':'🇨🇻','Ghana':'🇬🇭','Haiti':'🇭🇹',
-    'Curaçao':'🇨🇼','New Zealand':'🇳🇿',
-  };
-
-  function teamCard(name, side) {
-    const player = teamPlayer[name];
-    const tier = TIER_MAP[name];
-    const tierNum = {A:1,B:2,C:3,D:4}[tier];
-    const tierColor = {A:'var(--pitch)',B:'#1A6E8A',C:'#A05A18',D:'#6B3FA0'}[tier] || '';
-    const tierBadge = tier ? `<span class="fix-tier-label" style="color:${tierColor}">T${tierNum}</span>` : '';
-    const flag = FLAG[name] ? `<span aria-hidden="true">${FLAG[name]}</span> ` : '';
-    return `<div class="fix-team${side === 'away' ? ' away' : ''}">
-      <span class="fix-team-name">${flag}${esc(name)}</span>
-      ${player ? `<span class="fix-player">${esc(player)}</span>` : ''}
-      ${tierBadge}
-    </div>`;
-  }
-
-  function stageLabel(stage) {
-    return MATCH_STAGE_LABEL[stage] || '';
-  }
-
-  function formatKickoff(utcDate) {
-    if (!utcDate) return '';
-    const d = new Date(utcDate);
-    return d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-  }
-
-  function dateKey(utcDate) {
-    if (!utcDate) return 'unknown';
-    return new Date(utcDate).toDateString();
-  }
-
-  function dateHeading(utcDate) {
-    if (!utcDate) return 'Upcoming';
-    const d   = new Date(utcDate);
-    const now = new Date();
-    const today    = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-    const tomorrow = new Date(today); tomorrow.setDate(today.getDate() + 1);
-    const matchDay = new Date(d.getFullYear(), d.getMonth(), d.getDate());
-    if (+matchDay === +today)    return 'Today';
-    if (+matchDay === +tomorrow) return 'Tomorrow';
-    return d.toLocaleDateString([], { weekday: 'short', day: 'numeric', month: 'short' });
-  }
-
-  const live     = apiFixtures.filter(m => m.isLive);
-  const upcoming = apiFixtures.filter(m => m.status === 'SCHEDULED' || m.status === 'TIMED')
-                              .sort((a, b) => new Date(a.utcDate) - new Date(b.utcDate));
-  const results  = apiFixtures.filter(m => m.status === 'FINISHED')
-                              .sort((a, b) => (b.utcDate ? new Date(b.utcDate) : 0) - (a.utcDate ? new Date(a.utcDate) : 0));
-
-  let html = '';
-
-  if (live.length) {
-    html += `<div class="fix-section-head"><span class="live-badge" style="font-size:.65rem;">LIVE</span> In progress</div>`;
-    live.forEach(m => {
-      const scoreStr = m.homeGoals !== null && m.awayGoals !== null
-        ? `${m.homeGoals} – ${m.awayGoals}` : '– –';
-      html += `<div class="fix-card is-live">
-        ${teamCard(m.homeTeam, 'home')}
-        <div class="fix-mid">
-          <span class="fix-score is-live">${scoreStr}</span>
-          ${m.isHalfTime ? '<span class="fix-ht">HT</span>' : ''}
-          <span class="fix-stage">${stageLabel(m.stage)}</span>
-        </div>
-        ${teamCard(m.awayTeam, 'away')}
-      </div>`;
-    });
-  }
-
-  if (results.length) {
-    let resultsHtml = '';
-    let lastKey = null;
-    results.forEach(m => {
-      const key = m.utcDate ? dateKey(m.utcDate) : '__nodate__';
-      if (key !== lastKey) {
-        resultsHtml += `<div class="fix-section-head">${m.utcDate ? dateHeading(m.utcDate) : 'Results'}</div>`;
-        lastKey = key;
-      }
-      const scoreStr = `${m.homeGoals} – ${m.awayGoals}`;
-      const pensTag  = m.penaltyWinner
-        ? `<span class="fix-pens">${m.penScore ? `${m.penaltyWinner} win ${m.penScore.home}–${m.penScore.away} on pens` : `${m.penaltyWinner} win on pens`}</span>`
-        : '';
-      resultsHtml += `<div class="fix-card">
-        ${teamCard(m.homeTeam, 'home')}
-        <div class="fix-mid">
-          <span class="fix-score is-done">${scoreStr}</span>
-          ${pensTag}
-          <span class="fix-stage">${stageLabel(m.stage)}</span>
-        </div>
-        ${teamCard(m.awayTeam, 'away')}
-      </div>`;
-    });
-    html += `<details class="fix-results">
-      <summary>Results (${results.length})</summary>
-      ${resultsHtml}
-    </details>`;
-  }
-
-  if (upcoming.length) {
-    let lastKey = null;
-    upcoming.forEach(m => {
-      const key = dateKey(m.utcDate);
-      if (key !== lastKey) {
-        html += `<div class="fix-section-head">${dateHeading(m.utcDate)}</div>`;
-        lastKey = key;
-      }
-      html += `<div class="fix-card">
-        ${teamCard(m.homeTeam, 'home')}
-        <div class="fix-mid">
-          <span class="fix-time">${formatKickoff(m.utcDate)}</span>
-          <span class="fix-stage">${stageLabel(m.stage)}</span>
-        </div>
-        ${teamCard(m.awayTeam, 'away')}
-      </div>`;
-    });
-  }
-
-  if (!live.length && !upcoming.length && !results.length) {
-    html = '<p class="fix-empty">No upcoming fixtures yet.</p>';
-  }
-
-  el.innerHTML = html;
-}
-
-// ─── LEADERBOARD ──────────────────────────────────────────────────────────────
-function buildAssignments(draw) {
-  if (!draw?.completed || !draw.plan?.length) return null;
-  const a = {};
-  draw.names.forEach(n => a[n] = []);
-  draw.plan.forEach(p => a[p.p].push(p.team));
-  return a;
-}
-
-function computeGroupQualifiers(rawMatches) {
-  const groups = {};
-  for (const m of rawMatches) {
-    const stage = API_STAGE[m.stage] || 'group';
-    if (stage !== 'group' || !m.group) continue;
-    const grp = m.group;
-    if (!groups[grp]) groups[grp] = { stats: {}, total: 0, finished: 0 };
-    const g = groups[grp];
-    const ht = norm(m.homeTeam?.name, m.homeTeam?.tla);
-    const at = norm(m.awayTeam?.name, m.awayTeam?.tla);
-    if (ht && !g.stats[ht]) g.stats[ht] = { pts: 0, gd: 0, gf: 0 };
-    if (at && !g.stats[at]) g.stats[at] = { pts: 0, gd: 0, gf: 0 };
-    g.total++;
-    if (m.status === 'FINISHED') {
-      g.finished++;
-      const hg = m.score?.fullTime?.home ?? 0;
-      const ag = m.score?.fullTime?.away ?? 0;
-      if (ht) { g.stats[ht].gf += hg; g.stats[ht].gd += hg - ag; }
-      if (at) { g.stats[at].gf += ag; g.stats[at].gd += ag - hg; }
-      if (hg > ag)      { if (ht) g.stats[ht].pts += 3; }
-      else if (ag > hg) { if (at) g.stats[at].pts += 3; }
-      else              { if (ht) g.stats[ht].pts += 1; if (at) g.stats[at].pts += 1; }
-    }
-  }
-  const cmp = (a, b, s) => s[b].pts - s[a].pts || s[b].gd - s[a].gd || s[b].gf - s[a].gf;
-  const qualifiers = new Set();
-  const thirds = [];
-  for (const g of Object.values(groups)) {
-    if (g.finished < g.total) continue;
-    const sorted = Object.keys(g.stats).sort((a, b) => cmp(a, b, g.stats));
-    if (sorted[0]) qualifiers.add(sorted[0]);
-    if (sorted[1]) qualifiers.add(sorted[1]);
-    if (sorted[2]) thirds.push({ team: sorted[2], ...g.stats[sorted[2]] });
-  }
-  const totalGroups = Object.keys(groups).length;
-  const completeGroups = Object.values(groups).filter(g => g.finished === g.total).length;
-  if (totalGroups > 0 && completeGroups === totalGroups) {
-    thirds.sort((a, b) => b.pts - a.pts || b.gd - a.gd || b.gf - a.gf);
-    thirds.slice(0, 8).forEach(t => qualifiers.add(t.team));
-  }
-  return qualifiers;
-}
-
-function computeProgress(matches) {
-  const prog = {};
-  const set_ = (team, stage) => {
-    if (!prog[team] || PROG_ORDER.indexOf(stage) > PROG_ORDER.indexOf(prog[team])) prog[team] = stage;
-  };
-  const PROG_ORDER = ['r32','r16','qf','sf','final','champion'];
-  for (const team of computeGroupQualifiers(rawApiMatches)) set_(team, 'r32');
-  for (const m of matches) {
-    const { homeTeam, awayTeam, homeGoals, awayGoals, stage, penaltyWinner } = m;
-    if (stage==='group'||stage==='3rd') continue;
-    set_(homeTeam, stage); set_(awayTeam, stage);
-    let winner = null;
-    if (homeGoals > awayGoals)      winner = homeTeam;
-    else if (awayGoals > homeGoals) winner = awayTeam;
-    else if (penaltyWinner)         winner = penaltyWinner;
-    if (winner) {
-      if (stage==='r32')    set_(winner,'r16');
-      else if (stage==='r16') set_(winner,'qf');
-      else if (stage==='qf')  set_(winner,'sf');
-      else if (stage==='sf')  set_(winner,'final');
-      else if (stage==='final') set_(winner,'champion');
-    }
-  }
-  return { prog, PROG_ORDER };
-}
-
-const PROG_PTS = {r32:1,r16:2,qf:3,sf:4,final:5,champion:3};
-const MATCH_STAGE_LABEL = {group:'Group',r32:'R32',r16:'R16',qf:'QF',sf:'SF','3rd':'3rd place',final:'Final'};
-const PROG_EVENT_LABEL  = {r32:'Reached Round of 32',r16:'Reached Round of 16',qf:'Reached Quarter-finals',sf:'Reached Semi-finals',final:'Reached Final',champion:'Won the tournament'};
-const PROG_LIVE_LABEL   = {r32:'Progressing to Round of 32',r16:'Progressing to Round of 16',qf:'Progressing to Quarter-finals',sf:'Progressing to Semi-finals',final:'Progressing to the Final',champion:'On course to win the tournament'};
-const KO_MATCH_SORT     = {r32:2, r16:4, qf:6, sf:8, final:10, '3rd':10};
-const KO_PROG_SORT      = {r32:1, r16:3, qf:5, sf:7, final:9, champion:11};
-
-function computeScores(assignments, matches) {
-  const scores = {};
-  Object.keys(assignments).forEach(p => scores[p]={goals:0,wins:0,matchPts:0,progressPts:0,bonusPts:0,total:0,detail:[]});
-
-  const t2p = {};
-  for (const [player,teams] of Object.entries(assignments))
-    for (const team of teams) if (team) t2p[team] = player;
-
-  for (const m of matches) {
-    const { homeTeam, awayTeam, homeGoals, awayGoals, stage, penaltyWinner, isLive } = m;
-    const hp = t2p[homeTeam], ap = t2p[awayTeam];
-    const isKO = stage !== 'group';
-    const sl = MATCH_STAGE_LABEL[stage] || stage;
-
-    const sk = isKO ? (KO_MATCH_SORT[stage] || 1) : 0;
-    if (hp) { scores[hp].goals += homeGoals; if (homeGoals > 0) scores[hp].detail.push({team:homeTeam, event:`${homeGoals} goal${homeGoals!==1?'s':''} vs ${awayTeam} (${sl})`, pts:homeGoals, cat:isKO?'ko':'group', sortKey:sk}); }
-    if (ap) { scores[ap].goals += awayGoals; if (awayGoals > 0) scores[ap].detail.push({team:awayTeam, event:`${awayGoals} goal${awayGoals!==1?'s':''} vs ${homeTeam} (${sl})`, pts:awayGoals, cat:isKO?'ko':'group', sortKey:sk}); }
-
-    let winner=null, loser=null;
-    if (homeGoals > awayGoals)       {winner=homeTeam;loser=awayTeam;}
-    else if (awayGoals > homeGoals)  {winner=awayTeam;loser=homeTeam;}
-    else if (penaltyWinner)          {winner=penaltyWinner;loser=(penaltyWinner===homeTeam?awayTeam:homeTeam);}
-
-    if (winner) {
-      const wp = t2p[winner];
-      if (wp) {
-        scores[wp].wins += 1;
-        if (stage === '3rd') {
-          scores[wp].matchPts += 1;
-          scores[wp].detail.push({team:winner, event:isLive ? `Winning vs ${loser} (${sl})` : `Beat ${loser} (${sl})`, pts:1, cat:'ko', sortKey:sk});
-        } else {
-          scores[wp].matchPts += 3;
-          scores[wp].detail.push({team:winner, event:isLive ? `Winning vs ${loser} (${sl})` : `Beat ${loser} (${sl})`, pts:3, cat:isKO?'ko':'group', sortKey:sk});
-          const tierDiff = TIER_RANK[TIER_MAP[winner]] - TIER_RANK[TIER_MAP[loser]];
-          let gkBonus = 0;
-          if (tierDiff >= 3) gkBonus = 10;
-          else if (tierDiff >= 2) gkBonus = 6;
-          else if (tierDiff >= 1) gkBonus = 3;
-          if (gkBonus) { scores[wp].bonusPts += gkBonus; scores[wp].detail.push({team:winner, event:`Giant-killing bonus vs ${loser}`, pts:gkBonus, cat:isKO?'ko':'group', sortKey:sk}); }
-        }
-      }
-    } else if (!isKO) {
-      if (hp) { scores[hp].matchPts += 1; scores[hp].detail.push({team:homeTeam, event:isLive ? `Drawing vs ${awayTeam} (${sl})` : `Drew with ${awayTeam} (${sl})`, pts:1, cat:'group', sortKey:0}); }
-      if (ap) { scores[ap].matchPts += 1; scores[ap].detail.push({team:awayTeam, event:isLive ? `Drawing vs ${homeTeam} (${sl})` : `Drew with ${homeTeam} (${sl})`, pts:1, cat:'group', sortKey:0}); }
-    }
-  }
-
-  // Teams currently winning a live KO match get "Progressing to X" label for their top stage
-  const progLive = new Set();
-  for (const m of matches) {
-    if (!m.isLive || m.stage === 'group' || m.stage === '3rd') continue;
-    const { homeTeam, awayTeam, homeGoals, awayGoals, penaltyWinner } = m;
-    let winner = null;
-    if (homeGoals > awayGoals)      winner = homeTeam;
-    else if (awayGoals > homeGoals) winner = awayTeam;
-    else if (penaltyWinner)         winner = penaltyWinner;
-    if (winner) progLive.add(winner);
-  }
-
-  const { prog, PROG_ORDER } = computeProgress(matches);
-  for (const [team, stage] of Object.entries(prog)) {
-    const player = t2p[team];
-    if (!player) continue;
-    const isTeamLive = progLive.has(team);
-    for (const ms of PROG_ORDER) {
-      if (PROG_PTS[ms]) {
-        scores[player].progressPts += PROG_PTS[ms];
-        const label = (isTeamLive && ms === stage) ? (PROG_LIVE_LABEL[ms]||ms) : (PROG_EVENT_LABEL[ms]||ms);
-        scores[player].detail.push({team, event:label, pts:PROG_PTS[ms], cat:'prog', sortKey:KO_PROG_SORT[ms]||11});
-      }
-      if (ms === stage) break;
-    }
-  }
-
-  for (const s of Object.values(scores)) s.total = s.goals + s.matchPts + s.progressPts + s.bonusPts;
-  return scores;
-}
-
-function computeGroupEliminated(rawMatches) {
-  const eliminated = new Set();
-  const groups = {};
-  for (const m of rawMatches) {
-    const stage = API_STAGE[m.stage] || 'group';
-    if (stage !== 'group' || !m.group) continue;
-    const grp = m.group;
-    if (!groups[grp]) groups[grp] = { stats: {}, total: 0, finished: 0 };
-    const g = groups[grp];
-    const ht = norm(m.homeTeam?.name, m.homeTeam?.tla);
-    const at = norm(m.awayTeam?.name, m.awayTeam?.tla);
-    if (ht && !g.stats[ht]) g.stats[ht] = { pts: 0, gd: 0, gf: 0 };
-    if (at && !g.stats[at]) g.stats[at] = { pts: 0, gd: 0, gf: 0 };
-    g.total++;
-    if (m.status === 'FINISHED') {
-      g.finished++;
-      const hg = m.score?.fullTime?.home ?? 0;
-      const ag = m.score?.fullTime?.away ?? 0;
-      if (ht) { g.stats[ht].gf += hg; g.stats[ht].gd += hg - ag; }
-      if (at) { g.stats[at].gf += ag; g.stats[at].gd += ag - hg; }
-      if (hg > ag)      { if (ht) g.stats[ht].pts += 3; }
-      else if (ag > hg) { if (at) g.stats[at].pts += 3; }
-      else              { if (ht) g.stats[ht].pts += 1; if (at) g.stats[at].pts += 1; }
-    }
-  }
-  const cmp = (a, b, s) => s[b].pts - s[a].pts || s[b].gd - s[a].gd || s[b].gf - s[a].gf;
-  const thirds = [];
-  const allGroups = Object.values(groups);
-  const allComplete = allGroups.length > 0 && allGroups.every(g => g.finished === g.total);
-  for (const g of allGroups) {
-    if (g.finished < g.total) continue;
-    const sorted = Object.keys(g.stats).sort((a, b) => cmp(a, b, g.stats));
-    if (sorted[3]) eliminated.add(sorted[3]);
-    if (sorted[2]) thirds.push({ team: sorted[2], ...g.stats[sorted[2]] });
-  }
-  if (allComplete) {
-    thirds.sort((a, b) => b.pts - a.pts || b.gd - a.gd || b.gf - a.gf);
-    thirds.slice(8).forEach(t => eliminated.add(t.team));
-  }
-  return eliminated;
-}
-
-function computeEliminated(matches) {
-  const eliminated = computeGroupEliminated(rawApiMatches);
-  for (const m of matches) {
-    if (m.stage === 'group' || m.stage === '3rd' || m.isLive) continue;
-    const { homeTeam, awayTeam, homeGoals, awayGoals, penaltyWinner } = m;
-    let winner = null;
-    if (homeGoals > awayGoals)      winner = homeTeam;
-    else if (awayGoals > homeGoals) winner = awayTeam;
-    else if (penaltyWinner)         winner = penaltyWinner;
-    if (winner) eliminated.add(winner === homeTeam ? awayTeam : homeTeam);
-  }
-  return eliminated;
-}
-
-function buildDetailHTML(detail) {
-  if (!detail || detail.length === 0) return `<p class="detail-empty">No points scored yet.</p>`;
-  const renderRow = d => {
-    const tier = TIER_MAP[d.team] || 'A';
-    return `<tr><td class="d-team"><span class="badge b${tier}">${esc(d.team)}</span></td><td class="d-event">${esc(d.event)}</td><td class="d-pts">+${d.pts}</td></tr>`;
-  };
-  const groupItems = detail.filter(d => d.cat === 'group');
-  const koItems    = detail.filter(d => d.cat === 'ko' || d.cat === 'prog').sort((a,b) => (a.sortKey||0) - (b.sortKey||0));
-  let html = '';
-  if (groupItems.length) {
-    const gTotal = groupItems.reduce((s,d) => s+d.pts, 0);
-    html += `<details class="detail-group-section"><summary><span class="detail-group-label">Group Stage</span><span class="detail-section-pts">+${gTotal}</span></summary><table class="detail-tbl"><tbody>${groupItems.map(renderRow).join('')}</tbody></table></details>`;
-  }
-  if (koItems.length) {
-    const koTotal = koItems.reduce((s,d) => s+d.pts, 0);
-    html += `<details class="detail-group-section"><summary><span class="detail-group-label">Knockouts</span><span class="detail-section-pts">+${koTotal}</span></summary><table class="detail-tbl"><tbody>${koItems.map(renderRow).join('')}</tbody></table></details>`;
-  }
-  return html || `<p class="detail-empty">No points scored yet.</p>`;
-}
-
-function esc(s) { const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
-
-function parseFee(str) {
-  if (!str) return null;
-  const n = parseFloat(str.replace(/[^0-9.]/g, ''));
-  return isNaN(n) ? null : n;
-}
-
-function computePrizes() {
-  const fee = parseFee(drawData?.entry_price);
-  // Use actual player count from names if draw has been done, otherwise fall back to player_count
-  const players = (drawData?.names?.length) || drawData?.player_count;
-  if (!fee || !players) return null;
-  const pot = Math.round(fee * players);
-  const prefix = (drawData.entry_price || '£').replace(/[0-9.,]/g, '').trim() || '£';
-  const fmt = (v) => prefix + v;
-
-  if (players === 2) {
-    return { pot: fmt(pot), first: fmt(pot), second: fmt(0), third: fmt(0), spoon: fmt(0) };
-  }
-
-  // Spoon = entry fee always; remainder split 3:2 between 2nd and 3rd
-  const spoon  = fee;
-  const first  = Math.floor(pot * 4 / 7);
-  const rem    = pot - spoon - first;
-  const second = Math.floor(rem * 3 / 5);
-  const third  = rem - second;
-
-  return { pot: fmt(pot), first: fmt(first), second: fmt(second), third: fmt(third), spoon: fmt(spoon) };
-}
-
-function updatePrizesDisplay() {
-  const p = computePrizes();
-  if (!p) return;
-  const h = document.getElementById('prizes-heading');
-  if (h) h.textContent = `Prizes — ${p.pot} pot`;
-  const el = (id, v) => { const e = document.getElementById(id); if (e) e.textContent = v; };
-  el('prize-1st', p.first);
-  el('prize-2nd', p.second);
-  el('prize-3rd', p.third);
-  el('prize-spoon', p.spoon);
-}
-
-function renderLeaderboard() {
-  const assignments = buildAssignments(drawData);
-  const loading = document.getElementById('lb-loading');
-  const nodraw  = document.getElementById('lb-nodraw');
-  const table   = document.getElementById('lb-table');
-
-  if (!assignments) {
-    if (drawData === null) return; // still loading — keep lb-loading visible
-    loading.classList.add('hidden');
-    nodraw.classList.remove('hidden');
-    table.classList.add('hidden');
-    return;
-  }
-
-  const scores = computeScores(assignments, apiMatches);
-  const eliminated = computeEliminated(apiMatches);
-  const sorted = Object.entries(scores).sort((a,b) => {
-    const s = (f) => b[1][f] - a[1][f];
-    return s('total') || s('wins') || s('goals') || s('progressPts') || s('bonusPts');
-  });
-
-  // Baseline: stored snapshot from last leaderboard view; fall back to last-game on first use
-  const _snapshotKey = GROUP_CODE ? 'lb_snapshot_v2_' + GROUP_CODE : null;
-  const _storedSnapshot = _snapshotKey ? JSON.parse(localStorage.getItem(_snapshotKey) || 'null') : null;
-  if (_storedSnapshot) {
-    _lbBaselineRanks = _storedSnapshot;
-  } else {
-    const liveMatches = apiMatches.filter(m => m.isLive);
-    let baselineMatches;
-    if (liveMatches.length) {
-      baselineMatches = apiMatches.filter(m => !m.isLive);
-    } else {
-      const finished = apiMatches.filter(m => m.utcDate);
-      const mostRecentKO = finished.map(m => m.utcDate).sort((a,b) => new Date(b)-new Date(a))[0];
-      baselineMatches = mostRecentKO ? apiMatches.filter(m => m.utcDate !== mostRecentKO) : apiMatches;
-    }
-    const baselineScores = computeScores(assignments, baselineMatches);
-    const baselineSorted = Object.entries(baselineScores).sort((a,b) => {
-      const s = (f) => b[1][f] - a[1][f];
-      return s('total') || s('wins') || s('goals') || s('progressPts') || s('bonusPts');
-    });
-    _lbBaselineRanks = {};
-    baselineSorted.forEach(([player], i) => _lbBaselineRanks[player] = i + 1);
-  }
-  const baselineRanks = _lbBaselineRanks;
-
-  loading.classList.add('hidden');
-  nodraw.classList.add('hidden');
-  table.classList.remove('hidden');
-
-  const tbody = document.getElementById('lb-body');
-  tbody.innerHTML = '';
-  sorted.forEach(([player, s], i) => {
-    const rank = i+1, isLast = rank===sorted.length;
-    const row = document.createElement('tr');
-    const rowClasses = ['lb-player-row'];
-    if (rank===1) rowClasses.push('row-1');
-    if (isLast && sorted.length>=4) rowClasses.push('row-last');
-    row.className = rowClasses.join(' ');
-
-    const tms = assignments[player] || [];
-    const badges = tms.map(team => {
-      const tier = TIER_MAP[team];
-      const out = eliminated.has(team) ? ' out' : '';
-      return `<span class="badge b${tier}${out}" title="${esc(team)}">${esc(team)}</span>`;
-    }).join('');
-
-    const prizes = computePrizes();
-    const twoPlayer = sorted.length === 2;
-    const prizeMap = ['', `1st — ${prizes ? prizes.first : '£40'}`, `2nd — ${prizes ? prizes.second : '£15'}`, `3rd — ${prizes ? prizes.third : '£10'}`];
-    let prize = (!twoPlayer && rank<=3) || (twoPlayer && rank===1) ? `<div class="prize-tag ${rank===1?'gold':''}">${prizeMap[rank]}</div>` : '';
-    if (isLast && sorted.length>=4) prize = `<div class="prize-tag spoon">Wooden Spoon — ${prizes ? prizes.spoon : '£5'}</div>`;
-
-    const prevRank = baselineRanks[player];
-    const moveDiff = prevRank ? prevRank - rank : 0;
-    const moveTag = moveDiff > 0
-      ? `<span class="lb-move up">▲${moveDiff}</span>`
-      : moveDiff < 0
-        ? `<span class="lb-move dn">▼${Math.abs(moveDiff)}</span>`
-        : '';
-
-    row.innerHTML = `
-      <td><span class="lb-rank ${rank<=3?'r'+rank:''}">${rank}</span><span class="lb-chevron">›</span></td>
-      <td><div class="lb-name">${esc(player)}${moveTag}</div>${prize}</td>
-      <td><div class="teams-cell">${badges}</div></td>
-      <td class="r">${s.goals}</td>
-      <td class="r">${s.matchPts}</td>
-      <td class="r">${s.progressPts}</td>
-      <td class="r">${s.bonusPts}</td>
-      <td class="r"><span class="lb-pts ${rank===1?'top':''} ${isLast&&sorted.length>=4?'bot':''}">${s.total}</span></td>
-    `;
-    tbody.appendChild(row);
-
-    const expandRow = document.createElement('tr');
-    expandRow.className = 'lb-expand-row hidden';
-    expandRow.innerHTML = `<td colspan="8">${buildDetailHTML(s.detail)}</td>`;
-    tbody.appendChild(expandRow);
-
-    row.addEventListener('click', () => {
-      const nowHidden = expandRow.classList.toggle('hidden');
-      row.classList.toggle('open', !nowHidden);
-    });
-  });
-
-  // Stage current ranks — written to localStorage only when user navigates away
-  _pendingLBSnapshot = {};
-  sorted.forEach(([player], i) => _pendingLBSnapshot[player] = i + 1);
-
-}
-
-// ─── DRAW ─────────────────────────────────────────────────────────────────────
-function applyDrawState() {
-  if (drawData?.completed) {
-    localDraw = {...drawData, idx: drawData.plan?.length || 0};
-    renderWallchart(localDraw);
-    showPane('done');
-    document.getElementById('saveDrawBtn').classList.add('hidden');
-    document.getElementById('redoBtn').classList.toggle('hidden', !IS_ADMIN);
-    document.getElementById('toggleMathsBtn').classList.remove('hidden');
-  } else if (IS_ADMIN) {
-    showPane('setup');
-  } else {
-    document.getElementById('draw-live').classList.add('hidden');
-    document.getElementById('draw-pending').classList.remove('hidden');
-  }
-}
-
-function showPane(id) {
-  ['setup','drawing','done'].forEach(s => document.getElementById(s).classList.toggle('hidden', s!==id));
-}
-
-function shuffle(a) { for (let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
-
-function renderWallchart(src) {
-  if (!src?.names?.length) return;
-  const results = {};
-  src.names.forEach(n => results[n]=[]);
-  (src.plan||[]).slice(0, src.idx!=null ? src.idx : src.plan.length)
-    .forEach(p => results[p.p].push(p));
-
-  const wc = document.getElementById('wallchart');
-  wc.innerHTML = '';
-
-  const n = src.names.length;
-  const potAvg = (TOTAL_VALUE / n).toFixed(1);
-
-  const avgEl = document.createElement('p');
-  avgEl.className = 'pot-avg maths-detail';
-  avgEl.textContent = `Pot average: ${potAvg} pts  (${TOTAL_VALUE} total ÷ ${n} players)`;
-  wc.appendChild(avgEl);
-
-  src.names.forEach(nm => {
-    const card = document.createElement('div'); card.className='player-card';
-    const picks = results[nm]||[];
-    const total = picks.reduce((s,p) => s + teamValue(p.team), 0);
-    let html = `<h4>${esc(nm)}</h4>`;
-    if (picks.length === 0) {
-      html += `<div class="slot empty" style="justify-content:center;">No teams yet</div>`;
-    } else {
-      picks.forEach(pick => {
-        const tier = TIER_MAP[pick.team];
-        const rank = teamRank(pick.team);
-        const val  = teamValue(pick.team);
-        html += `<div class="slot filled"><span>${esc(pick.team)}</span><span class="slot-meta maths-detail">#${rank} · ${val}pts</span><span class="badge b${tier}">${tier}</span></div>`;
-      });
-      html += `<div class="player-total maths-detail">Total: ${total} pts</div>`;
-    }
-    card.innerHTML = html;
-    wc.appendChild(card);
-  });
-  document.getElementById('toggleMathsBtn').classList.remove('hidden');
-}
-
-function copyDrawText(draw) {
-  const results = {};
-  draw.names.forEach(n => results[n]=[]);
-  draw.plan.forEach(p => results[p.p].push(p));
-  const lines = ['World Cup 2026 sweepstake draw:'];
-  draw.names.forEach(n => {
-    const picks = results[n]||[];
-    const total = picks.reduce((s,p) => s + teamValue(p.team), 0);
-    const teamStr = picks.map(p => `${p.team} (${teamValue(p.team)})`).join(', ');
-    lines.push(`${n}: ${teamStr} — ${total} pts`);
-  });
-  const text = lines.join('\n');
-  if (navigator.clipboard) navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
-  else fallbackCopy(text);
-}
-function fallbackCopy(text) { const ta=document.createElement('textarea'); ta.value=text; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(e){} document.body.removeChild(ta); }
-
-// Build name inputs
-// ─── PLAYER NAME INPUTS ───────────────────────────────────────────────────────
-const ng = document.getElementById('namesGrid');
-
-function updateCountDisplay() {
-  document.getElementById('playerCountDisplay').textContent = ng.children.length + ' player' + (ng.children.length===1?'':'s');
-}
-
-function addNameRow(value='') {
-  if (ng.children.length >= 48) return;
-  const row = document.createElement('div'); row.className='name-row';
-  const idx = ng.children.length + 1;
-  const inp = document.createElement('input');
-  inp.type='text'; inp.value=value; inp.placeholder='Player '+idx;
-  // pressing Enter adds next row
-  inp.addEventListener('keydown', e => { if (e.key==='Enter') { addNameRow(); ng.lastChild?.querySelector('input')?.focus(); } });
-  row.appendChild(inp);
-  ng.appendChild(row);
-  updateCountDisplay();
-}
-
-document.getElementById('addPlayerBtn').addEventListener('click', () => { addNameRow(); ng.lastChild?.querySelector('input')?.focus(); });
-document.getElementById('removePlayerBtn').addEventListener('click', () => { if (ng.lastChild) { ng.lastChild.remove(); updateCountDisplay(); } });
-
-function getNames() {
-  return Array.from(ng.querySelectorAll('input')).map((inp,i) => inp.value.trim()||'Player '+(i+1));
-}
-
-function startDraw() {
-  const names = getNames();
-  const n = names.length;
-  if (n < 2) { alert('Add at least 2 players.'); return; }
-  if (n > 48) { alert('Max 48 players — one team each.'); return; }
-
-  // Opening round: top N teams shuffled, one per player (blind draw)
-  const topN   = shuffle(RANKED_TEAMS.slice(0, n));
-  const order  = shuffle(names.slice());
-  const plan   = order.map((p, i) => ({p, team: topN[i], rank: teamRank(topN[i]), value: teamValue(topN[i])}));
-
-  // Balancing rounds: remaining teams in rank order → always assign to lowest-value player
-  const totals = {};
-  names.forEach(p => totals[p] = 0);
-  plan.forEach(({p, value}) => totals[p] += value);
-
-  for (const team of RANKED_TEAMS.slice(n)) {
-    const minVal  = Math.min(...names.map(p => totals[p]));
-    const eligible = names.filter(p => totals[p] === minVal);
-    const chosen  = eligible[Math.floor(Math.random() * eligible.length)];
-    plan.push({p: chosen, team, rank: teamRank(team), value: teamValue(team), balancing: true});
-    totals[chosen] += teamValue(team);
-  }
-
-  localDraw = {names, plan, idx: plan.length};
-  renderWallchart(localDraw);
-  showPane('done');
-  document.getElementById('saveDrawBtn').classList.remove('hidden');
-  document.getElementById('redoBtn').classList.remove('hidden');
-}
-
-function renderDrawStep() {
-  renderWallchart(localDraw);
-  if (localDraw.idx >= localDraw.plan.length) { showPane('done'); return; }
-  showPane('drawing');
-  const pick = localDraw.plan[localDraw.idx];
-  const tierPicks = localDraw.plan.filter(x => x.tier===pick.tier);
-  document.getElementById('tierLabel').textContent = TIER_LABELS[pick.tier]+' — pick '+(tierPicks.indexOf(pick)+1)+' of '+tierPicks.length;
-  document.getElementById('upNext').textContent    = 'Up next: '+pick.p;
-  document.getElementById('revealZone').innerHTML  = '';
-  document.getElementById('drawProg').textContent  = (localDraw.idx+1)+' of '+localDraw.plan.length+' picks';
-  document.getElementById('drawBtn').disabled = false;
-}
-
-function drawNext() {
-  if (revealing||localDraw.idx>=localDraw.plan.length) return;
-  revealing = true;
-  const pick = localDraw.plan[localDraw.idx];
-  const zone = document.getElementById('revealZone');
-  document.getElementById('drawBtn').disabled = true;
-  let d=0;
-  zone.innerHTML='<span class="dots-anim">·</span>';
-  const iv = setInterval(() => {d=(d%3)+1;zone.innerHTML=`<span class="dots-anim">${'·'.repeat(d)}</span>`;},280);
-  setTimeout(() => {
-    clearInterval(iv);
-    zone.innerHTML=`<span class="reveal-team">${esc(pick.team)}</span>`;
-    localDraw.idx++;
-    renderWallchart(localDraw);
-    revealing=false;
-    setTimeout(renderDrawStep,1600);
-  },1200);
-}
-
-document.getElementById('toggleMathsBtn').addEventListener('click', () => {
-  const wc = document.getElementById('wallchart');
-  const on = wc.classList.toggle('show-maths');
-  document.getElementById('toggleMathsBtn').textContent = on ? 'Hide maths' : 'Show how teams were assigned';
-});
-document.getElementById('startBtn').addEventListener('click', startDraw);
-document.getElementById('drawBtn').addEventListener('click', drawNext);
-document.getElementById('allBtn').addEventListener('click', () => { localDraw.idx=localDraw.plan.length; renderDrawStep(); });
-document.getElementById('copyBtn').addEventListener('click', () => {
-  copyDrawText(localDraw);
-  const t=document.getElementById('copyToast'); t.classList.remove('hidden'); setTimeout(()=>t.classList.add('hidden'),2500);
-});
-document.getElementById('redoBtn').addEventListener('click', () => {
-  if (confirm('Redraw everything?')) { localDraw={names:[],plan:[],idx:0}; document.getElementById('wallchart').innerHTML=''; showPane('setup'); }
-});
-document.getElementById('saveDrawBtn').addEventListener('click', async () => {
-  const pin = prompt('Enter admin PIN to save the draw:');
-  if (!pin) return;
-  const r = await fetch('/api/draw?g=' + GROUP_CODE, {
-    method:'POST',
-    headers:{'Content-Type':'application/json','X-Admin-Pin':pin},
-    body:JSON.stringify({...localDraw,completed:true})
-  });
-  if (r.ok) {
-    await loadDraw();
-  } else {
-    const errToast = document.getElementById('saveErrToast');
-    errToast.textContent = r.status===401 ? 'Wrong PIN.' : 'Save failed — try again.';
-    errToast.classList.remove('hidden');
-    setTimeout(()=>errToast.classList.add('hidden'),3000);
-  }
-});
-document.getElementById('copyLockedBtn').addEventListener('click', () => {
-  if (drawData) copyDrawText({...drawData, idx:drawData.plan?.length||0});
-});
-
-// ─── REFRESH BUTTONS ─────────────────────────────────────────────────────────
-function triggerRefresh(btn) {
-  loadMatches(true).then(() => {
-    btn.innerHTML = '✓';
-    setTimeout(() => { btn.innerHTML = '<span>↻</span>'; }, 1000);
-  });
-}
-['lbRefreshBtn','fixRefreshBtn'].forEach(id => {
-  const el = document.getElementById(id);
-  if (el) el.addEventListener('click', () => triggerRefresh(el));
-});
-document.addEventListener('click', e => {
-  const btn = e.target.closest('.ios-refresh-btn');
-  if (btn) triggerRefresh(btn);
-});
-
-// ─── ADMIN ────────────────────────────────────────────────────────────────────
-document.getElementById('refreshBtn').addEventListener('click', () => { loadMatches(); });
-document.getElementById('resetDrawBtn').addEventListener('click', async () => {
-  const pin = prompt('Enter admin PIN:');
-  if (!pin) return;
-  if (!confirm('Delete the saved draw? This cannot be undone.')) return;
-  const r = await fetch('/api/draw?g=' + GROUP_CODE, { method:'DELETE', headers:{'X-Admin-Pin':pin} });
-  if (r.ok) {
-    drawData = null;
-    localDraw = {names:[], plan:[], idx:0};
-    document.getElementById('wallchart').innerHTML='';
-    showPane('setup');
-    renderLeaderboard();
-    alert('Draw reset. Head to the Draw tab to start again.');
-  } else {
-    alert(r.status===401 ? 'Wrong PIN.' : 'Reset failed.');
-  }
-});
 
 // ─── LEAVE GAME ───────────────────────────────────────────────────────────────
 function leaveGame() {
   if (!confirm('Leave this game? You can rejoin with the code.')) return;
-  clearRole(GROUP_CODE);
+  clearGame(GROUP_CODE);
   window.location.href = '/';
 }
 document.getElementById('leaveGameBtn').addEventListener('click', leaveGame);
@@ -3127,10 +1685,8 @@ if (iosAdminLogoutBtn) iosAdminLogoutBtn.addEventListener('click', iosLogOut);
 
 // ─── iOS LEAVE GAME (disassociate Apple ID from this game only) ───────────────
 function iosLeaveGame() {
-  if (!confirm('Leave this game? Your player slot stays in the game — you can rejoin with the code any time.')) return;
-  localStorage.removeItem('sg_player_' + GROUP_CODE);
-  localStorage.removeItem('sg_role_' + GROUP_CODE);
-  localStorage.removeItem('sg_name_' + GROUP_CODE);
+  if (!confirm('Leave this game? You can rejoin with the code any time.')) return;
+  clearGame(GROUP_CODE);
   window.location.href = '/';
 }
 const iosLeaveGameBtn = document.getElementById('iosLeaveGameBtn');
@@ -3195,32 +1751,9 @@ document.getElementById('adminCreateNewGameBtn').addEventListener('click', () =>
   if (window.openLandingCreate) window.openLandingCreate();
 });
 
-async function joinOtherGame(codeInputId, errId) {
-  const input = document.getElementById(codeInputId);
-  const err   = document.getElementById(errId);
-  const code  = input.value.trim().toLowerCase();
-  err.classList.remove('show');
-  if (code.length < 4) { err.textContent = 'Enter a valid game code.'; err.classList.add('show'); return; }
-  if (code === GROUP_CODE) { err.textContent = "You're already in this game."; err.classList.add('show'); return; }
-  const btn = document.getElementById(codeInputId.replace('Input', 'Btn'));
-  btn.disabled = true; btn.textContent = 'Joining…';
-  try {
-    const r = await fetch('/api/draw?g=' + code);
-    if (r.status === 404) { err.textContent = 'Game not found.'; err.classList.add('show'); btn.disabled = false; btn.textContent = 'Join'; return; }
-    if (!r.ok) { err.textContent = 'Something went wrong — try again.'; err.classList.add('show'); btn.disabled = false; btn.textContent = 'Join'; return; }
-    const data = await r.json();
-    if (getRole(code) !== 'admin') setRole(code, 'member');
-    if (data.group_name) localStorage.setItem('sg_name_' + code, data.group_name);
-    const isIOS = document.documentElement.classList.contains('ios-app');
-    if (isIOS && !localStorage.getItem('sg_player_' + code)) {
-      iosShowPickPlayer(code, data.names || [], data.group_name || '');
-    } else {
-      window.location.href = '/?g=' + code;
-    }
-  } catch {
-    err.textContent = 'Network error — try again.';
-    err.classList.add('show'); btn.disabled = false; btn.textContent = 'Join';
-  }
+function joinOtherGame(codeInputId, errId) {
+  joinGame(document.getElementById(codeInputId).value,
+    document.getElementById(codeInputId.replace('Input', 'Btn')), document.getElementById(errId));
 }
 
 // Member More — join toggle
@@ -3274,6 +1807,12 @@ if (!IS_ADMIN) {
 
 // ─── INIT ─────────────────────────────────────────────────────────────────────
 if (GROUP_CODE) {
+  document.getElementById('picks-code').textContent = GROUP_CODE;
+  document.getElementById('picksCopyBtn').addEventListener('click', e => {
+    navigator.clipboard?.writeText(GROUP_CODE).catch(() => {});
+    e.target.textContent = 'Copied!';
+    setTimeout(() => { e.target.textContent = 'Copy code'; }, 2000);
+  });
   // Show admin tab label and correct inner view based on role
   if (IS_ADMIN) {
     document.getElementById('tab-admin').textContent = 'Admin';
@@ -3299,26 +1838,8 @@ if (GROUP_CODE) {
     });
   }
 
-  // Show quick-start tips once for new admins on first entry to the game
-  if (IS_ADMIN && !localStorage.getItem('sg_tips_seen_' + GROUP_CODE)) {
-    setTimeout(() => showTipsModal(GROUP_CODE), 1000);
-  }
-
-  loadDraw();
-  async function pollMatches() {
-    await loadMatches();
-    const hasLive = apiMatches.some(m => m.isLive);
-    setTimeout(pollMatches, hasLive ? 30_000 : 60_000);
-  }
-  pollMatches();
+  loadGame();
   initIOS();
-
-  // Restore active tab after page refresh
-  const _savedTab = sessionStorage.getItem('sg_tab');
-  if (_savedTab) {
-    const savedBtn = document.querySelector(`.tab-bar button[data-view="${_savedTab}"]`);
-    if (savedBtn) savedBtn.click();
-  }
 }
 
 // ─── iOS PINE DESIGN ──────────────────────────────────────────────────────────
@@ -3361,10 +1882,9 @@ function initIOS() {
     tabBar.appendChild(inner);
 
     const ICONS = {
-      fixtures: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.4" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.4l3.1 2.2-1.2 3.7h-3.8l-1.2-3.7L12 7.4z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 7.4V4.2M14.9 9.6l2.9-1M13.9 13.3l1.9 2.6M10.1 13.3l-1.9 2.6M9.1 9.6l-2.9-1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>`,
+      picks: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 20V4l8.5 3.8L9 11.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 20.2h11" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>`,
       leaderboard: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3.4" y="12" width="4.3" height="7.2" rx="1.1" stroke="currentColor" stroke-width="1.7"/><rect x="9.85" y="6.6" width="4.3" height="12.6" rx="1.1" stroke="currentColor" stroke-width="1.7"/><rect x="16.3" y="9.4" width="4.3" height="9.8" rx="1.1" stroke="currentColor" stroke-width="1.7"/></svg>`,
       rules: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="5" y="3.5" width="14" height="17" rx="2.4" stroke="currentColor" stroke-width="1.7"/><path d="M8.4 8h7.2M8.4 12h7.2M8.4 16h4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`,
-      draw: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3.5 7.5h3.2c1.2 0 2 .6 2.8 1.7l5 6.6c.8 1.1 1.6 1.7 2.8 1.7h3.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M3.5 16.5h3.2c1.2 0 2-.6 2.8-1.7l.7-1M14 9.2l.5-.7c.8-1.1 1.6-1.7 2.8-1.7h3.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M18.4 5.2L20.8 7.5 18.4 9.8M18.4 14.2l2.4 2.3-2.4 2.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
       admin: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="5.5" cy="12" r="1.9" fill="currentColor"/><circle cx="12" cy="12" r="1.9" fill="currentColor"/><circle cx="18.5" cy="12" r="1.9" fill="currentColor"/></svg>`,
     };
 
@@ -3379,15 +1899,7 @@ function initIOS() {
   // ── Game switcher ──
   // Returns { top, below } — top goes in the header bar, below goes after the screen title
   function buildGameSwitcher() {
-    const all = [];
-    for (let i = 0; i < localStorage.length; i++) {
-      const key = localStorage.key(i);
-      if (key && key.startsWith('sg_role_')) {
-        const code = key.slice(8);
-        const name = localStorage.getItem('sg_name_' + code) || code.toUpperCase();
-        all.push({ code, name, current: code === GROUP_CODE });
-      }
-    }
+    const all = savedGames().map(g => ({ ...g, current: g.code === GROUP_CODE }));
     all.sort((a, b) => b.current - a.current);
 
     const current = all.find(g => g.current);
@@ -3434,9 +1946,7 @@ function initIOS() {
 
   // ── Inject per-view headers ──
   const VIEW_HEADERS = {
-    'leaderboard': { kicker: '', title: 'Leaderboard', emoji: '🏆', ticker: true },
-    'fixtures':    { kicker: '', title: 'Fixtures',    emoji: '⚽', ticker: true },
-    'draw':        { kicker: '',                title: 'The Draw',    emoji: '🎲', ticker: true },
+    'picks':       { kicker: '', title: 'Picks',       emoji: '⛳', ticker: true },
     'rules':       { kicker: '',               title: 'Rules',       emoji: '📋', ticker: true },
     'admin':       { kicker: '',                title: 'More',        emoji: '⚙️', ticker: true },
   };
@@ -3445,11 +1955,7 @@ function initIOS() {
     const view = document.getElementById('view-' + id);
     if (!view) return;
     if (view.querySelector('.ios-view-header')) return; // already injected
-    const code = GROUP_CODE || '—';
     const tickerHtml = cfg.ticker ? `<div class="ios-ticker-wrap"><div class="ios-ticker" id="ios-ticker-${id}">loading…</div></div>` : '';
-    const extraHtml = id === 'leaderboard' ? `<div id="ios-status-pill-wrap"></div>` : '';
-    const segHtml = id === 'fixtures' ? `<div id="ios-fix-seg"></div>` : '';
-    const refreshHtml = '';
     const switcher = buildGameSwitcher();
     const h = document.createElement('div');
     h.className = 'ios-view-header';
@@ -3459,334 +1965,14 @@ function initIOS() {
           <img src="/logo.svg" width="22" height="22" aria-hidden="true" style="display:block;flex-shrink:0;">
           <span class="ios-app-name">Sweetsteak</span>
         </div>
-        <div style="display:flex;align-items:center;gap:8px;">${refreshHtml}${switcher.stack}</div>
+        <div style="display:flex;align-items:center;gap:8px;">${switcher.stack}</div>
       </div>
       ${cfg.kicker ? `<div class="ios-kicker">${cfg.kicker}</div>` : ''}
       <div class="ios-title">${cfg.title}${cfg.emoji ? `<span style="font-size:26px;line-height:1">${cfg.emoji}</span>` : ''}</div>
       ${cfg.desc ? `<div class="ios-header-desc">${cfg.desc}</div>` : ''}
-      ${extraHtml}${segHtml}${tickerHtml}
+      ${tickerHtml}
     `;
     view.insertBefore(h, view.firstChild);
-  });
-
-  // ── Fixtures segmented control ──
-  let fixtureTab = 'Fixtures';
-  function renderFixSeg() {
-    const seg = document.getElementById('ios-fix-seg');
-    if (!seg) return;
-    seg.innerHTML = ['Fixtures','Results'].map(t =>
-      `<button class="${t === fixtureTab ? 'active' : ''}" data-tab="${t}">${t}</button>`
-    ).join('');
-    seg.querySelectorAll('button').forEach(btn => {
-      btn.addEventListener('click', () => {
-        fixtureTab = btn.dataset.tab;
-        renderFixSeg();
-        applyFixtureFilter();
-      });
-    });
-  }
-
-  function applyFixtureFilter() {
-    const list = document.getElementById('fixtures-list');
-    if (!list) return;
-    list.querySelectorAll('.fix-section').forEach(s => {
-      const type = s.dataset.type || '';
-      if (fixtureTab === 'Fixtures') {
-        // Show live (at top) + upcoming; hide results
-        s.style.display = (type === 'live' || type === 'upcoming') ? '' : 'none';
-      } else {
-        // Results tab
-        s.style.display = type === 'results' ? '' : 'none';
-      }
-    });
-  }
-
-  // Patch renderFixtures to add data-type attrs and call filter
-  const _origRenderFixtures = renderFixtures;
-  window.renderFixtures = function() {
-    _origRenderFixtures();
-    const list = document.getElementById('fixtures-list');
-    if (!list) return;
-    // Convert <details class="fix-results"> to a typed fix-section before general processing
-    const detailsEl = list.querySelector('details.fix-results');
-    if (detailsEl) {
-      const sec = document.createElement('div');
-      sec.className = 'fix-section';
-      sec.dataset.type = 'results';
-      while (detailsEl.firstChild) {
-        const c = detailsEl.firstChild;
-        if (c.nodeName === 'SUMMARY') detailsEl.removeChild(c);
-        else sec.appendChild(c);
-      }
-      detailsEl.parentNode.replaceChild(sec, detailsEl);
-    }
-    // Wrap remaining (non-results) section heads into typed sections
-    list.querySelectorAll('.fix-section-head').forEach(head => {
-      if (head.closest('.fix-section')) return; // already inside results section
-      const text = head.textContent.toLowerCase();
-      const section = document.createElement('div');
-      section.className = 'fix-section';
-      if (text.includes('live') || text.includes('progress')) section.dataset.type = 'live';
-      else section.dataset.type = 'upcoming';
-      let next = head.nextSibling;
-      head.parentNode.insertBefore(section, head);
-      section.appendChild(head);
-      while (next && !next.classList?.contains('fix-section-head') && !next.classList?.contains('fix-section')) {
-        const tmp = next.nextSibling;
-        section.appendChild(next);
-        next = tmp;
-      }
-    });
-    renderFixSeg();
-    applyFixtureFilter();
-  };
-
-  renderFixSeg();
-
-  // ── Leaderboard cards ──
-  function renderLBCards() {
-    const container = document.getElementById('ios-lb-cards');
-    if (!container) return;
-    const assignments = buildAssignments(drawData);
-    if (!assignments) { container.innerHTML = ''; return; }
-
-    const scores = computeScores(assignments, apiMatches);
-    const eliminated = computeEliminated(apiMatches);
-    const sorted = Object.entries(scores).sort((a,b) => {
-      const s = (f) => b[1][f] - a[1][f];
-      return s('total') || s('wins') || s('goals') || s('progressPts') || s('bonusPts');
-    });
-
-    // Use baseline set by renderLeaderboard (last-view snapshot)
-    const baselineRanks = _lbBaselineRanks || {};
-
-    const prizes = computePrizes();
-    const prizeMap = {'1': prizes?.first || '£40', '2': prizes?.second || '£15', '3': prizes?.third || '£10'};
-    const lastIdx = sorted.length - 1;
-
-    container.innerHTML = sorted.map(([player, s], i) => {
-      const rank = i + 1;
-      const isFirst = rank === 1;
-      const isLast = i === lastIdx && sorted.length >= 4;
-      const isTwo = sorted.length === 2;
-      const medal = rank === 1 ? '🥇' : rank === 2 ? '🥈' : rank === 3 ? '🥉' : null;
-      const rankHtml = medal
-        ? `<div class="ios-lb-card-rank medal">${medal}</div>`
-        : isLast ? `<div class="ios-lb-card-rank medal">🥄</div>`
-        : `<div class="ios-lb-card-rank">${rank}</div>`;
-
-      const prevRank = baselineRanks[player];
-      const diff = prevRank ? prevRank - rank : 0;
-      const moveHtml = diff > 0
-        ? `<span class="ios-lb-card-move up">▲${diff}</span>`
-        : diff < 0 ? `<span class="ios-lb-card-move dn">▼${Math.abs(diff)}</span>`
-        : `<span class="ios-lb-card-move flat">–</span>`;
-
-      const tms = assignments[player] || [];
-      const teamBadges = tms.map(team => {
-        const tier = TIER_MAP[team];
-        const tierColors = {A:{bg:'#E3EFE7',fg:'#0E5A33'},B:{bg:'#E1EEF3',fg:'#1A6E8A'},C:{bg:'#F6EADB',fg:'#A05A18'},D:{bg:'#EDE8F5',fg:'#6B3FA0'}};
-        const c = tierColors[tier] || {bg:'#eee',fg:'#333'};
-        const outStyle = eliminated.has(team) ? 'opacity:0.35;text-decoration:line-through;' : '';
-        return `<span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;font-weight:600;color:${c.fg};background:${c.bg};border-radius:5px;padding:2px 6px;${outStyle}">${esc(team.substring(0,3).toUpperCase())}</span>`;
-      }).join('');
-
-      const prizes2 = computePrizes();
-      const prize = (!isTwo && rank <= 3) ? `<div class="ios-lb-card-prize">${prizeMap[rank]}</div>`
-                  : (isTwo && rank === 1) ? `<div class="ios-lb-card-prize">${prizeMap['1']}</div>`
-                  : isLast ? `<div class="ios-lb-card-prize">${prizes2?.spoon || '£5'}</div>` : '';
-
-      const classes = ['ios-lb-card'];
-      if (isFirst) classes.push('is-first');
-      if (isLast) classes.push('is-last');
-
-      const renderDetailRow = d => {
-        const tc = {A:{bg:'#E3EFE7',fg:'#0E5A33'},B:{bg:'#E1EEF3',fg:'#1A6E8A'},C:{bg:'#F6EADB',fg:'#A05A18'},D:{bg:'#EDE8F5',fg:'#6B3FA0'}}[TIER_MAP[d.team]] || {bg:'#eee',fg:'#333'};
-        return `<div class="ios-lb-detail-row"><span class="ios-lb-detail-team" style="background:${tc.bg};color:${tc.fg}">${esc(d.team)}</span><span class="ios-lb-detail-event">${esc(d.event)}</span><span class="ios-lb-detail-pts">+${d.pts}</span></div>`;
-      };
-      const groupItems = s.detail ? s.detail.filter(d => d.cat === 'group') : [];
-      const koItems    = s.detail ? s.detail.filter(d => d.cat === 'ko' || d.cat === 'prog').sort((a,b) => (a.sortKey||0) - (b.sortKey||0)) : [];
-      let detailRows;
-      if (!s.detail || !s.detail.length) {
-        detailRows = `<div class="ios-lb-detail-empty">No points scored yet</div>`;
-      } else {
-        detailRows = '';
-        if (groupItems.length) {
-          const gTotal = groupItems.reduce((a,d) => a+d.pts, 0);
-          detailRows += `<details class="ios-detail-group-section"><summary><span class="ios-detail-section-label">Group Stage</span><span class="ios-detail-section-pts">+${gTotal}</span></summary>${groupItems.map(renderDetailRow).join('')}</details>`;
-        }
-        if (koItems.length) {
-          const koTotal = koItems.reduce((a,d) => a+d.pts, 0);
-          detailRows += `<details class="ios-detail-group-section"><summary><span class="ios-detail-section-label">Knockouts</span><span class="ios-detail-section-pts">+${koTotal}</span></summary>${koItems.map(renderDetailRow).join('')}</details>`;
-        }
-      }
-
-      return `<div class="${classes.join(' ')}">
-        ${rankHtml}
-        <div class="ios-lb-card-body">
-          <div class="ios-lb-card-name">
-            <span>${esc(player)}</span>
-            ${isLast ? '<span class="ios-lb-card-spoon-tag">WOODEN SPOON</span>' : ''}
-          </div>
-          <div class="ios-lb-card-teams">${teamBadges}</div>
-        </div>
-        <div class="ios-lb-card-right">
-          ${moveHtml}
-          <div class="ios-lb-card-pts-wrap">
-            <div class="ios-lb-card-pts">${s.total}</div>
-            ${prize}
-          </div>
-          <span class="ios-lb-chevron-icon">›</span>
-        </div>
-        <div class="ios-lb-card-detail">${detailRows}</div>
-      </div>`;
-    }).join('');
-
-    container.querySelectorAll('.ios-lb-card').forEach(card => {
-      card.addEventListener('click', () => card.classList.toggle('expanded'));
-    });
-    container.querySelectorAll('.ios-detail-group-section > summary').forEach(s => {
-      s.addEventListener('click', e => e.stopPropagation());
-    });
-
-    // Live status pill
-    updateIOSStatusPill();
-  }
-
-  function updateIOSStatusPill() {
-    const wrap = document.getElementById('ios-status-pill-wrap');
-    if (!wrap) return;
-    const live = apiMatches.filter(m => m.isLive);
-    const ts = lastUpdated ? new Date(lastUpdated).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}) : null;
-    if (!live.length && !ts) { wrap.innerHTML = ''; return; }
-    const statusText = live.length
-      ? `${live.length} match${live.length > 1 ? 'es' : ''} in play`
-      : `Updated ${ts}`;
-    wrap.innerHTML = `<div class="ios-status-pill">
-      <span class="dot ${live.length ? 'live' : 'off'}"></span>
-      <span>${statusText}</span>
-      ${live.length ? '<span class="live-badge">LIVE</span>' : ''}
-    </div>`;
-  }
-
-  // iOS Rules page rendering
-  function renderIOSRules() {
-    const rulesView = document.getElementById('view-rules');
-    if (!rulesView) return;
-    const existing = rulesView.querySelector('#ios-rules-content');
-    if (existing) existing.remove();
-
-    const prizes = computePrizes();
-    const ruleRows = [
-      { title: 'Goal scored', sub: 'Any goal by one of your teams', pts: '+1 pt' },
-      { title: 'Match won', sub: 'Any stage except 3rd place play-off', pts: '+3 pts' },
-      { title: 'Group stage draw', sub: '', pts: '+1 pt' },
-      { title: 'Giant-killing', sub: 'Beat a team 1 / 2 / 3 tiers above', pts: '+3/6/10' },
-      { title: 'Reach Round of 32', sub: '', pts: '+1 pt' },
-      { title: 'Reach Round of 16', sub: '', pts: '+2 pts' },
-      { title: 'Reach Quarter-finals', sub: '', pts: '+3 pts' },
-      { title: 'Reach Semi-finals', sub: '', pts: '+4 pts' },
-      { title: 'Reach the Final', sub: '', pts: '+5 pts' },
-      { title: 'Win the tournament', sub: '', pts: '+3 pts', accent: true },
-      { title: 'Win the 3rd place play-off', sub: 'Not the usual +3', pts: '+1 pt' },
-    ];
-    const tiers = [
-      { k:1, label:'Contenders', desc:'Top seeds (1–12)', bg:'#E3EFE7', fg:'#0E5A33' },
-      { k:2, label:'Challengers', desc:'Solid sides (13–24)', bg:'#E1EEF3', fg:'#1A6E8A' },
-      { k:3, label:'Outsiders', desc:'Underdogs (25–36)', bg:'#F6EADB', fg:'#A05A18' },
-      { k:4, label:'Wildcards', desc:'Long shots (37–48)', bg:'#EDE8F5', fg:'#6B3FA0' },
-    ];
-    const potRows = [
-      { emoji:'🏆', label:'Most points',  amt: prizes?.first  || '£40', cls:'gold' },
-      { emoji:'🥈', label:'Second place', amt: prizes?.second || '£15', cls:'' },
-      { emoji:'🥉', label:'Third place',  amt: prizes?.third  || '£10', cls:'' },
-      { emoji:'🥄', label:'Wooden spoon', amt: prizes?.spoon  || '£5',  cls:'spoon' },
-    ];
-
-    const tierColors = {A:{bg:'#E3EFE7',fg:'#0E5A33'},B:{bg:'#E1EEF3',fg:'#1A6E8A'},C:{bg:'#F6EADB',fg:'#A05A18'},D:{bg:'#EDE8F5',fg:'#6B3FA0'}};
-    const tierTeams = {A:[],B:[],C:[],D:[]};
-    RANKED_TEAMS.forEach(t => tierTeams[TIER_MAP[t]].push(t));
-
-    const div = document.createElement('div');
-    div.id = 'ios-rules-content';
-    div.innerHTML = `
-      <div class="ios-rules-label">Scoring</div>
-      <div class="ios-rules-card">
-        ${ruleRows.map(r => `
-          <div class="ios-rules-row">
-            <div class="ios-rules-row-body">
-              <div class="ios-rules-row-title">${esc(r.title)}</div>
-              ${r.sub ? `<div class="ios-rules-row-sub">${esc(r.sub)}</div>` : ''}
-            </div>
-            <div class="ios-rules-pts ${r.accent ? 'accent' : 'normal'}">${r.pts}</div>
-          </div>`).join('')}
-      </div>
-
-      ${prizes ? `<div class="ios-rules-label">The pot · ${prizes.pot}</div>` : '<div class="ios-rules-label">The pot</div>'}
-      <div class="ios-rules-card">
-        ${potRows.map(p => `
-          <div class="ios-rules-pot-row">
-            <span class="ios-rules-pot-emoji">${p.emoji}</span>
-            <span class="ios-rules-pot-label">${esc(p.label)}</span>
-            <span class="ios-rules-pot-amt ${p.cls}">${esc(p.amt)}</span>
-          </div>`).join('')}
-      </div>
-
-      <div class="ios-rules-label">The draw</div>
-      <div class="ios-rules-card">
-        <div style="padding:14px 14px 6px">
-          <div style="font-size:13px;line-height:1.5;color:#16211A;margin-bottom:13px">
-            48 teams split into four ranked tiers. Each player is drawn teams from multiple tiers — top seeds to long shots.
-          </div>
-          ${tiers.map(t => `
-            <div class="ios-rules-tier-row">
-              <span class="ios-rules-tier-badge" style="background:${t.bg};color:${t.fg}">T${t.k}</span>
-              <span class="ios-rules-tier-name">${esc(t.label)}</span>
-              <span class="ios-rules-tier-desc">${esc(t.desc)}</span>
-            </div>`).join('')}
-        </div>
-      </div>
-
-      <div class="ios-rules-label">Teams by tier</div>
-      ${'ABCD'.split('').map(k => {
-        const c = tierColors[k];
-        const t = tiers[{A:0,B:1,C:2,D:3}[k]];
-        return `<div class="ios-rules-card" style="margin-bottom:10px">
-          <div style="padding:10px 14px 6px;border-bottom:1px solid #eee;display:flex;align-items:center;gap:8px">
-            <span class="ios-rules-tier-badge" style="background:${c.bg};color:${c.fg}">T${t.k}</span>
-            <span style="font-weight:700;font-size:13px;color:#16211A">${esc(t.label)}</span>
-            <span style="font-size:11px;color:#5C6A60;margin-left:auto">${esc(t.desc)}</span>
-          </div>
-          <div style="padding:10px 14px;display:flex;flex-wrap:wrap;gap:6px">
-            ${tierTeams[k].map(team => `<span style="font-size:12px;font-weight:600;color:${c.fg};background:${c.bg};border-radius:6px;padding:3px 8px">${esc(team)}</span>`).join('')}
-          </div>
-        </div>`;
-      }).join('')}`;
-
-    const section = rulesView.querySelector('section');
-    if (section) section.appendChild(div);
-  }
-
-  // Update all iOS header name spans when group data is available
-  function updateIOSGroupName() {
-    const name = drawData?.group_name || GROUP_CODE || '—';
-    document.querySelectorAll('.ios-group-code, .ios-current-game').forEach(el => { el.textContent = name; });
-  }
-
-  // Patch renderLeaderboard to also render cards
-  const _origRenderLeaderboard = renderLeaderboard;
-  window.renderLeaderboard = function() {
-    _origRenderLeaderboard();
-    renderLBCards();
-    renderIOSRules();
-    updateIOSGroupName();
-  };
-  renderLBCards();
-  renderIOSRules();
-
-  // ── Country ticker ──
-  document.querySelectorAll('[id^="ios-ticker-"]').forEach(el => {
-    el.textContent = tickerBase.repeat(4);
   });
 
 }
